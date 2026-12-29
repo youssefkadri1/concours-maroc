@@ -1,18 +1,32 @@
 {
-  "updated_at": "2026-12-29T09:51:05Z",
+  "updated_at": "2026-12-29T10:12:30Z",
   "sources": {
     "emploi-public": {
       "enabled": true,
-      "last_attempt_at": "2026-12-29T09:51:05Z",
+      "last_attempt_at": "2026-12-29T10:12:30Z",
       "last_success_at": null,
       "last_error": "service_etat p1: URLError: timed out; collec p1: URLError: timed out; etab_publics p1: URLError: timed out",
-      "last_error_at": "2026-12-29T09:55:31Z"
+      "last_error_at": "2026-12-29T10:16:55Z"
     },
     "future-official-sites": {
       "enabled": false,
       "note": "disabled; not fetched"
+    },
+    "justice-drh": {
+      "enabled": true,
+      "last_attempt_at": "2026-12-29T10:16:55Z",
+      "last_success_at": "2026-12-29T10:17:01Z",
+      "last_error": null,
+      "robots": "fetched_and_respected",
+      "pages_fetched": 1,
+      "items_found": 19,
+      "partial_errors": [],
+      "new": 5,
+      "updated": 0,
+      "cancelled": 0,
+      "review": 14
     }
   },
-  "total_jobs": 0,
+  "total_jobs": 5,
   "active_jobs": 0
 }

@@ -1,5 +1,202 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-29T10:17:01Z",
   "note": "Incomplete items (missing title/deadline/URL) land here for manual review and are never published. Empty until the first fetch.",
-  "items": []
+  "items": [
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف منتدبين قضائيين من الدرجة الثالثة المجراة بتاريخ 27 شتنبر 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-11-12",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4343.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_CJ3G_PORT.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف محررين قضائيين من الدرجة الرابعة المجراة بتاريخ 14 يونيو 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-10-27",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4329.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_RJ4G_SECRE.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف مهندسي الدولة من الدرجة الأولى المجراة بتاريخ 24 ماي 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-10-15",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4322.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_ING_SECUR_3.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "برنامج الاختبار الشفوي لمباراة توظيف منتدبين قضائيين من الدرجة الثالثة المجراة بتاريخ 27 شتنبر 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": null,
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4317.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/ProgOrale_CJ3G_27_09.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "نتائج الاختبار الكتابي لمباراة توظيف منتدبين قضائيين من الدرجة الثالثة المجراة بتاريخ 27 شتنبر 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": null,
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4315.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/RsltEcrit_CJ3G_27_09.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "برنامج وسحب استدعاءات الاختبار الكتابي لمباراة توظيف منتدبين قضائيين من الدرجة الثالثة المقرر إجراؤها يوم 27 شتنبر 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-09-27",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4297.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/ListeF_CJ3G_27_09.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف منتدبين قضائيين من الدرجة الثانية المجراة بتاريخ 24 ماي 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-08-27",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4286.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_CJ2G_INFO_3.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف منتدبين قضائيين من الدرجة الثانية المجراة بتاريخ 24 ماي 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-07-28",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4276.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_CJ2G_INFO_2.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف منتدبين قضائيين من الدرجة الثانية المجراة بتاريخ 24 ماي 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-07-28",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4271.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_CJ2G_INFO.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف مهندسي الدولة من الدرجة الأولى المجراة بتاريخ 24 ماي 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-07-23",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4257.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_ING_SECUR_2.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "إعلان بخصوص المترشحين المسجلين بقوائم الإنتظار المتعلقة بمباراة توظيف مهندسي الدولة من الدرجة الأولى المجراة بتاريخ 24 ماي 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-07-08",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4245.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/LA_ING_SECUR.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "برنامج وسحب استدعاءات الاختبارات الشفوية لمباراة توظيف محررين قضائيين من الدرجة الرابعة المجراة بتاريخ 14 يونيو 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": null,
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4219.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/ProgOrale_RJ4G_14_06.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "نتائج الاختبار الكتابي لمباراة توظيف محررين قضائيين من الدرجة الرابعة المجراة بتاريخ 14 يونيو 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-06-19",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4216.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/RsltEcrit_RJ4G_SECRE.pdf"
+      }
+    },
+    {
+      "reason": "missing essential field(s): deadline",
+      "source_name": "drh.justice.gov.ma",
+      "seen_at": "2026-12-29T10:17:01Z",
+      "raw": {
+        "title": "برنامج وسحب استدعاءات الاختبار الكتابي لمباراة توظيف محررين قضائيين من الدرجة الرابعة المقرر إجراؤها يوم 14 يونيو 2026",
+        "organization": "وزارة العدل",
+        "positions": null,
+        "deadline": null,
+        "exam_date": "2026-06-14",
+        "source_url": "https://drh.justice.gov.ma/annonces/annonce-4198.aspx",
+        "pdf_url": "http://drh.justice.gov.ma/docs/RC2026/ListF_RJ4G_SECRE.pdf"
+      }
+    }
+  ]
 }

@@ -1,4 +1,230 @@
 {
-  "updated_at": null,
-  "jobs": []
+  "updated_at": "2026-12-29T10:17:01Z",
+  "jobs": [
+    {
+      "id": "9b5bb15108bfeaa7",
+      "slug": "concours-9b5bb1",
+      "title": "مباراة لتوظيف منتدبين قضائيين من الدرجة الثالثة",
+      "organization": "وزارة العدل",
+      "positions": null,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "العدل",
+      "published_at": "2026-08-11",
+      "deadline": "2026-08-28",
+      "exam_date": "2026-08-28",
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://drh.justice.gov.ma/annonces/annonce-4283.aspx",
+      "pdf_url": "https://drh.justice.gov.ma/docs/RC2026/cnc_arrtad.pdf",
+      "source_url": "https://drh.justice.gov.ma/docs/RC2026/cnc_arrtad.pdf",
+      "source_name": "drh.justice.gov.ma",
+      "status": "expired",
+      "first_seen_at": "2026-12-29T10:17:01Z",
+      "last_seen_at": "2026-12-29T10:17:01Z",
+      "last_verified_at": "2026-12-29T10:17:01Z",
+      "history": [
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2026-08-28"
+        },
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "expired",
+          "old": "active",
+          "new": "expired"
+        }
+      ]
+    },
+    {
+      "id": "714d70f430b563b7",
+      "slug": "concours-714d70",
+      "title": "مباراة لتوظيف محررين قضائيين من الدرجة الثالثة",
+      "organization": "وزارة العدل",
+      "positions": null,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "العدل",
+      "published_at": "2026-11-13",
+      "deadline": "2026-12-02",
+      "exam_date": "2026-12-02",
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://drh.justice.gov.ma/annonces/annonce-4348.aspx",
+      "pdf_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt50.pdf",
+      "source_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt50.pdf",
+      "source_name": "drh.justice.gov.ma",
+      "status": "expired",
+      "first_seen_at": "2026-12-29T10:17:01Z",
+      "last_seen_at": "2026-12-29T10:17:01Z",
+      "last_verified_at": "2026-12-29T10:17:01Z",
+      "history": [
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2026-12-02"
+        },
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "expired",
+          "old": "active",
+          "new": "expired"
+        }
+      ]
+    },
+    {
+      "id": "86f7d0f2dc3d0af8",
+      "slug": "concours-86f7d0",
+      "title": "مباراة لتوظيف محررين قضائيين من الدرجة الرابعة",
+      "organization": "وزارة العدل",
+      "positions": null,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "العدل",
+      "published_at": "2026-11-13",
+      "deadline": "2026-12-02",
+      "exam_date": "2026-12-02",
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://drh.justice.gov.ma/annonces/annonce-4348.aspx",
+      "pdf_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt49.pdf",
+      "source_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt49.pdf",
+      "source_name": "drh.justice.gov.ma",
+      "status": "expired",
+      "first_seen_at": "2026-12-29T10:17:01Z",
+      "last_seen_at": "2026-12-29T10:17:01Z",
+      "last_verified_at": "2026-12-29T10:17:01Z",
+      "history": [
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2026-12-02"
+        },
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "expired",
+          "old": "active",
+          "new": "expired"
+        }
+      ]
+    },
+    {
+      "id": "c6d3db59d50e66a7",
+      "slug": "concours-c6d3db",
+      "title": "مباراة لتوظيف منتدبين قضائيين من الدرجة الثالثة",
+      "organization": "وزارة العدل",
+      "positions": null,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "العدل",
+      "published_at": "2026-11-13",
+      "deadline": "2026-12-02",
+      "exam_date": "2026-12-02",
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://drh.justice.gov.ma/annonces/annonce-4348.aspx",
+      "pdf_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt52.pdf",
+      "source_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt52.pdf",
+      "source_name": "drh.justice.gov.ma",
+      "status": "expired",
+      "first_seen_at": "2026-12-29T10:17:01Z",
+      "last_seen_at": "2026-12-29T10:17:01Z",
+      "last_verified_at": "2026-12-29T10:17:01Z",
+      "history": [
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2026-12-02"
+        },
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "expired",
+          "old": "active",
+          "new": "expired"
+        }
+      ]
+    },
+    {
+      "id": "bb9f75c9b725bb47",
+      "slug": "concours",
+      "title": "مباراة لتوظيف منتدبين قضائيين من الدرجة الثانية",
+      "organization": "وزارة العدل",
+      "positions": null,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "العدل",
+      "published_at": "2026-11-13",
+      "deadline": "2026-12-02",
+      "exam_date": "2026-12-02",
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://drh.justice.gov.ma/annonces/annonce-4348.aspx",
+      "pdf_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt51.pdf",
+      "source_url": "https://drh.justice.gov.ma/docs/RC2027/cnc_arrt51.pdf",
+      "source_name": "drh.justice.gov.ma",
+      "status": "expired",
+      "first_seen_at": "2026-12-29T10:17:01Z",
+      "last_seen_at": "2026-12-29T10:17:01Z",
+      "last_verified_at": "2026-12-29T10:17:01Z",
+      "history": [
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2026-12-02"
+        },
+        {
+          "at": "2026-12-29T10:17:01Z",
+          "type": "expired",
+          "old": "active",
+          "new": "expired"
+        }
+      ]
+    }
+  ]
 }

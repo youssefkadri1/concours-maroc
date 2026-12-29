@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours Maroc | مباريات التوظيف بالمغرب</title>
+<meta name="description" content="بوابة مستقلة لمباريات التوظيف وفرص العمل بالمغرب">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f6;color:#172d29;font-family:Arial,sans-serif}
+header{background:#103c32;color:white;padding:20px 6%;font-size:23px;font-weight:bold}
+.hero{background:linear-gradient(135deg,#103c32,#20765d);color:white;padding:50px 7%}
+.hero h1{font-size:32px;line-height:1.5;margin:0}
+.hero p{line-height:1.8;color:#d1e8df}
+main{max-width:1100px;margin:auto;padding:24px 5%}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+input,select{flex:1;min-width:150px;border:1px solid #d0ddd7;border-radius:10px;padding:15px;background:white;font-size:16px}
+.card{background:white;border:1px solid #e0e8e3;border-radius:14px;padding:22px;margin-bottom:15px;line-height:1.8}
+.card h3{margin-top:0}
+.button{display:inline-block;background:#176c51;color:white;border-radius:8px;padding:10px 18px;text-decoration:none}
+small{color:#60786f}
+footer{text-align:center;padding:24px;color:#687e75;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>Concours Maroc 🇲🇦</header>
+
+<section class="hero">
+<h1>مستقبلك المهني يبدأ هنا</h1>
+<p>اكتشف مباريات التوظيف وفرص العمل في المغرب.</p>
+</section>
+
+<main>
+<h2>مباريات التوظيف</h2>
+
+<div class="filters">
+<input id="search" placeholder="ابحث عن مباراة أو تخصص">
+<select id="category">
+<option value="">جميع القطاعات</option>
+<option>القطاع العام</option>
+<option>القطاع الخاص</option>
+<option>التعليم</option>
+<option>الصحة</option>
+<option>الأمن والدفاع</option>
+</select>
+</div>
+
+<div id="jobs"></div>
+
+<div class="card">
+<h3>المصادر الرسمية</h3>
+<p>يمكنك الاطلاع على إعلانات التوظيف من خلال البوابة الرسمية للتشغيل العمومي.</p>
+<a class="button" href="https://www.emploi-public.ma/" target="_blank" rel="noopener">زيارة المصدر الرسمي</a>
+</div>
+</main>
+
+<footer>
+Concours Maroc © 2026
+<br>
+موقع مستقل وغير تابع لأي جهة حكومية
+</footer>
+
+<script>
+let jobs=[];
+const list=document.getElementById('jobs');
+
+function render(){
+const q=document.getElementById('search').value.toLowerCase();
+const cat=document.getElementById('category').value;
+list.replaceChildren();
+
+const results=jobs.filter(j=>
+[j.title,j.organization,j.category].join(' ').toLowerCase().includes(q)
+&&(!cat||j.category===cat));
+
+if(!results.length){
+const p=document.createElement('p');
+p.className='card';
+p.textContent=jobs.length?'لا توجد نتائج مطابقة.':'لم تتم إضافة مباريات بعد.';
+list.append(p);
+return;
+}
+
+results.forEach(j=>{
+const item=document.createElement('article');
+item.className='card';
+const title=document.createElement('h3');
+title.textContent=j.title;
+const desc=document.createElement('p');
+desc.textContent=j.organization+' — '+j.category;
+item.append(title,desc);
+try{
+const url=new URL(j.url);
+if(['https:','http:'].includes(url.protocol)){
+const a=document.createElement('a');
+a.href=url.href;
+a.textContent='تفاصيل المباراة';
+a.className='button';
+a.target='_blank';
+a.rel='noopener';
+item.append(a);
+}
+}catch{}
+list.append(item);
+});
+}
+
+document.getElementById('search').oninput=render;
+document.getElementById('category').onchange=render;
+render();
+
+fetch('/jobs.json')
+.then(r=>r.json())
+.then(data=>{
+if(Array.isArray(data))jobs=data;
+render();
+})
+.catch(()=>render());
+</script>
+
+</body>
+</html>

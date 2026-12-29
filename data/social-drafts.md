@@ -567,6 +567,18 @@
 
 ---
 
+## Avis de concours de recrutement de Administrateur de deuxième grade au profit de la faculté des Sciences Juridiques Economiques et Sociales Oujda.
+
+🏛️ Université Mohammed Premier - Oujda
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-13
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au-c88d99/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Administrateur de deuxième grade au profit de la faculté des Sciences Oujda.
 
 🏛️ Université Mohammed Premier - Oujda
@@ -591,12 +603,60 @@
 
 ---
 
+## Avis de concours de recrutement de Maitre de conférence à la ENTA Laâyoune spécialité CHIMIE PHYSIQUE
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-13
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-la-enta-laay/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Maitre de conférence à l’ENCG Dakhla spécialité Gestion
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-13
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-lencg-dakhla/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Maitre de conférence à l’EST Laâyoune spécialité Informatique
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-13
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-lest-laayoun/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Maitre de conférences au profit de l'Ecole Nationale Supérieure d'Informatique et d'Analyse des Systèmes
 
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
 🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-9bec25/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Maitre de conférences au profit de l'Ecole Nationale Supérieure de l'Industrie Alimentaire et des Biotechnologies Berkane
+
+🏛️ Université Mohammed Premier - Oujda
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-13
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-63a3e2/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -621,6 +681,18 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
 🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Maître de conférences à la FST Guelmim spécialité CHIMIE PHYSIQUE
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-13
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-a-la-fst-guel/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -813,6 +885,30 @@
 
 ---
 
+## Avis de concours de recrutement de Adjoint technique 2ème grade
+
+🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-ee0e95/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-32fb5a/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Infirmier de premier grade - Echelle 10
 
 🏛️ Préfecture m'diq fnideq - MARTIL
@@ -820,6 +916,30 @@
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
 🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-eb9995/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
+
+🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-7128ea/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 
@@ -844,6 +964,54 @@
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
 🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-d24410/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8
+
+🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-472841/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Chargé (e) d'Archivage
+
+🏛️ Agence Marocaine des Médicaments et des Produits de Santé
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-14 — 18:00
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-charge-e-d-archivage/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien Spécialisé en Gestion des Entreprises
+
+🏛️ Agence urbaine de Meknès
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-specialise-en-gestion-de/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de (INGENIEUR GEOMETRE TOPOGRAPHE OU INGENIEUR EN GEOINFORMATION) & (INGENIEUR EN GEOPHYSIQUE OU MASTER EN GEOPHYSIQUE) & (TECHNICIEN EN ARCHITECTURE ET URBANISME)
+
+🏛️ Agence Urbaine d'Al Hoceima
+📌 عدد المناصب: 4
+⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe-ou-in/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 
@@ -903,6 +1071,18 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
 🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-a2884d/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Cadre en développement Informatique
+
+🏛️ Agence urbaine de Laâyoune
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-cadre-en-developpement-informatique/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc

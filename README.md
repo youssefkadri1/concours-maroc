@@ -25,7 +25,7 @@
   (canonical, Open Graph, Breadcrumbs, JobPosting للمباريات النشطة المؤهلة فقط)،
   عداد تنازلي، مشاركة WhatsApp/Telegram/Facebook، وإضافة للتقويم (ICS).
 - جلب تلقائي كل 3 ساعات من المصادر الرسمية المفعّلة في `scripts/sources.json`
-  (العدل، ANEF، OFPPT، ABHSHOD، AUKH، ANP، ADM، ABHT، AUC، ORMVA الحوز، العمران، AMMC، بنك المغرب، GST فاس-مكناس، وزارة الصناعة والتجارة؛ وemploi-public.ma معطّل مؤقتاً بانتظار Worker في `worker/` — انظر جدول
+  (العدل، ANEF، OFPPT، ABHSHOD، AUKH، ANP، ADM، ABHT، AUC، ORMVA الحوز، العمران، AMMC، بنك المغرب، GST فاس-مكناس، وزارة الصناعة والتجارة؛ وemploi-public.ma عبر استخراج متصفح مجدول `scripts/import_emploi_public.py` لتعذر الوصول البرمجي — انظر `docs/emploi-public-browser.md` — انظر جدول
   المصادر في `PROJECT_STATUS.md`) عبر GitHub Actions، مع منع التكرار،
   كشف التمديد/الإلغاء، الأرشفة عند الانتهاء، سجل تعديلات، ومراجعة يدوية
   للعناصر غير المؤكدة (`data/review.json`، غير منشور).

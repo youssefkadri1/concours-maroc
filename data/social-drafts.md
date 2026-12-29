@@ -4,6 +4,98 @@
 > لا تُنشر تلقائياً في أي منصة. راجع كل مسودة وتحقق من المصدر الرسمي قبل النشر.
 
 
+## AVIS DE RECRUTEMENT (01) TOPOGRAPHE (H/F) À LA SOCIETE AL OMRANE RABAT SALE KENITRA
+
+🏛️ مجموعة العمران (Al Omrane)
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2026-12-29
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-recrutement-01-topographe-h-f-a-la-societe-al-omrane-rabat-sal/
+📄 المصدر الرسمي: https://alomrane.gov.ma/Carrieres/Avis-de-recrutement-01-topographe-h-f-a-la-societe-al-omrane-rabat-sale-kenitra
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## CHARGE ANIMATION RSE (H/F)
+
+🏛️ بنك المغرب (Bank Al-Maghrib)
+⏳ آخر أجل للترشيح: 2026-12-29
+🔗 التفاصيل: https://wadifa.pages.dev/concours/charge-animation-rse-h-f/
+📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1599&site=11
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## CHARGÉS ETUDES ET ANALYSES INCLUSION FINANCIERE (H/F)
+
+🏛️ بنك المغرب (Bank Al-Maghrib)
+⏳ آخر أجل للترشيح: 2026-12-29
+🔗 التفاصيل: https://wadifa.pages.dev/concours/charges-etudes-et-analyses-inclusion-financiere-h-f/
+📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1600&site=11
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## CHARGÉS POLITIQUE INCLUSION FINANCIERE (H/F)
+
+🏛️ بنك المغرب (Bank Al-Maghrib)
+⏳ آخر أجل للترشيح: 2026-12-29
+🔗 التفاصيل: https://wadifa.pages.dev/concours/charges-politique-inclusion-financiere-h-f/
+📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1601&site=11
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## CHARGÉ DU SUIVI DES RISQUES INFORMATIQUES ET DE CYBERCRIMINALITE (Auditeur IT) (H/F)
+
+🏛️ بنك المغرب (Bank Al-Maghrib)
+⏳ آخر أجل للترشيح: 2026-12-31
+🔗 التفاصيل: https://wadifa.pages.dev/concours/charge-du-suivi-des-risques-informatiques-et-de-cybercriminalite-audit/
+📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1511&site=11
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Cadre Financier et Comptable
+
+🏛️ الوكالة الوطنية للموانئ (ANP)
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2026-12-31 — 00:00
+🔗 التفاصيل: https://wadifa.pages.dev/concours/cadre-financier-et-comptable/
+📄 المصدر الرسمي: https://www.anp.org.ma/Fra/Pages/OffresEmplois.aspx
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## مباراة لتوظيف عون تأهيل - سائـق- Poste d’un Chauffeur
+
+🏛️ الوكالة الحضرية للخميسات (AUKH)
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-04
+🔗 التفاصيل: https://wadifa.pages.dev/concours/poste-dun-chauffeur/
+📄 المصدر الرسمي: https://aukh.gov.ma/offres-d-emploi/
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## مباراة لتوظيف مهندس معماري
+
+🏛️ الوكالة الحضرية للخميسات (AUKH)
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-04
+🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-102f27/
+📄 المصدر الرسمي: https://aukh.gov.ma/offres-d-emploi/
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Concours de recrutement : Ingénieur d'Etat 1er grade - echelle 11 — Eaux et Forêts (15 postes)
 
 🏛️ الوكالة الوطنية للمياه والغابات (ANEF)
@@ -111,6 +203,17 @@
 ⏳ آخر أجل للترشيح: 2027-01-09
 🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-tapisserie/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3903
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## CADRE CHARGE DU DEVELOPPEMENT DURABLE ET RSE
+
+🏛️ الشركة الوطنية للطرق السيارة بالمغرب (ADM)
+⏳ آخر أجل للترشيح: 2027-01-12
+🔗 التفاصيل: https://wadifa.pages.dev/concours/cadre-charge-du-developpement-durable-et-rse/
+📄 المصدر الرسمي: https://adm.etalent.ma/offre/85
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 

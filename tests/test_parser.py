@@ -1,0 +1,213 @@
+#!/usr/bin/env python3
+"""Stdlib unittest suite: parser, merging/history, page generation.
+Run: python3 -m unittest discover -s tests -v   (from repo root)
+All data here is synthetic and written only to temp directories."""
+
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+
+def load_module(name):
+    spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / f"{name}.py")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+update_jobs = load_module("update_jobs")
+generate_pages = load_module("generate_pages")
+FIXTURE = (ROOT / "tests" / "fixtures" / "emploi_public_sample.html").read_text(
+    encoding="utf-8")
+META = {"source_name": "emploi-public.ma", "sector": "القطاع العام",
+        "category": "مصالح الدولة"}
+
+
+class TestDatesAndSlug(unittest.TestCase):
+    def test_french_dates(self):
+        self.assertEqual(update_jobs.parse_date("12 janvier 2027 - 16:30"),
+                         "2027-01-12T16:30:00")
+        self.assertEqual(update_jobs.parse_date("8 février 2027"), "2027-02-08")
+        self.assertEqual(update_jobs.parse_date("1 août 2027"), "2027-08-01")
+        self.assertEqual(update_jobs.parse_date("31/12/2026"), "2026-12-31")
+        self.assertIsNone(update_jobs.parse_date("aucune date"))
+
+    def test_slug(self):
+        self.assertEqual(update_jobs.slugify("Concours de Techniciens!"),
+                         "concours-de-techniciens")
+        self.assertTrue(update_jobs.slugify("مباراة توظيف").startswith("concours"))
+        self.assertNotEqual(update_jobs.slugify("Concours X", "abcdef123"),
+                            update_jobs.slugify("Concours X", "999999999"))
+
+
+class TestParser(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.items = update_jobs.parse_listing(FIXTURE, "https://www.emploi-public.ma")
+        cls.by_url = {i["source_url"]: i for i in cls.items}
+
+    def test_finds_cards_and_dedupes(self):
+        # 4 cards; the duplicate detail link in card 2 must not double-count,
+        # and the pagination link must be ignored.
+        self.assertEqual(len(self.items), 4)
+
+    def test_first_card_fields(self):
+        item = self.by_url["https://www.emploi-public.ma/fr/concours/detail/12345"]
+        self.assertEqual(item["title"],
+                         "Concours de recrutement de techniciens de 3ème grade")
+        self.assertEqual(item["organization"], "Ministère de l'Équipement et de l'Eau")
+        self.assertEqual(item["positions"], 25)
+        self.assertEqual(item["scale"], 9)
+        self.assertEqual(item["deadline"], "2027-01-12T16:30:00")
+        self.assertEqual(item["exam_date"], "2027-02-08")
+        self.assertEqual(item["pdf_url"],
+                         "https://www.emploi-public.ma/files/avis-12345.pdf")
+        self.assertFalse(item["cancelled"])
+
+    def test_title_from_link_text_and_singular_poste(self):
+        item = self.by_url["https://www.emploi-public.ma/fr/concours/detail/12346"]
+        self.assertIn("administrateurs", item["title"])
+        self.assertEqual(item["positions"], 1)
+        self.assertEqual(item["deadline"], "2026-12-20T23:59:00")
+
+    def test_cancellation_detected(self):
+        item = self.by_url["https://www.emploi-public.ma/fr/concours/detail/12347"]
+        self.assertTrue(item["cancelled"])
+
+    def test_incomplete_goes_to_review_not_published(self):
+        jobs, review, stats = update_jobs.merge_jobs(
+            [], self.items, META, "2026-12-29T10:00:00Z")
+        titles = [j["title"] for j in jobs]
+        self.assertNotIn("Annonce sans date limite (incomplète)", titles)
+        self.assertEqual(len(review), 1)
+        self.assertIn("deadline", review[0]["reason"])
+        # Card 2 deadline (2026-12-20) already passed at merge time -> expired.
+        by_title = {j["title"]: j for j in jobs}
+        expired = [j for j in jobs if j["status"] == "expired"]
+        cancelled = [j for j in jobs if j["status"] == "cancelled"]
+        active = [j for j in jobs if j["status"] == "active"]
+        self.assertEqual((len(active), len(expired), len(cancelled)), (1, 1, 1))
+        self.assertTrue(all(j["slug"] for j in jobs))
+        self.assertEqual(len({j["slug"] for j in jobs}), len(jobs))
+        _ = by_title
+
+
+class TestMergeHistory(unittest.TestCase):
+    def _raw(self, deadline, cancelled=False, positions=5):
+        return {"title": "Concours Test", "organization": "Org Test",
+                "positions": positions, "deadline": deadline,
+                "exam_date": None, "published_at": None, "grade": None,
+                "scale": None, "city": None, "region": None,
+                "cancelled": cancelled,
+                "source_url": "https://www.emploi-public.ma/fr/concours/detail/999",
+                "official_url": "https://www.emploi-public.ma/fr/concours/detail/999",
+                "pdf_url": None}
+
+    def test_deadline_extension_and_cancellation_history(self):
+        jobs, _, _ = update_jobs.merge_jobs(
+            [], [self._raw("2027-01-10")], META, "2026-12-29T10:00:00Z")
+        self.assertEqual(jobs[0]["status"], "active")
+        first_slug = jobs[0]["slug"]
+
+        # Deadline extended: same job, slug stable, history recorded.
+        jobs, _, _ = update_jobs.merge_jobs(
+            jobs, [self._raw("2027-01-25")], META, "2027-01-05T10:00:00Z")
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["slug"], first_slug)
+        types = [h["type"] for h in jobs[0]["history"]]
+        self.assertIn("deadline_changed", types)
+        change = [h for h in jobs[0]["history"] if h["type"] == "deadline_changed"][0]
+        self.assertEqual((change["old"], change["new"]), ("2027-01-10", "2027-01-25"))
+
+        # Then cancelled.
+        jobs, _, _ = update_jobs.merge_jobs(
+            jobs, [self._raw("2027-01-25", cancelled=True)], META,
+            "2027-01-06T10:00:00Z")
+        self.assertEqual(jobs[0]["status"], "cancelled")
+        self.assertIn("cancelled", [h["type"] for h in jobs[0]["history"]])
+
+    def test_expiry_without_deletion(self):
+        jobs, _, _ = update_jobs.merge_jobs(
+            [], [self._raw("2027-01-10")], META, "2026-12-29T10:00:00Z")
+        jobs, _, _ = update_jobs.merge_jobs(jobs, [], META, "2027-02-01T10:00:00Z")
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["status"], "expired")
+
+
+class TestGeneratePages(unittest.TestCase):
+    def _job(self, slug, status, deadline, title="Concours <script>alert(1)</script>"):
+        job = update_jobs.blank_job()
+        job.update({"id": slug, "slug": slug, "title": title,
+                    "organization": "Org & Fils", "positions": 3,
+                    "deadline": deadline, "status": status,
+                    "official_url": "https://example.ma/annonce",
+                    "source_url": "https://example.ma/annonce",
+                    "source_name": "example.ma",
+                    "first_seen_at": "2026-12-29T10:00:00Z",
+                    "last_verified_at": "2026-12-29T10:00:00Z"})
+        return job
+
+    def test_jobposting_only_for_active_and_escaping(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            jobs = [self._job("active-job", "active", "2027-06-01T16:30:00"),
+                    self._job("expired-job", "expired", "2026-01-01"),
+                    self._job("cancelled-job", "cancelled", "2027-06-01")]
+            jobs_path = tmp / "jobs.json"
+            jobs_path.write_text(json.dumps(
+                {"updated_at": "2026-12-29T10:00:00Z", "jobs": jobs}),
+                encoding="utf-8")
+            out = tmp / "public"
+            result = generate_pages.generate(jobs_path, out, today="2026-12-29")
+            self.assertEqual(result["pages"], 3)
+
+            active = (out / "concours/active-job/index.html").read_text(encoding="utf-8")
+            expired = (out / "concours/expired-job/index.html").read_text(encoding="utf-8")
+            cancelled = (out / "concours/cancelled-job/index.html").read_text(
+                encoding="utf-8")
+            self.assertIn('"@type": "JobPosting"', active)
+            self.assertNotIn("JobPosting", expired)
+            self.assertNotIn("JobPosting", cancelled)
+            self.assertIn("BreadcrumbList", active)
+            self.assertIn("cm_favorites", active)
+            # HTML escaping: raw script tag from the title must not appear.
+            self.assertNotIn("<script>alert(1)</script>", active)
+            self.assertIn("&lt;script&gt;", active)
+            self.assertIn("Org &amp; Fils", active)
+
+            sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
+            self.assertIn("/concours/active-job/", sitemap)
+            self.assertIn("/academy/", sitemap)
+            robots = (out / "robots.txt").read_text(encoding="utf-8")
+            self.assertIn("Sitemap: https://concours-maroc.kadri-y657.workers.dev/sitemap.xml",
+                          robots)
+
+            # Stale slug cleanup, confined to concours/.
+            jobs_path.write_text(json.dumps({"jobs": jobs[:1]}), encoding="utf-8")
+            result = generate_pages.generate(jobs_path, out, today="2026-12-29")
+            self.assertEqual(sorted(result["removed_stale"]),
+                             ["cancelled-job", "expired-job"])
+            self.assertFalse((out / "concours/expired-job").exists())
+            self.assertTrue((out / "concours/active-job/index.html").exists())
+
+    def test_empty_jobs_generates_clean_sitemap(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            jobs_path = tmp / "jobs.json"
+            jobs_path.write_text('{"updated_at": null, "jobs": []}', encoding="utf-8")
+            out = tmp / "public"
+            result = generate_pages.generate(jobs_path, out)
+            self.assertEqual(result["pages"], 0)
+            self.assertNotIn("/concours/", (out / "sitemap.xml").read_text(
+                encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    unittest.main()

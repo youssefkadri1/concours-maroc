@@ -1,0 +1,718 @@
+#!/usr/bin/env python3
+"""Fetch public job-competition listings and maintain public/jobs.json.
+
+Design rules (see docs/data-schema.md):
+- Python standard library only. No secrets, no login, no CAPTCHA bypass, ever.
+- Each source is independent: a failing source never erases existing data and
+  never stops the other sources. Writes are atomic (tmp file + os.replace).
+- robots.txt is fetched and honoured when reachable. If it cannot be fetched
+  (timeout / network error), we record that fact in public/data-status.json
+  and proceed cautiously against public listing pages only, at a low rate,
+  with an identifiable User-Agent. Rationale: the pages are public, we do not
+  circumvent any technical measure, and any 403/429 from the site stops that
+  source immediately. A 404 for robots.txt means "no restrictions" per the
+  robots exclusion standard. If robots.txt disallows a URL, we skip it.
+- Incomplete items (no title, no deadline, or no URL) go to data/review.json
+  and are never published. Nothing is guessed: unknown fields stay null/[].
+
+CLI:
+  python3 scripts/update_jobs.py [--dry-run] [--source NAME] [--max-pages N]
+  python3 scripts/update_jobs.py --offline-fixture tests/fixtures/x.html
+      Parse a local HTML file and print the result as JSON to stdout only.
+      Writes nothing, so test data can never pollute public/.
+"""
+
+import argparse
+import hashlib
+import html.parser
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCES_PATH = ROOT / "scripts" / "sources.json"
+JOBS_PATH = ROOT / "public" / "jobs.json"
+STATUS_PATH = ROOT / "public" / "data-status.json"
+REVIEW_PATH = ROOT / "data" / "review.json"
+
+USER_AGENT = "ConcoursMarocBot/1.0 (+https://github.com/youssefkadri1/concours-maroc)"
+TIMEOUT_S = 20
+MAX_RETRIES = 2          # retries after the first attempt
+DEFAULT_DELAY_S = 2.0    # minimum delay between requests to a source
+DEFAULT_MAX_PAGES = 5    # per category
+
+# --------------------------------------------------------------------------
+# Small helpers
+# --------------------------------------------------------------------------
+
+def now_iso():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def atomic_write_json(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+                   encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def load_json(path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def clean_url(url):
+    """Normalise a URL for identity hashing: drop fragment and tracking params."""
+    parts = urllib.parse.urlsplit(url.strip())
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query)
+             if not k.lower().startswith(("utm_", "fbclid", "gclid"))]
+    return urllib.parse.urlunsplit((
+        parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/") or "/",
+        urllib.parse.urlencode(query), ""))
+
+
+def stable_id(source_url, title=None, organization=None, deadline=None):
+    if source_url:
+        key = clean_url(source_url)
+    else:
+        key = "|".join(x or "" for x in (title, organization, deadline))
+    return hashlib.sha256(key.encode("utf-8")).hexdigest()[:16]
+
+
+def slugify(text, fallback_hash=""):
+    """Safe ASCII slug. Arabic titles latinize poorly, so a short hash is
+    appended whenever the latinized part is too short or a hash is given."""
+    norm = unicodedata.normalize("NFKD", text or "")
+    ascii_text = norm.encode("ascii", "ignore").decode("ascii").lower()
+    slug = re.sub(r"[^a-z0-9]+", "-", ascii_text).strip("-")[:70].strip("-")
+    if len(slug) < 8:
+        slug = ("concours-" + slug).strip("-")
+    if fallback_hash:
+        slug = f"{slug}-{fallback_hash[:6]}"
+    return slug or "concours"
+
+
+FRENCH_MONTHS = {
+    "janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4,
+    "mai": 5, "juin": 6, "juillet": 7, "août": 8, "aout": 8,
+    "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12,
+    "decembre": 12,
+}
+_MONTH_RE = "|".join(sorted(FRENCH_MONTHS, key=len, reverse=True))
+_DATE_FR_RE = re.compile(
+    r"(\d{1,2})\s+(" + _MONTH_RE + r")\s+(\d{4})"
+    r"(?:\s*[-–àa]\s*(\d{1,2})[:hH](\d{2}))?", re.IGNORECASE)
+_DATE_NUM_RE = re.compile(
+    r"(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?"
+    r"|(\d{1,2})[/.](\d{1,2})[/.](\d{4})(?:\s+(\d{1,2})[:hH](\d{2}))?")
+
+
+def parse_date(text):
+    """Parse a French ('12 janvier 2027 - 16:30') or numeric date.
+    Returns ISO 'YYYY-MM-DD' or 'YYYY-MM-DDTHH:MM:00' (local, as published),
+    or None. Times are kept exactly as the source states them."""
+    if not text:
+        return None
+    m = _DATE_FR_RE.search(text)
+    if m:
+        day, month, year = int(m.group(1)), FRENCH_MONTHS[m.group(2).lower()], int(m.group(3))
+        if m.group(4):
+            return f"{year:04d}-{month:02d}-{day:02d}T{int(m.group(4)):02d}:{m.group(5)}:00"
+        return f"{year:04d}-{month:02d}-{day:02d}"
+    m = _DATE_NUM_RE.search(text)
+    if m:
+        if m.group(1):
+            year, month, day = int(m.group(1)), int(m.group(2)), int(m.group(3))
+            hh, mm = m.group(4), m.group(5)
+        else:
+            day, month, year = int(m.group(6)), int(m.group(7)), int(m.group(8))
+            hh, mm = m.group(9), m.group(10)
+        if not (1 <= month <= 12 and 1 <= day <= 31):
+            return None
+        if hh:
+            return f"{year:04d}-{month:02d}-{day:02d}T{int(hh):02d}:{mm}:00"
+        return f"{year:04d}-{month:02d}-{day:02d}"
+    return None
+
+
+def date_part(iso):
+    return (iso or "")[:10]
+
+
+# --------------------------------------------------------------------------
+# Generic listing parser (link/text based, no assumed CSS classes)
+# --------------------------------------------------------------------------
+
+# A detail link points at one announcement, not at a list/search/pagination
+# page. Documented heuristic: the path mentions concours/annonce/emploi/
+# recrutement AND (contains a numeric id, or detail/show/view/fiche), or the
+# query carries an id-like parameter on such a path. PDF links are captured
+# separately as pdf_url candidates, never as the detail link.
+_DETAIL_PATH_RE = re.compile(
+    r"/(concours|annonce|annonces|emploi|emplois|recrutement|offre|offres)"
+    r"[^?#]*?(\d{2,}|detail|details|détail|show|view|fiche)", re.IGNORECASE)
+_EXCLUDE_RE = re.compile(
+    r"(concours-liste|liste|list|search|recherche|login|connexion|register|"
+    r"inscription-compte|page=\d+|/fr/?$|/ar/?$)", re.IGNORECASE)
+_GENERIC_LINK_TEXT = {
+    "annonce", "détails", "details", "détail", "detail", "voir", "voir l'annonce",
+    "plus de détails", "lire la suite", "consulter", "postuler", "المزيد",
+    "التفاصيل", "عرض الإعلان", "الإعلان",
+}
+_CANCEL_RE = re.compile(
+    r"(annulation|annulé|annulee|annulée|ألغيت|إلغاء|ملغاة|ملغي)", re.IGNORECASE)
+
+
+class _ListingParser(html.parser.HTMLParser):
+    """Collect an ordered stream of text chunks, headings and anchors."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.events = []        # ("text", str) | ("heading", str) | ("a", href, text)
+        self._skip = 0          # inside script/style
+        self._anchor = None     # [href, [text parts]]
+        self._heading = None    # [text parts]
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self._skip += 1
+        elif tag == "a":
+            href = dict(attrs).get("href") or ""
+            self._anchor = [href, []]
+        elif tag in ("h1", "h2", "h3", "h4"):
+            self._heading = []
+        elif tag in ("br", "p", "div", "li", "tr", "article", "section"):
+            self.events.append(("text", "\n"))
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript") and self._skip:
+            self._skip -= 1
+        elif tag == "a" and self._anchor is not None:
+            href, parts = self._anchor
+            self.events.append(("a", href, " ".join("".join(parts).split())))
+            self._anchor = None
+        elif tag in ("h1", "h2", "h3", "h4") and self._heading is not None:
+            text = " ".join("".join(self._heading).split())
+            if text:
+                self.events.append(("heading", text))
+            self._heading = None
+
+    def handle_data(self, data):
+        if self._skip:
+            return
+        if self._anchor is not None:
+            self._anchor[1].append(data)
+        if self._heading is not None:
+            self._heading.append(data)
+            return  # heading event carries the text; avoid leaking it into
+            # the previous card's segment before the heading boundary
+        if data.strip():
+            self.events.append(("text", data))
+
+
+def _is_detail_link(href):
+    if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
+        return False
+    if href.lower().split("?")[0].endswith(".pdf"):
+        return False
+    if _EXCLUDE_RE.search(href):
+        return False
+    return bool(_DETAIL_PATH_RE.search(href))
+
+
+def _labelled(lines, labels):
+    for line in lines:
+        for label in labels:
+            m = re.match(r"\s*" + label + r"\s*[:：]\s*(.+)", line, re.IGNORECASE)
+            if m and m.group(1).strip():
+                return m.group(1).strip()
+    return None
+
+
+def _extract_fields(card_text, title):
+    """Pull structured fields out of one card's text. Missing -> None/[].
+    Nothing is inferred beyond what the text literally states."""
+    lines = [ln.strip() for ln in card_text.splitlines() if ln.strip()]
+    joined = " ".join(lines)
+    fields = {}
+
+    m = re.search(r"(\d+)\s*(?:postes?|منصباً|منصبا|مناصب|منصب)\b", joined, re.IGNORECASE)
+    fields["positions"] = int(m.group(1)) if m else None
+
+    def dated(labels):
+        for label in labels:
+            m = re.search(label + r"[^0-9]{0,30}(.{0,40})", joined, re.IGNORECASE)
+            if m:
+                d = parse_date(m.group(1)) or parse_date(joined[m.start():m.start() + 90])
+                if d:
+                    return d
+        return None
+
+    fields["deadline"] = dated([
+        r"limite de dépôt", r"date limite(?: de dépôt| de candidature)?",
+        r"dernier délai", r"آخر أجل(?: لإيداع الترشيحات| للترشيح)?", r"أجل إيداع"])
+    fields["exam_date"] = dated([
+        r"date du concours", r"date de l['’]épreuve", r"تاريخ المباراة",
+        r"تاريخ إجراء المباراة"])
+    fields["published_at"] = dated([
+        r"publié le", r"date de publication", r"تاريخ النشر"])
+
+    fields["organization"] = _labelled(lines, [
+        r"organisme", r"administration", r"établissement", r"المؤسسة", r"الجهة المنظمة"])
+    if not fields["organization"]:
+        # First line that is not the title and carries no known keyword is
+        # usually the organisation name on emploi-public style cards.
+        noise = re.compile(
+            r"(postes?|limite|date|annonce|concours|pdf|détails|details|"
+            r"منصب|أجل|المباراة)", re.IGNORECASE)
+        for line in lines:
+            if line != title and len(line) >= 3 and not noise.search(line) \
+                    and not parse_date(line):
+                fields["organization"] = line
+                break
+
+    fields["grade"] = _labelled(lines, [r"grade", r"الدرجة", r"الإطار"])
+    scale = _labelled(lines, [r"échelle", r"echelle", r"السلم"])
+    if scale:
+        m = re.search(r"\d+", scale)
+        fields["scale"] = int(m.group()) if m else None
+    else:
+        fields["scale"] = None
+    fields["city"] = _labelled(lines, [r"ville", r"lieu", r"المدينة", r"مكان التعيين"])
+    fields["region"] = _labelled(lines, [r"région", r"region", r"الجهة"])
+    fields["cancelled"] = bool(_CANCEL_RE.search(joined))
+    return fields
+
+
+def parse_listing(html_text, base_url):
+    """Parse one listing page into raw item dicts.
+
+    Card segmentation (link/text based, no assumed CSS classes). On
+    emploi-public style pages the fields precede a generic "Annonce" link
+    at the end of the card, and the card begins with a heading; on other
+    pages the title itself is the link at the start of the card. So:
+    - if a heading sits between the previous detail link and this one,
+      the card is heading..link (link-at-end layout);
+    - else the card is link..next heading / next different detail link
+      (title-link layout);
+    - if the page has no headings at all, assume link-at-end and take the
+      text since the previous detail link.
+    A PDF link trailing the card (before the next heading/link) is kept as
+    pdf_url. If the link text is generic ("Annonce", "Détails"...), the
+    nearest preceding heading is the title.
+    """
+    parser = _ListingParser()
+    parser.feed(html_text)
+    events = parser.events
+    heading_idxs = [i for i, ev in enumerate(events) if ev[0] == "heading"]
+
+    # Index detail-link events, remembering the last heading before each.
+    starts = []  # (event_index, href, link_text, last_heading, last_heading_idx)
+    last_heading, last_heading_idx = None, None
+    for i, ev in enumerate(events):
+        if ev[0] == "heading":
+            last_heading, last_heading_idx = ev[1], i
+        elif ev[0] == "a" and _is_detail_link(ev[1]):
+            starts.append((i, ev[1], ev[2], last_heading, last_heading_idx))
+
+    items, seen = [], set()
+    for n, (idx, href, link_text, heading, heading_idx) in enumerate(starts):
+        prev_idx = starts[n - 1][0] if n else -1
+        source_url = urllib.parse.urljoin(base_url, href)
+        if heading_idx is not None and heading_idx > prev_idx:
+            seg_start, seg_end = heading_idx, idx + 1
+        elif not heading_idxs:
+            seg_start, seg_end = prev_idx + 1, idx + 1
+        else:
+            seg_start = idx
+            # A heading immediately wrapping this link repeats the link text;
+            # it is this card's title, not the next card's boundary.
+            ends = [h for h in heading_idxs
+                    if h > idx and events[h][1] != link_text.strip()]
+            ends += [s[0] for s in starts[n + 1:]
+                     if clean_url(urllib.parse.urljoin(base_url, s[1]))
+                     != clean_url(source_url)]
+            seg_end = min(ends) if ends else len(events)
+        chunks, pdf_url = [], None
+        for ev in events[seg_start:seg_end]:
+            if ev[0] in ("text", "heading"):
+                chunks.append(ev[1])
+            elif ev[0] == "a":
+                if ev[2]:
+                    chunks.append(ev[2])
+                if ev[1].lower().split("?")[0].endswith(".pdf") and not pdf_url:
+                    pdf_url = urllib.parse.urljoin(base_url, ev[1])
+        if pdf_url is None:
+            # Trailing PDF link right after the card (link-at-end layout).
+            for ev in events[seg_end:]:
+                if ev[0] == "heading" or (ev[0] == "a" and _is_detail_link(ev[1])):
+                    break
+                if ev[0] == "a" and ev[1].lower().split("?")[0].endswith(".pdf"):
+                    pdf_url = urllib.parse.urljoin(base_url, ev[1])
+                    break
+        card_text = "\n".join(chunks)
+
+        title = link_text.strip()
+        if not title or title.lower() in _GENERIC_LINK_TEXT:
+            title = (heading or "").strip()
+        if clean_url(source_url) in seen:
+            continue  # same announcement linked twice on the page
+        seen.add(clean_url(source_url))
+
+        fields = _extract_fields(card_text, title)
+        items.append({
+            "title": title or None,
+            "source_url": source_url,
+            "official_url": source_url,
+            "pdf_url": pdf_url,
+            **fields,
+        })
+    return items
+
+
+# --------------------------------------------------------------------------
+# Job schema / merging
+# --------------------------------------------------------------------------
+
+JOB_FIELDS = [
+    "id", "slug", "title", "organization", "positions", "grade", "scale",
+    "specialties", "diplomas", "conditions", "age_min", "age_max", "city",
+    "region", "sector", "category", "published_at", "deadline", "exam_date",
+    "documents", "apply_method", "official_url", "pdf_url", "source_url",
+    "source_name", "status", "first_seen_at", "last_seen_at",
+    "last_verified_at", "history",
+]
+_LIST_FIELDS = {"specialties", "diplomas", "documents", "history"}
+
+
+def blank_job():
+    return {f: ([] if f in _LIST_FIELDS else None) for f in JOB_FIELDS}
+
+
+def is_publishable(raw):
+    """Essential fields only. Anything missing goes to review, unpublished."""
+    return bool(raw.get("title") and raw.get("deadline") and raw.get("source_url"))
+
+
+def merge_jobs(existing_jobs, raw_items, source_meta, seen_at):
+    """Merge freshly seen raw items into existing jobs.
+
+    Returns (jobs, review_items, stats). Existing jobs not seen this run are
+    kept untouched except expiry-by-deadline. Changes to deadline / title /
+    positions / cancellation are recorded in history[].
+    """
+    by_id = {j["id"]: j for j in existing_jobs}
+    used_slugs = {j["slug"] for j in existing_jobs}
+    review, stats = [], {"new": 0, "updated": 0, "cancelled": 0, "review": 0}
+    today = seen_at[:10]
+
+    for raw in raw_items:
+        if not is_publishable(raw):
+            review.append({
+                "reason": "missing essential field(s): " + ", ".join(
+                    f for f in ("title", "deadline", "source_url") if not raw.get(f)),
+                "source_name": source_meta.get("source_name"),
+                "seen_at": seen_at,
+                "raw": {k: raw.get(k) for k in
+                        ("title", "organization", "positions", "deadline",
+                         "exam_date", "source_url", "pdf_url")},
+            })
+            stats["review"] += 1
+            continue
+
+        jid = stable_id(raw["source_url"], raw.get("title"),
+                        raw.get("organization"), raw.get("deadline"))
+        job = by_id.get(jid)
+        if job is None:
+            job = blank_job()
+            job.update({
+                "id": jid,
+                "status": "active",
+                "first_seen_at": seen_at,
+                "history": [{"at": seen_at, "type": "first_seen",
+                             "old": None, "new": raw.get("deadline")}],
+            })
+            slug = slugify(raw["title"])
+            if slug in used_slugs:
+                slug = slugify(raw["title"], fallback_hash=jid)
+            job["slug"] = slug
+            used_slugs.add(slug)
+            by_id[jid] = job
+            stats["new"] += 1
+        else:
+            stats["updated"] += 1
+
+        # Record meaningful changes before overwriting.
+        for field, change_type in (("deadline", "deadline_changed"),
+                                   ("title", "title_changed"),
+                                   ("positions", "positions_changed")):
+            if raw.get(field) is not None and job.get(field) not in (None, raw[field]):
+                job["history"].append({
+                    "at": seen_at, "type": change_type,
+                    "old": job[field], "new": raw[field]})
+        if raw.get("cancelled") and job.get("status") != "cancelled":
+            job["history"].append({
+                "at": seen_at, "type": "cancelled",
+                "old": job.get("status"), "new": "cancelled"})
+            job["status"] = "cancelled"
+            stats["cancelled"] += 1
+
+        for field in ("title", "organization", "positions", "grade", "scale",
+                      "city", "region", "published_at", "deadline",
+                      "exam_date", "official_url", "pdf_url", "source_url"):
+            if raw.get(field) is not None:
+                job[field] = raw[field]
+        job["sector"] = source_meta.get("sector") or job.get("sector")
+        job["category"] = source_meta.get("category") or job.get("category")
+        job["source_name"] = source_meta.get("source_name") or job.get("source_name")
+        job["last_seen_at"] = seen_at
+        job["last_verified_at"] = seen_at
+        if job["status"] == "expired" and date_part(job["deadline"]) >= today:
+            # Deadline was extended past today: reactivate, with history.
+            job["history"].append({"at": seen_at, "type": "reactivated",
+                                   "old": "expired", "new": "active"})
+            job["status"] = "active"
+
+    # Expiry is a fact of the calendar, applied even to unseen jobs; jobs are
+    # archived (status=expired), never deleted immediately.
+    for job in by_id.values():
+        if job.get("status") == "active" and job.get("deadline") \
+                and date_part(job["deadline"]) < today:
+            job["status"] = "expired"
+            job["history"].append({"at": seen_at, "type": "expired",
+                                   "old": "active", "new": "expired"})
+
+    jobs = sorted(by_id.values(),
+                  key=lambda j: (j.get("status") != "active",
+                                 j.get("deadline") or "9999", j.get("title") or ""))
+    # Keep a stable field order in the output file.
+    jobs = [{f: j.get(f) for f in JOB_FIELDS} for j in jobs]
+    return jobs, review, stats
+
+
+# --------------------------------------------------------------------------
+# Fetching (polite, bounded, robots-aware)
+# --------------------------------------------------------------------------
+
+class FetchError(Exception):
+    pass
+
+
+def http_get(url, timeout=TIMEOUT_S):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": USER_AGENT,
+        "Accept": "text/html,application/xhtml+xml",
+        "Accept-Language": "fr,ar;q=0.8",
+    })
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        charset = resp.headers.get_content_charset() or "utf-8"
+        return resp.read().decode(charset, errors="replace")
+
+
+def fetch_with_retries(url, delay_s, state):
+    """GET with >=delay between requests, limited retries + backoff.
+    403/429 are a hard stop for the source (no retry, no circumvention)."""
+    last_err = None
+    for attempt in range(MAX_RETRIES + 1):
+        wait = delay_s - (time.monotonic() - state.get("last_request", 0))
+        if state.get("last_request") and wait > 0:
+            time.sleep(wait)
+        state["last_request"] = time.monotonic()
+        try:
+            return http_get(url)
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429):
+                raise FetchError(f"HTTP {e.code} (blocked/rate-limited; stopping source)")
+            if e.code < 500:
+                raise FetchError(f"HTTP {e.code}")
+            last_err = FetchError(f"HTTP {e.code}")
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            last_err = FetchError(f"{type(e).__name__}: {getattr(e, 'reason', e)}")
+        if attempt < MAX_RETRIES:
+            time.sleep(2 * (attempt + 1))  # backoff 2s, 4s
+    raise last_err or FetchError("fetch failed")
+
+
+def check_robots(source, delay_s, state):
+    """Return (robot_parser_or_None, status_string).
+    See module docstring for the unreachable-robots decision."""
+    robots_url = source.get("robots_url")
+    if not robots_url:
+        return None, "not_configured"
+    try:
+        text = fetch_with_retries(robots_url, delay_s, state)
+    except FetchError as e:
+        if "HTTP 404" in str(e):
+            return None, "absent_404_no_restrictions"
+        return None, f"unreachable ({e}); proceeding cautiously on public pages only"
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse(text.splitlines())
+    return rp, "fetched_and_respected"
+
+
+def fetch_source(source, max_pages, delay_s):
+    """Fetch all categories of one source. Returns (raw_items_with_meta, info).
+    Raises FetchError only if every category failed."""
+    state = {}
+    rp, robots_status = check_robots(source, delay_s, state)
+    items, errors, pages_fetched = [], [], 0
+    for category in source.get("categories", []):
+        seen_ids = set()
+        for page in range(1, max_pages + 1):
+            url = category["url_template"].format(page=page)
+            if rp is not None and not rp.can_fetch(USER_AGENT, url):
+                errors.append(f"{category['id']}: disallowed by robots.txt")
+                break
+            try:
+                html_text = fetch_with_retries(url, delay_s, state)
+            except FetchError as e:
+                errors.append(f"{category['id']} p{page}: {e}")
+                break
+            pages_fetched += 1
+            page_items = parse_listing(html_text, source.get("base_url") or url)
+            new_items = []
+            for it in page_items:
+                key = clean_url(it["source_url"])
+                if key not in seen_ids:
+                    seen_ids.add(key)
+                    it["_meta"] = {
+                        "source_name": source.get("source_name"),
+                        "sector": category.get("sector"),
+                        "category": category.get("label") or category.get("id"),
+                    }
+                    new_items.append(it)
+            items.extend(new_items)
+            if not new_items:
+                break  # empty / repeated page: stop paginating this category
+    info = {"robots": robots_status, "pages_fetched": pages_fetched,
+            "items_found": len(items), "errors": errors}
+    if pages_fetched == 0 and errors:
+        raise FetchError("; ".join(errors))
+    return items, info
+
+
+# --------------------------------------------------------------------------
+# Main
+# --------------------------------------------------------------------------
+
+def run(args):
+    sources = load_json(SOURCES_PATH, {"sources": []}).get("sources", [])
+    existing = load_json(JOBS_PATH, {"updated_at": None, "jobs": []})
+    jobs = existing.get("jobs", [])
+    prev_status = load_json(STATUS_PATH, {"sources": {}})
+    status = {"updated_at": now_iso(), "sources": dict(prev_status.get("sources", {}))}
+    all_review, any_success = [], False
+
+    for source in sources:
+        name = source.get("name")
+        if not source.get("enabled"):
+            status["sources"][name] = {"enabled": False,
+                                       "note": "disabled; not fetched"}
+            continue
+        if args.source and args.source != name:
+            continue
+        entry = status["sources"].get(name, {})
+        entry["enabled"] = True
+        entry["last_attempt_at"] = now_iso()
+        try:
+            items, info = fetch_source(source, args.max_pages, args.delay)
+        except FetchError as e:
+            # Failure keeps the last good data untouched; record and move on.
+            entry.update({"last_error_at": now_iso(), "last_error": str(e)[:300]})
+            status["sources"][name] = entry
+            print(f"[{name}] FAILED: {e} (existing data kept)", file=sys.stderr)
+            continue
+        any_success = True
+        seen_at = now_iso()
+        # Merge per category meta, preserving independence of items.
+        by_meta = {}
+        for it in items:
+            meta = it.pop("_meta", {})
+            by_meta.setdefault(json.dumps(meta, sort_keys=True), (meta, []))[1].append(it)
+        totals = {"new": 0, "updated": 0, "cancelled": 0, "review": 0}
+        for meta, group in by_meta.values():
+            jobs, review, stats = merge_jobs(jobs, group, meta, seen_at)
+            all_review.extend(review)
+            for k in totals:
+                totals[k] += stats[k]
+        entry.update({
+            "last_success_at": seen_at, "last_error": None,
+            "robots": info["robots"], "pages_fetched": info["pages_fetched"],
+            "items_found": info["items_found"],
+            "partial_errors": info["errors"], **totals,
+        })
+        status["sources"][name] = entry
+        print(f"[{name}] ok: {info['items_found']} items, {totals}")
+
+    status["total_jobs"] = len(jobs)
+    status["active_jobs"] = sum(1 for j in jobs if j.get("status") == "active")
+
+    if args.dry_run:
+        print(json.dumps({"dry_run": True, "total_jobs": len(jobs),
+                          "review_items": len(all_review), "status": status},
+                         ensure_ascii=False, indent=2))
+        return 0
+
+    # updated_at only advances when a fetch actually succeeded; otherwise the
+    # file keeps honestly showing the age of the last good data.
+    updated_at = now_iso() if any_success else existing.get("updated_at")
+    atomic_write_json(JOBS_PATH, {"updated_at": updated_at, "jobs": jobs})
+    atomic_write_json(STATUS_PATH, status)
+
+    if all_review:
+        review_doc = load_json(REVIEW_PATH, {"updated_at": None, "items": []})
+        known = {json.dumps(i.get("raw"), sort_keys=True) for i in review_doc["items"]}
+        for item in all_review:
+            if json.dumps(item["raw"], sort_keys=True) not in known:
+                review_doc["items"].append(item)
+        review_doc["items"] = review_doc["items"][-500:]
+        review_doc["updated_at"] = now_iso()
+        atomic_write_json(REVIEW_PATH, review_doc)
+
+    # Regenerate detail pages + sitemap/robots, and social drafts (preview).
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import generate_pages
+    import social_preview
+    generate_pages.generate(JOBS_PATH, ROOT / "public")
+    social_preview.write_drafts(JOBS_PATH, ROOT / "data" / "social-drafts.md")
+    print(f"done: {len(jobs)} jobs ({status['active_jobs']} active), "
+          f"{len(all_review)} to review")
+    return 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--dry-run", action="store_true",
+                    help="fetch and merge in memory; write nothing")
+    ap.add_argument("--source", help="only run this source (by name)")
+    ap.add_argument("--max-pages", type=int, default=DEFAULT_MAX_PAGES,
+                    help="max listing pages per category (default 5)")
+    ap.add_argument("--delay", type=float, default=DEFAULT_DELAY_S,
+                    help="min seconds between requests (default 2)")
+    ap.add_argument("--offline-fixture",
+                    help="parse a local HTML file, print JSON to stdout, write nothing")
+    args = ap.parse_args(argv)
+    if args.delay < 0:
+        ap.error("--delay must be >= 0")
+    if args.offline_fixture:
+        html_text = Path(args.offline_fixture).read_text(encoding="utf-8")
+        items = parse_listing(html_text, "https://www.emploi-public.ma")
+        print(json.dumps(items, ensure_ascii=False, indent=2))
+        return 0
+    return run(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

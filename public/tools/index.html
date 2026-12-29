@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأدوات المجانية | Concours Maroc</title>
+<meta name="description" content="أدوات مجانية تعمل محلياً في متصفحك: حساب العمر، العد التنازلي للآجال، قائمة الوثائق، منشئ CV، رسالة تحفيزية وطلب خطي، وضغط الصور.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/academy-tools.css">
+<script>
+try{var t=localStorage.getItem("cm_theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img id="brandLogo" src="/assets/img/logo.svg" alt="" width="38" height="38">
+      <span>Concours Maroc<small>مباريات التوظيف بالمغرب</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="/">الرئيسية</a>
+      <a href="/#jobs">المباريات</a>
+      <a href="/#eligibility">الأهلية</a>
+      <a href="/academy/">الأكاديمية</a>
+      <a href="/tools/" aria-current="page">الأدوات</a>
+    </nav>
+    <button type="button" class="theme-btn" id="themeToggle" aria-label="تبديل الوضع الليلي">🌙 الوضع الليلي</button>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero">
+    <h1>🧰 أدوات المترشّح</h1>
+    <p>ستّ أدوات عملية تعمل كلّها محلياً داخل متصفحك: لا يُرفع أيّ ملف أو معلومة إلى خادم، ولا حاجة لحساب أو تسجيل.</p>
+  </section>
+
+  <nav class="chips" aria-label="التنقل بين الأدوات">
+    <a href="#ageCard">🎂 حساب العمر</a>
+    <a href="#deadlineCard">⏳ العدّ التنازلي</a>
+    <a href="#docsCard">🗂️ قائمة الوثائق</a>
+    <a href="#cvCard">📄 منشئ CV</a>
+    <a href="#letterCard">✉️ رسالة تحفيزية / طلب خطي</a>
+    <a href="#imageCard">🖼️ ضغط الصور</a>
+  </nav>
+
+  <!-- 1) حساب العمر -->
+  <section class="card" id="ageCard" aria-labelledby="ageTitle">
+    <h2 id="ageTitle">🎂 حساب العمر عند تاريخ معيّن</h2>
+    <p class="muted">مفيد للتحقق من شرط السنّ في إعلان مباراة: أدخل تاريخ ميلادك والتاريخ المرجعي (مثلاً آخر أجل للإيداع أو يوم الاختبار).</p>
+    <div class="grid cols-2">
+      <div>
+        <label for="birthDate">تاريخ الميلاد</label>
+        <input type="date" id="birthDate">
+      </div>
+      <div>
+        <label for="atDate">العمر عند تاريخ</label>
+        <input type="date" id="atDate">
+      </div>
+    </div>
+    <button type="button" class="btn" id="ageBtn">احسب العمر</button>
+    <div class="result-box" id="ageResult" aria-live="polite"></div>
+  </section>
+
+  <!-- 2) العد التنازلي -->
+  <section class="card" id="deadlineCard" aria-labelledby="deadlineTitle">
+    <h2 id="deadlineTitle">⏳ المدة المتبقية لأجل</h2>
+    <p class="muted">أدخل تاريخ وساعة آخر أجل (إيداع ملف، اختبار…) وسيُحدَّث العدّ التنازلي مباشرة كل ثانية.</p>
+    <label for="deadlineInput">التاريخ والوقت المستهدف</label>
+    <input type="datetime-local" id="deadlineInput">
+    <div class="btn-row">
+      <button type="button" class="btn" id="deadlineBtn">ابدأ العدّ التنازلي</button>
+      <button type="button" class="btn secondary" id="deadlineStopBtn" disabled>إيقاف</button>
+    </div>
+    <div class="result-box" id="deadlineResult" aria-live="polite"></div>
+  </section>
+
+  <!-- 3) قائمة الوثائق -->
+  <section class="card" id="docsCard" aria-labelledby="docsTitle">
+    <h2 id="docsTitle">🗂️ قائمة وثائق ملف الترشيح</h2>
+    <p class="muted no-print">قائمة عامة قابلة للتخصيص: علّم على ما جهّزته، أضف أو احذف عناصر. تُحفظ تلقائياً على جهازك. <strong>تحقّق دائماً من الوثائق المطلوبة في إعلان المباراة الرسمي</strong>، فقد تختلف من مباراة لأخرى.</p>
+    <div class="progress-wrap no-print" role="progressbar" id="docsProgressBar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="تقدّم تجهيز الوثائق">
+      <div class="progress-bar" id="docsProgressFill"></div>
+    </div>
+    <p class="muted no-print" id="docsProgressText" aria-live="polite"></p>
+    <div id="docsList"></div>
+    <div class="no-print">
+      <label for="newDocInput">إضافة وثيقة</label>
+      <div class="btn-row">
+        <input type="text" id="newDocInput" placeholder="مثال: شهادة السكنى" style="flex:1; min-width:200px">
+        <button type="button" class="btn small" id="addDocBtn">➕ أضف</button>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn secondary" id="printDocsBtn">🖨️ طباعة القائمة</button>
+        <button type="button" class="btn danger" id="resetDocsBtn">استعادة القائمة الافتراضية</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) منشئ CV -->
+  <section class="card" id="cvCard" aria-labelledby="cvTitle">
+    <h2 id="cvTitle">📄 منشئ السيرة الذاتية (CV)</h2>
+    <p class="muted no-print">املأ الحقول وستتحدّث المعاينة مباشرة. للطباعة أو الحفظ PDF: زرّ «طباعة / حفظ PDF» ثم اختر «حفظ بصيغة PDF» في نافذة الطباعة. كل شيء يبقى على جهازك.</p>
+    <div class="grid cols-2 no-print">
+      <div>
+        <label for="cvLang">لغة السيرة الذاتية</label>
+        <select id="cvLang">
+          <option value="ar" selected>العربية (RTL)</option>
+          <option value="fr">Français (LTR)</option>
+        </select>
+        <label for="cvName">الاسم الكامل</label>
+        <input type="text" id="cvName" placeholder="مثال: يوسف العلوي" autocomplete="name">
+        <label for="cvRole">المهنة / المنصب المستهدف</label>
+        <input type="text" id="cvRole" placeholder="مثال: تقني في المعلوميات">
+        <label for="cvContact">معلومات التواصل (هاتف • بريد • مدينة)</label>
+        <input type="text" id="cvContact" placeholder="06 XX XX XX XX • email@exemple.ma • الرباط">
+        <label for="cvSummary">نبذة مختصرة</label>
+        <textarea id="cvSummary" placeholder="سطرين أو ثلاثة عن خبرتك وهدفك المهني…"></textarea>
+      </div>
+      <div>
+        <label for="cvExperience">الخبرة المهنية (سطر لكل تجربة)</label>
+        <textarea id="cvExperience" placeholder="2023–2025: تقني صيانة — شركة X، الدار البيضاء"></textarea>
+        <label for="cvEducation">التعليم والشهادات (سطر لكل شهادة)</label>
+        <textarea id="cvEducation" placeholder="2022: دبلوم تقني متخصص — معهد Y"></textarea>
+        <label for="cvSkills">المهارات (سطر لكل مهارة)</label>
+        <textarea id="cvSkills" placeholder="إتقان برامج المكتبيات"></textarea>
+        <label for="cvLanguages">اللغات (سطر لكل لغة)</label>
+        <textarea id="cvLanguages" placeholder="العربية: اللغة الأم"></textarea>
+      </div>
+    </div>
+    <h3 class="no-print">المعاينة الحية</h3>
+    <div class="cv-preview" id="cvPreview" dir="rtl" lang="ar" aria-label="معاينة السيرة الذاتية"></div>
+    <div class="btn-row no-print">
+      <button type="button" class="btn" id="printCvBtn">🖨️ طباعة / حفظ PDF</button>
+    </div>
+  </section>
+
+  <!-- 5) رسالة تحفيزية / طلب خطي -->
+  <section class="card" id="letterCard" aria-labelledby="letterTitle">
+    <h2 id="letterTitle">✉️ رسالة تحفيزية وطلب خطي</h2>
+    <p class="muted">اختر نوع النص ولغته واملأ الحقول، ثم عدّل النص المولَّد بحرية قبل نسخه أو طباعته. راجع النص دائماً وكيّفه مع المباراة أو المنصب المعني.</p>
+    <div class="grid cols-2">
+      <div>
+        <label for="letterType">نوع النص</label>
+        <select id="letterType">
+          <option value="motivation" selected>رسالة تحفيزية</option>
+          <option value="demande">طلب خطي (طلب الترشيح / المشاركة)</option>
+        </select>
+        <label for="letterLang">اللغة</label>
+        <select id="letterLang">
+          <option value="ar" selected>العربية</option>
+          <option value="fr">Français</option>
+        </select>
+        <label for="letterName">اسمك الكامل</label>
+        <input type="text" id="letterName" placeholder="مثال: يوسف العلوي" autocomplete="name">
+        <label for="letterCity">مدينتك</label>
+        <input type="text" id="letterCity" placeholder="مثال: الرباط">
+      </div>
+      <div>
+        <label for="letterOrg">المؤسسة / الجهة الموجَّه إليها</label>
+        <input type="text" id="letterOrg" placeholder="مثال: وزارة … / شركة …">
+        <label for="letterPosition">المنصب أو المباراة</label>
+        <input type="text" id="letterPosition" placeholder="مثال: تقني من الدرجة الثالثة">
+        <label for="letterProfile">شهادتك أو خبرتك باختصار</label>
+        <input type="text" id="letterProfile" placeholder="مثال: حاصل على دبلوم تقني متخصص في المعلوميات">
+        <label for="letterContact">الهاتف والبريد الإلكتروني</label>
+        <input type="text" id="letterContact" placeholder="06 XX XX XX XX • email@exemple.ma">
+      </div>
+    </div>
+    <button type="button" class="btn" id="genLetterBtn">✍️ توليد النص</button>
+    <label for="letterText">النص المولَّد (قابل للتحرير)</label>
+    <textarea id="letterText" style="min-height:340px" placeholder="اضغط «توليد النص» وسيظهر هنا…"></textarea>
+    <div class="btn-row">
+      <button type="button" class="btn secondary" id="copyLetterBtn">📋 نسخ النص</button>
+      <button type="button" class="btn secondary" id="printLetterBtn">🖨️ طباعة النص</button>
+      <span class="muted" id="copyFeedback" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <!-- 6) ضغط الصور -->
+  <section class="card" id="imageCard" aria-labelledby="imageTitle">
+    <h2 id="imageTitle">🖼️ تصغير وضغط الصور</h2>
+    <p class="muted">مفيد لتجهيز صورة أو وثيقة ممسوحة بحجم يقبله موقع الترشيح. <strong>المعالجة محلية 100٪</strong>: صورتك لا تغادر جهازك ولا تُرفع إلى أيّ خادم.</p>
+    <label for="imgFile">اختر صورة (JPG / PNG / WebP…)</label>
+    <input type="file" id="imgFile" accept="image/*">
+    <div class="grid cols-3">
+      <div>
+        <label for="imgWidth">العرض الأقصى (بكسل)</label>
+        <input type="number" id="imgWidth" value="1200" min="50" max="8000" step="10">
+      </div>
+      <div>
+        <label for="imgQuality">الجودة: <span id="imgQualityVal">80</span>٪</label>
+        <input type="range" id="imgQuality" min="10" max="100" value="80">
+      </div>
+      <div>
+        <label for="imgFormat">صيغة الإخراج</label>
+        <select id="imgFormat">
+          <option value="image/jpeg" selected>JPEG (حجم صغير)</option>
+          <option value="image/webp">WebP (إن دعمها المتصفح)</option>
+          <option value="image/png">PNG (جودة كاملة، حجم أكبر)</option>
+        </select>
+      </div>
+    </div>
+    <button type="button" class="btn" id="compressBtn" disabled>ضغط الصورة</button>
+    <div class="result-box" id="imgResult" aria-live="polite"></div>
+    <div class="img-compare" id="imgCompare" hidden>
+      <figure>
+        <img id="imgBefore" alt="الصورة الأصلية قبل الضغط">
+        <figcaption id="imgBeforeInfo"></figcaption>
+      </figure>
+      <figure>
+        <img id="imgAfter" alt="الصورة بعد الضغط">
+        <figcaption id="imgAfterInfo"></figcaption>
+      </figure>
+    </div>
+    <div class="btn-row">
+      <a class="btn" id="imgDownload" href="#" download="image-compressee.jpg" hidden>⬇️ تنزيل الصورة المضغوطة</a>
+    </div>
+    <div class="note" role="note">
+      ملاحظة: دمج ملفات PDF أو ضغطها <strong>غير متوفر حالياً</strong> في هذه الصفحة (يتطلب مكتبة خارجية). يمكنك ضغط صور الوثائق قبل تحويلها إلى PDF بأداة من اختيارك.
+    </div>
+  </section>
+</main>
+
+<!-- منطقة طباعة الرسالة (تُملأ قبل الطباعة) -->
+<div class="print-area" id="letterPrintArea" aria-hidden="true"></div>
+
+<footer class="site-footer">
+  Concours Maroc — موقع مستقل غير تابع لأيّ جهة حكومية. كل الأدوات تعمل محلياً في متصفحك.
+</footer>
+
+<nav class="bottom-nav" aria-label="التنقل السفلي">
+  <a href="/"><span class="ico" aria-hidden="true">🏠</span>الرئيسية</a>
+  <a href="/#jobs"><span class="ico" aria-hidden="true">💼</span>المباريات</a>
+  <a href="/#eligibility"><span class="ico" aria-hidden="true">✅</span>الأهلية</a>
+  <a href="/academy/"><span class="ico" aria-hidden="true">🎓</span>الأكاديمية</a>
+  <a href="/tools/" aria-current="page"><span class="ico" aria-hidden="true">🧰</span>الأدوات</a>
+</nav>
+
+<script src="/assets/js/tools.js"></script>
+</body>
+</html>

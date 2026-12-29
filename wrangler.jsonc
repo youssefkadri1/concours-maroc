@@ -1,0 +1,8 @@
+{
+  // Concours Maroc — static site on Cloudflare Workers (assets only, no server code).
+  "name": "concours-maroc",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./public"
+  }
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأكاديمية — أسئلة تدريبية | Concours Maroc</title>
+<meta name="description" content="أسئلة QCM تدريبية أصلية للتحضير لمباريات التوظيف بالمغرب: منطق، فرنسية، ثقافة عامة، معلوميات وثقافة إدارية، مع التصحيح والشرح.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/academy-tools.css">
+<script>
+/* تطبيق الوضع الليلي/النهاري المحفوظ قبل الرسم لتفادي الوميض */
+try{var t=localStorage.getItem("cm_theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img id="brandLogo" src="/assets/img/logo.svg" alt="" width="38" height="38">
+      <span>Concours Maroc<small>مباريات التوظيف بالمغرب</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="/">الرئيسية</a>
+      <a href="/#jobs">المباريات</a>
+      <a href="/#eligibility">الأهلية</a>
+      <a href="/academy/" aria-current="page">الأكاديمية</a>
+      <a href="/tools/">الأدوات</a>
+    </nav>
+    <button type="button" class="theme-btn" id="themeToggle" aria-label="تبديل الوضع الليلي">🌙 الوضع الليلي</button>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero">
+    <h1>🎓 أكاديمية التحضير</h1>
+    <p>تدرّب على أسئلة اختيار من متعدد (QCM) في المنطق والرياضيات، الفرنسية، الثقافة العامة المغربية، المعلوميات الأساسية والثقافة الإدارية العامة — مع الشرح بعد كل إجابة وتتبّع نتائجك على جهازك.</p>
+  </section>
+
+  <div class="note warn" role="note">
+    <strong>تنبيه صادق:</strong> هذه أسئلة تدريبية أصلية أُعدّت للتمرّن فقط، ولا تمثّل أيّ مباراة رسمية ولا أسئلة جهة منظِّمة. محتوى كل مباراة وشروطها يُؤخذ دائماً من إعلانها الرسمي.
+  </div>
+
+  <!-- سؤال اليوم -->
+  <section class="card" aria-labelledby="dailyTitle">
+    <h2 id="dailyTitle">⭐ سؤال اليوم</h2>
+    <p class="muted" id="dailyDate"></p>
+    <div id="dailyBox"></div>
+  </section>
+
+  <!-- إعداد الاختبار -->
+  <section class="card" id="setupCard" aria-labelledby="setupTitle">
+    <h2 id="setupTitle">📝 اختبار تدريبي جديد</h2>
+    <div class="grid cols-2">
+      <div>
+        <label for="catSelect">التصنيف</label>
+        <select id="catSelect">
+          <option value="mixed">مختلط (كل التصنيفات)</option>
+          <option value="logic">المنطق والرياضيات</option>
+          <option value="french">اللغة الفرنسية</option>
+          <option value="morocco">الثقافة العامة المغربية</option>
+          <option value="informatique">المعلوميات الأساسية</option>
+          <option value="admin">الثقافة الإدارية العامة</option>
+        </select>
+      </div>
+      <div>
+        <label for="countSelect">عدد الأسئلة</label>
+        <select id="countSelect">
+          <option value="5">5 أسئلة</option>
+          <option value="10" selected>10 أسئلة</option>
+        </select>
+      </div>
+      <div>
+        <label for="modeSelect">طريقة التصحيح</label>
+        <select id="modeSelect">
+          <option value="immediate" selected>فوري: الشرح بعد كل سؤال</option>
+          <option value="end">في النهاية: كمحاكاة لظروف الاختبار</option>
+        </select>
+      </div>
+      <div>
+        <label for="timerSelect">المؤقّت</label>
+        <select id="timerSelect">
+          <option value="on" selected>مفعَّل: 60 ثانية لكل سؤال (المجموع معروض)</option>
+          <option value="off">بدون مؤقّت</option>
+        </select>
+      </div>
+    </div>
+    <button type="button" class="btn" id="startBtn">ابدأ الاختبار</button>
+    <p class="muted">الأسئلة تُختار عشوائياً من بنك تدريبي أصلي (50 سؤالاً). عند انتهاء الوقت يُسلَّم الاختبار تلقائياً بما أجبت عنه.</p>
+  </section>
+
+  <!-- الاختبار الجاري -->
+  <section class="card" id="quizCard" hidden aria-labelledby="quizTitle">
+    <h2 id="quizTitle" class="muted" style="font-size:1rem">اختبار جارٍ</h2>
+    <div class="quiz-meta">
+      <span id="quizProgressText" aria-live="polite"></span>
+      <span class="timer" id="quizTimer" aria-live="off"></span>
+    </div>
+    <div class="progress-wrap" role="progressbar" id="quizProgressBar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="تقدّم الاختبار">
+      <div class="progress-bar" id="quizProgressFill"></div>
+    </div>
+    <span class="q-cat" id="qCat"></span>
+    <p class="q-text" id="qText"></p>
+    <div class="choices" id="qChoices" role="group" aria-label="اختيارات الإجابة"></div>
+    <div class="feedback" id="qFeedback" aria-live="polite"></div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="nextBtn" disabled>السؤال الموالي</button>
+      <button type="button" class="btn secondary" id="quitBtn">إنهاء الاختبار الآن</button>
+    </div>
+  </section>
+
+  <!-- النتيجة -->
+  <section class="card" id="resultCard" hidden aria-labelledby="resultTitle">
+    <h2 id="resultTitle">🏁 نتيجتك</h2>
+    <div id="resultSummary" aria-live="polite"></div>
+    <h3>مراجعة الأخطاء</h3>
+    <div id="reviewBox"></div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="againBtn">اختبار جديد بنفس الإعدادات</button>
+      <button type="button" class="btn secondary" id="changeBtn">تغيير الإعدادات</button>
+    </div>
+  </section>
+
+  <!-- التتبع المحلي -->
+  <section class="card" aria-labelledby="statsTitle">
+    <h2 id="statsTitle">📊 تقدّمك على هذا الجهاز</h2>
+    <p class="muted">تُحفظ النتائج محلياً في متصفحك فقط (localStorage) ولا تُرسل إلى أيّ خادم.</p>
+    <div class="stats-row">
+      <div class="stat"><b id="statAttempts">0</b><span>عدد المحاولات</span></div>
+      <div class="stat"><b id="statBest">—</b><span>أفضل نتيجة</span></div>
+      <div class="stat"><b id="statLast">—</b><span>آخر نتيجة</span></div>
+    </div>
+    <div id="lastResults"></div>
+    <button type="button" class="btn danger small" id="resetStatsBtn">تصفير التقدّم المحفوظ</button>
+  </section>
+</main>
+
+<footer class="site-footer">
+  Concours Maroc — موقع مستقل غير تابع لأيّ جهة حكومية. الأسئلة تدريبية أصلية ولا تمثّل مباراة رسمية.
+</footer>
+
+<nav class="bottom-nav" aria-label="التنقل السفلي">
+  <a href="/"><span class="ico" aria-hidden="true">🏠</span>الرئيسية</a>
+  <a href="/#jobs"><span class="ico" aria-hidden="true">💼</span>المباريات</a>
+  <a href="/#eligibility"><span class="ico" aria-hidden="true">✅</span>الأهلية</a>
+  <a href="/academy/" aria-current="page"><span class="ico" aria-hidden="true">🎓</span>الأكاديمية</a>
+  <a href="/tools/"><span class="ico" aria-hidden="true">🧰</span>الأدوات</a>
+</nav>
+
+<script src="/assets/js/questions.js"></script>
+<script src="/assets/js/academy.js"></script>
+</body>
+</html>

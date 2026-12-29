@@ -2,122 +2,218 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Concours Maroc | مباريات التوظيف بالمغرب</title>
-<meta name="description" content="بوابة مستقلة لمباريات التوظيف وفرص العمل بالمغرب">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#f4f7f6;color:#172d29;font-family:Arial,sans-serif}
-header{background:#103c32;color:white;padding:20px 6%;font-size:23px;font-weight:bold}
-.hero{background:linear-gradient(135deg,#103c32,#20765d);color:white;padding:50px 7%}
-.hero h1{font-size:32px;line-height:1.5;margin:0}
-.hero p{line-height:1.8;color:#d1e8df}
-main{max-width:1100px;margin:auto;padding:24px 5%}
-.filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-input,select{flex:1;min-width:150px;border:1px solid #d0ddd7;border-radius:10px;padding:15px;background:white;font-size:16px}
-.card{background:white;border:1px solid #e0e8e3;border-radius:14px;padding:22px;margin-bottom:15px;line-height:1.8}
-.card h3{margin-top:0}
-.button{display:inline-block;background:#176c51;color:white;border-radius:8px;padding:10px 18px;text-decoration:none}
-small{color:#60786f}
-footer{text-align:center;padding:24px;color:#687e75;font-size:14px}
-</style>
+<meta name="description" content="بوابة مستقلة لتتبع مباريات التوظيف بالمغرب: بحث وفلاتر وآجال ومفضلة وأداة أهلية، مع روابط المصادر الرسمية.">
+<link rel="canonical" href="https://concours-maroc.kadri-y657.workers.dev/">
+<meta name="theme-color" content="#047857">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Concours Maroc">
+<meta property="og:title" content="Concours Maroc | مباريات التوظيف بالمغرب">
+<meta property="og:description" content="تتبع مباريات التوظيف بالمغرب من المصادر الرسمية: آجال، مناصب، شهادات وتخصصات.">
+<meta property="og:url" content="https://concours-maroc.kadri-y657.workers.dev/">
+<meta property="og:locale" content="ar_MA">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/app.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Concours Maroc","url":"https://concours-maroc.kadri-y657.workers.dev/","inLanguage":"ar","description":"بوابة مستقلة لتتبع مباريات التوظيف بالمغرب من المصادر الرسمية."}
+</script>
 </head>
 <body>
+<a class="skip" href="#main" data-i18n="skip">تجاوز إلى المحتوى</a>
+<header class="topbar">
+  <a class="brand" href="/">
+    <img src="/assets/img/logo.svg" alt="" width="42" height="42">
+    <span>Concours <strong>Maroc</strong><small data-i18n="brandSub">مباريات التوظيف بالمغرب</small></span>
+  </a>
+  <nav class="topnav" aria-label="التنقل الرئيسي">
+    <a href="#jobs" data-i18n="navJobs">المباريات</a>
+    <a href="#eligibility" data-i18n="navEligibility">أداة الأهلية</a>
+    <a href="/academy/" data-i18n="navAcademy">الأكاديمية</a>
+    <a href="/tools/" data-i18n="navTools">الأدوات</a>
+    <a href="/about/" data-i18n="navAbout">حول المنصة</a>
+  </nav>
+  <div class="top-actions">
+    <button id="langBtn" type="button" class="btn btn-ghost" aria-label="Changer de langue / تغيير اللغة">Français</button>
+    <button id="themeBtn" type="button" class="btn btn-ghost" aria-pressed="false" data-i18n-aria="themeAria" aria-label="تبديل الوضع الليلي">🌙</button>
+  </div>
+</header>
 
-<header>Concours Maroc 🇲🇦</header>
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-badge" data-i18n="heroBadge">منصة مستقلة · المصدر الرسمي هو المرجع</p>
+      <h1 data-i18n="heroTitle">لقى المباراة اللي تناسب الشهادة ديالك، قبل ما يسالي الأجل</h1>
+      <p class="hero-sub" data-i18n="heroSub">ابحث بالعربية أو الفرنسية، صفِّ حسب المدينة والشهادة والتخصص، واحفظ مفضّلتك. كل إعلان مربوط بمصدره الرسمي للتحقق قبل الترشيح.</p>
+      <form id="searchForm" class="hero-search" role="search">
+        <label class="sr-only" for="searchInput" data-i18n="searchLabel">البحث عن مباراة</label>
+        <input id="searchInput" type="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="مثال: ماستر القانون، تقني متخصص، Santé…">
+        <button type="submit" class="btn btn-primary" data-i18n="searchBtn">ابحث</button>
+      </form>
+      <div class="quick-chips" aria-label="عمليات بحث سريعة">
+        <button type="button" class="chip" data-quick="ماستر">ماستر / Master</button>
+        <button type="button" class="chip" data-quick="إجازة">إجازة / Licence</button>
+        <button type="button" class="chip" data-quick="تقني متخصص">تقني متخصص</button>
+        <button type="button" class="chip" data-quick="بكالوريا">بكالوريا / Bac</button>
+        <button type="button" class="chip" data-quick="الصحة">الصحة / Santé</button>
+        <button type="button" class="chip" data-quick="التعليم">التعليم / Enseignement</button>
+      </div>
+      <p id="updateStatus" class="update-status" role="status" aria-live="polite"></p>
+      <p id="dataStatus" class="update-status muted-light"></p>
+    </div>
+  </section>
 
-<section class="hero">
-<h1>مستقبلك المهني يبدأ هنا</h1>
-<p>اكتشف مباريات التوظيف وفرص العمل في المغرب.</p>
-</section>
+  <section class="wrap" aria-labelledby="statsTitle">
+    <h2 id="statsTitle" class="sr-only" data-i18n="statsTitle">إحصائيات من البيانات الحالية</h2>
+    <div class="stats">
+      <div class="stat"><strong id="statActive">—</strong><span data-i18n="statActive">مباراة نشطة</span></div>
+      <div class="stat"><strong id="statEnding">—</strong><span data-i18n="statEnding">تنتهي خلال 7 أيام</span></div>
+      <div class="stat"><strong id="statPositions">—</strong><span data-i18n="statPositions">منصب معروف مجموعاً</span></div>
+      <div class="stat"><strong id="statOrgs">—</strong><span data-i18n="statOrgs">مؤسسة توظّف حالياً</span></div>
+    </div>
+  </section>
 
-<main>
-<h2>مباريات التوظيف</h2>
+  <section class="wrap" id="jobs" aria-labelledby="jobsTitle">
+    <div class="section-head">
+      <h2 id="jobsTitle" data-i18n="jobsTitle">المباريات</h2>
+      <p id="resultsCount" role="status" aria-live="polite"></p>
+    </div>
+    <form id="filters" class="filters">
+      <label><span data-i18n="fCity">المدينة</span><select id="fCity"><option value="" data-i18n="all">الكل</option></select></label>
+      <label><span data-i18n="fRegion">الجهة</span><select id="fRegion"><option value="" data-i18n="all">الكل</option></select></label>
+      <label><span data-i18n="fDiploma">الشهادة</span><select id="fDiploma"><option value="" data-i18n="all">الكل</option></select></label>
+      <label><span data-i18n="fSpecialty">التخصص</span><select id="fSpecialty"><option value="" data-i18n="all">الكل</option></select></label>
+      <label><span data-i18n="fOrg">المؤسسة</span><select id="fOrg"><option value="" data-i18n="all">الكل</option></select></label>
+      <label><span data-i18n="fSector">القطاع</span><select id="fSector"><option value="" data-i18n="all">الكل</option></select></label>
+      <label><span data-i18n="fDeadline">الأجل</span>
+        <select id="fDeadline">
+          <option value="" data-i18n="all">الكل</option>
+          <option value="today" data-i18n="dToday">اليوم</option>
+          <option value="week" data-i18n="dWeek">هذا الأسبوع</option>
+          <option value="7" data-i18n="d7">ينتهي خلال 7 أيام</option>
+        </select>
+      </label>
+      <label><span data-i18n="fMinPos">حد أدنى للمناصب</span><input id="fMinPos" type="number" min="0" step="1" inputmode="numeric" placeholder="0"></label>
+      <label class="check"><input id="fFavs" type="checkbox"><span data-i18n="fFavs">المفضلة فقط ♥</span></label>
+      <label class="check"><input id="fExpired" type="checkbox"><span data-i18n="fExpired">إظهار المنتهية/الملغاة</span></label>
+      <button type="button" id="resetFilters" class="btn btn-ghost-dark" data-i18n="reset">إعادة تعيين</button>
+    </form>
+    <div id="jobsGrid" class="grid" aria-live="polite"></div>
+    <div id="jobsEmpty" class="empty" hidden></div>
+  </section>
 
-<div class="filters">
-<input id="search" placeholder="ابحث عن مباراة أو تخصص">
-<select id="category">
-<option value="">جميع القطاعات</option>
-<option>القطاع العام</option>
-<option>القطاع الخاص</option>
-<option>التعليم</option>
-<option>الصحة</option>
-<option>الأمن والدفاع</option>
-</select>
-</div>
+  <section class="wrap cols">
+    <div class="panel" aria-labelledby="latestTitle">
+      <h2 id="latestTitle" data-i18n="latestTitle">أحدث المباريات</h2>
+      <ul id="latestList" class="mini-list"></ul>
+    </div>
+    <div class="panel" aria-labelledby="endingTitle">
+      <h2 id="endingTitle" data-i18n="endingTitle">تنتهي قريباً</h2>
+      <ul id="endingList" class="mini-list"></ul>
+    </div>
+    <div class="panel" aria-labelledby="todayWeekTitle">
+      <h2 id="todayWeekTitle" data-i18n="todayWeekTitle">آجال اليوم وهذا الأسبوع</h2>
+      <ul id="todayWeekList" class="mini-list"></ul>
+    </div>
+    <div class="panel" aria-labelledby="orgsTitle">
+      <h2 id="orgsTitle" data-i18n="orgsTitle">مؤسسات توظّف حالياً</h2>
+      <div id="orgsList" class="chip-row"></div>
+    </div>
+  </section>
 
-<div id="jobs"></div>
+  <section class="wrap" aria-labelledby="catsTitle">
+    <h2 id="catsTitle" data-i18n="catsTitle">تصنيفات للفلترة السريعة</h2>
+    <div id="categories"></div>
+  </section>
 
-<div class="card">
-<h3>المصادر الرسمية</h3>
-<p>يمكنك الاطلاع على إعلانات التوظيف من خلال البوابة الرسمية للتشغيل العمومي.</p>
-<a class="button" href="https://www.emploi-public.ma/" target="_blank" rel="noopener">زيارة المصدر الرسمي</a>
-</div>
+  <section class="wrap" aria-labelledby="calendarTitle">
+    <h2 id="calendarTitle" data-i18n="calendarTitle">الآجال المقبلة</h2>
+    <ol id="deadlineCalendar" class="calendar"></ol>
+  </section>
+
+  <section class="wrap" id="favorites" aria-labelledby="favsTitle">
+    <h2 id="favsTitle" data-i18n="favsTitle">مفضّلتي ♥</h2>
+    <div id="favsGrid" class="grid"></div>
+    <p id="favsEmpty" class="empty" data-i18n="favsEmpty">لا توجد مباريات محفوظة بعد. اضغط قلب أي بطاقة لحفظها هنا على جهازك.</p>
+  </section>
+
+  <section class="wrap" id="eligibility" aria-labelledby="eligTitle">
+    <div class="panel elig">
+      <h2 id="eligTitle" data-i18n="eligTitle">شنو نقدر ندوز بالشهادة ديالي؟</h2>
+      <p data-i18n="eligIntro">أداة إرشادية تقارن معطياتك فقط بالشروط الموجودة فعلاً في بياناتنا. غياب شرط من البيانات يعني «يحتاج تحققاً» في الإعلان الرسمي، ولا يوجد أي ضمان للقبول.</p>
+      <form id="eligForm" class="filters">
+        <label><span data-i18n="eLevel">المستوى / الشهادة</span>
+          <select id="eLevel" required>
+            <option value="" data-i18n="eChoose">اختر…</option>
+            <option value="bac">بكالوريا / Bac</option>
+            <option value="technicien">تقني / Technicien (Bac+2)</option>
+            <option value="technicien-specialise">تقني متخصص / Technicien spécialisé</option>
+            <option value="licence">إجازة / Licence (Bac+3)</option>
+            <option value="master">ماستر / Master (Bac+5)</option>
+            <option value="ingenieur">مهندس / Ingénieur</option>
+            <option value="doctorat">دكتوراه / Doctorat</option>
+            <option value="autre" data-i18n="eOther">شهادة أخرى</option>
+          </select>
+        </label>
+        <label><span data-i18n="eDiploma">اسم الشهادة (اختياري)</span><input id="eDiploma" type="text" autocomplete="off"></label>
+        <label><span data-i18n="eSpecialty">التخصص</span><input id="eSpecialty" type="text" autocomplete="off" data-i18n-ph="eSpecialtyPh" placeholder="مثال: القانون، التمريض، المعلوميات…"></label>
+        <label><span data-i18n="eAge">العمر (اختياري)</span><input id="eAge" type="number" min="15" max="80" inputmode="numeric"></label>
+        <label><span data-i18n="eCity">المدينة المفضلة (اختياري)</span><input id="eCity" type="text" autocomplete="off"></label>
+        <label><span data-i18n="eExp">سنوات الخبرة (اختياري)</span><input id="eExp" type="number" min="0" max="50" inputmode="numeric"></label>
+        <fieldset class="fields">
+          <legend data-i18n="eFields">مجالات مفضلة</legend>
+          <label class="check"><input type="checkbox" name="eField" value="الصحة Santé"><span data-i18n="fieldHealth">الصحة</span></label>
+          <label class="check"><input type="checkbox" name="eField" value="التعليم Enseignement"><span data-i18n="fieldEdu">التعليم</span></label>
+          <label class="check"><input type="checkbox" name="eField" value="القانون Droit"><span data-i18n="fieldLaw">القانون</span></label>
+          <label class="check"><input type="checkbox" name="eField" value="مهندس Ingénieur تقني"><span data-i18n="fieldTech">تقني / هندسة</span></label>
+          <label class="check"><input type="checkbox" name="eField" value="إدارة Administration"><span data-i18n="fieldAdmin">الإدارة</span></label>
+          <label class="check"><input type="checkbox" name="eField" value="أمن Sécurité دفاع"><span data-i18n="fieldSecurity">الأمن والدفاع</span></label>
+        </fieldset>
+        <button type="submit" class="btn btn-primary" data-i18n="eSubmit">تحقق من المطابقة</button>
+      </form>
+      <div id="eligResults" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="wrap notice" aria-labelledby="noticeTitle">
+    <h2 id="noticeTitle" data-i18n="noticeTitle">تنبيه الاستقلال والتحقق</h2>
+    <p data-i18n="noticeText">Concours Maroc منصة مستقلة وليست جهة رسمية ولا تمثل أي إدارة. المعلومات المعروضة ملخصات من مصادر رسمية قد تتغير؛ المرجع الوحيد للترشيح هو الإعلان الرسمي المنشور لدى الجهة المنظمة. تحقق دائماً من الأجل والشروط والوثائق في المصدر قبل أي إجراء، ولا تدفع أي مبلغ لأي وسيط.</p>
+  </section>
 </main>
 
-<footer>
-Concours Maroc © 2026
-<br>
-موقع مستقل وغير تابع لأي جهة حكومية
+<footer class="footer">
+  <nav aria-label="روابط أسفل الصفحة">
+    <a href="/about/" data-i18n="navAbout">حول المنصة</a>
+    <a href="/privacy/" data-i18n="privacy">الخصوصية</a>
+    <a href="/terms/" data-i18n="terms">شروط الاستعمال</a>
+    <a href="/contact/" data-i18n="contact">تواصل / إبلاغ عن خطأ</a>
+    <a href="/academy/" data-i18n="navAcademy">الأكاديمية</a>
+    <a href="/tools/" data-i18n="navTools">الأدوات</a>
+    <a href="https://www.emploi-public.ma" target="_blank" rel="noopener noreferrer" data-i18n="officialPortal">بوابة التشغيل العمومي الرسمية</a>
+  </nav>
+  <p id="footerUpdate"></p>
+  <p data-i18n="footerNote">منصة مستقلة — ليست موقعاً رسمياً.</p>
 </footer>
 
-<script>
-let jobs=[];
-const list=document.getElementById('jobs');
+<nav class="bottomnav" aria-label="التنقل السفلي">
+  <a href="#main"><span aria-hidden="true">⌂</span><small data-i18n="bnHome">الرئيسية</small></a>
+  <a href="#jobs"><span aria-hidden="true">▦</span><small data-i18n="navJobs">المباريات</small></a>
+  <a href="#eligibility"><span aria-hidden="true">✓</span><small data-i18n="bnElig">الأهلية</small></a>
+  <a href="#favorites"><span aria-hidden="true">♥</span><small data-i18n="bnFavs">المفضلة</small></a>
+  <a href="/academy/"><span aria-hidden="true">✎</span><small data-i18n="navAcademy">الأكاديمية</small></a>
+</nav>
 
-function render(){
-const q=document.getElementById('search').value.toLowerCase();
-const cat=document.getElementById('category').value;
-list.replaceChildren();
+<div id="swToast" class="toast" hidden>
+  <span data-i18n="swUpdate">يتوفر تحديث جديد للمنصة.</span>
+  <button type="button" id="swReload" class="btn btn-primary" data-i18n="swReload">تحديث الآن</button>
+</div>
 
-const results=jobs.filter(j=>
-[j.title,j.organization,j.category].join(' ').toLowerCase().includes(q)
-&&(!cat||j.category===cat));
-
-if(!results.length){
-const p=document.createElement('p');
-p.className='card';
-p.textContent=jobs.length?'لا توجد نتائج مطابقة.':'لم تتم إضافة مباريات بعد.';
-list.append(p);
-return;
-}
-
-results.forEach(j=>{
-const item=document.createElement('article');
-item.className='card';
-const title=document.createElement('h3');
-title.textContent=j.title;
-const desc=document.createElement('p');
-desc.textContent=j.organization+' — '+j.category;
-item.append(title,desc);
-try{
-const url=new URL(j.url);
-if(['https:','http:'].includes(url.protocol)){
-const a=document.createElement('a');
-a.href=url.href;
-a.textContent='تفاصيل المباراة';
-a.className='button';
-a.target='_blank';
-a.rel='noopener';
-item.append(a);
-}
-}catch{}
-list.append(item);
-});
-}
-
-document.getElementById('search').oninput=render;
-document.getElementById('category').onchange=render;
-render();
-
-fetch('/jobs.json')
-.then(r=>r.json())
-.then(data=>{
-if(Array.isArray(data))jobs=data;
-render();
-})
-.catch(()=>render());
-</script>
-
+<script src="/assets/js/config.js" defer></script>
+<script src="/assets/js/app.js" defer></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-# Worker جلب emploi-public.ma — جاهز، غير منشور
+# Worker جلب emploi-public.ma — منشور ومختبر، المخرج محجوب أيضاً
 
 ## لماذا
 emploi-public.ma لا يجيب من GitHub Actions (timeout، حجب نطاقات IP)،
@@ -48,3 +48,14 @@ Cloudflare Workers Playground (لا مصادقة): الصق مقتطف جلب ص
   تفاصيل أو صور أو PDF. الأفضل مراسلة emploi-public@mmsp.gov.ma
   لطلب إذن أو تغذية بيانات.
 - إن ظهر 403/CAPTCHA من مخرج Cloudflare: التوقف، لا التفاف.
+
+## نتيجة التفعيل الفعلي 2026-12-29
+نُشر الـWorker باسم `concours-maroc-fetch` على حساب المالك عبر Cloudflare
+المرتبط، وفُعّل مسار workers.dev واختُبر: المسارات غير المصرحة ترد
+401/404 فوراً (الـWorker يعمل)، لكن الجلب المصرح للفئات الثلاث أعاد
+522 بعد ~20 ثانية، مع Placement Hint وبدونه. أي أن مخرج Cloudflare
+محجوب/منتهي المهلة أيضاً من emploi-public، كGitHub Actions. عُطّل
+مسار workers.dev بعد الاختبار ودُوّر السرّ. إعادة المحاولة ممكنة لاحقاً
+بتفعيل المسار فقط إن تغير الحجب؛ البدائل: مراسلة
+emploi-public@mmsp.gov.ma لطلب تغذية/إذن، أو مصدر ثانوي مرخص بقرار
+المالك، أو جلب متصفح مجدول كجسر مؤقت.

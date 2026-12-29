@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://concours-maroc.kadri-y657.workers.dev/sitemap.xml
+Sitemap: https://wadifa.pages.dev/sitemap.xml

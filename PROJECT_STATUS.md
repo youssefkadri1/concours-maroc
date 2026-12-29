@@ -1,7 +1,11 @@
 # PROJECT_STATUS — Concours Maroc
 
-آخر تحديث لهذا الملف: 2026-12-29 (جلسة التطوير المحلية الأولى).
+آخر تحديث لهذا الملف: 2026-12-29 (إضافة مصادر مباريات نشطة + رابط جديد).
 التكلفة حتى الآن: **0 درهم**. لا خدمات مدفوعة، لا بطاقة بنكية، لا دومين، لا VPS.
+الرابط الأساسي للموقع: **https://wadifa.pages.dev** (Cloudflare Pages، أعطاه
+المالك في 2026-12-29)؛ الرابط السابق
+https://concours-maroc.kadri-y657.workers.dev يبقى مرآة/رابطاً سابقاً فقط،
+وكل canonical وOG وsitemap وrobots تشير إلى الرابط الجديد.
 
 ## الحالة باختصار
 
@@ -114,7 +118,7 @@ emploi-public.ma انتهت مهلته (timeout) في الفئات الثلاث 
 | دفع/اشتراكات/ملفات مدفوعة | مزوّد دفع وموافقة صريحة | لن يُفعَّل دون موافقة |
 | دمج/ضغط PDF محلياً | مكتبة JS مفتوحة المصدر تُراجع رخصتها | مؤجل |
 | Search Console / Analytics | حساب المالك (من الهاتف) | خطوات في README |
-| دومين خاص | شراء دومين (مدفوع، اختياري) | الموقع يعمل على workers.dev |
+| دومين خاص | شراء دومين (مدفوع، اختياري) | الموقع يعمل على wadifa.pages.dev (Pages) وworkers.dev مرآة |
 
 ## قرارات معمارية
 
@@ -143,3 +147,65 @@ emploi-public.ma انتهت مهلته (timeout) في الفئات الثلاث 
   مؤجلان.
 - رُبطت الأقسام من الأكاديمية والرئيسية وأدلة قطاعاتها، وأُضيفت إلى
   `STATIC_PATHS` وsitemap وservice worker (cm-v5).
+
+## إضافة 2026-12-29: مصادر مباريات نشطة جديدة + رابط wadifa.pages.dev
+
+فحص فعلي من بيئة التطوير (IP أجنبي، User-Agent معرّف، مهلة 12–20 ثانية)
+لأكثر من 40 جهة رسمية، مع احترام robots.txt وعدم تجاوز أي حماية/CAPTCHA.
+أُضيفت ثلاثة مصادر مفعّلة جديدة في `scripts/sources.json` مع parsers
+وfixtures واختبارات، وكلها بتجربة جافة حية ناجحة في 2026-12-29:
+
+| المصدر | الحالة | تجربة جافة حية 2026-12-29 |
+|---|---|---|
+| emploi-public.ma | مفعّل (محجوب) | timeout في الفئات الثلاث من GitHub ومن التطوير؛ 0 مباراة |
+| drh.justice.gov.ma (العدل) | مفعّل | 19 عنصراً، 5 قابلة للنشر كلها منتهية، 14 للمراجعة، 0 نشط |
+| anef.gov.ma (المياه والغابات) | **جديد مفعّل** `anef_json` | 15 سجلاً من JSON عام لصفحة `/concours`، **2 نشط** (15 مهندس دولة + 30 تقني درجة 3، أجل 05/01/2027)، 13 منتهياً، 0 مراجعة |
+| recrutement.ofppt.ma (التكوين المهني) | **جديد مفعّل** `ofppt` | أول 3 صفحات: 15 عرضاً، **13 نشطاً** (آجال 06–13/01/2027)، 2 منتهيان، 0 مراجعة؛ لا يُجلب أرشيف 2753 عرضاً |
+| abhshod.ma (حوض الساقية الحمراء) | **جديد مفعّل** `abhshod` | 0 مفتوح حالياً (بطاقتا نتائج سابقتين تُتخطيان)؛ بنية بطاقات بآجال جاهزة للنشر عند فتح مباراة |
+
+مفحوصة وغير مفعّلة، بالسبب الموثق في الفحص نفسه:
+
+- **محجوبة شبكياً من IP أجنبي** (Empty reply/مهلة ~10 ثوانٍ، كemploi-public):
+  drh.sante.gov.ma، e-recrutement.finances.gov.ma، men.gov.ma والأكاديميات،
+  interieur.gov.ma، collectivites-territoriales.gov.ma، anapec.org،
+  concours.dgsn.gov.ma، recrutement.far.ma، recrutement.gr.ma،
+  recrute.barid.ma، cnss.ma، cnops.org.ma، ofppt.ma الرئيسي،
+  equipement/agriculture/ensup/culture/jeunesse.gov.ma، um5/usmba،
+  recrutement.enssup.gov.ma، ccis (عينة)، abhsebou.ma، ormva tadla،
+  recrutement.garderoyale.ma، add.gov.ma، cmr.gov.ma، anrt.ma، ena.ac.ma،
+  CHU (عينة)، marsamaroc recrutement.
+- **حماية نشطة لا تُتجاوز**: OCP وiam.ma (تحدي Cloudflare 403)،
+  tax.gov.ma (CAPTCHA)، onca.gov.ma (403)، recrutement-oncf.com
+  (صفحة تحقق بوت عند إعادة الفحص رغم نجاح أولي).
+- **قابلة للوصول لكن بلا أجل في القائمة** (الأجل داخل PDF فقط أو لا قائمة):
+  الجمارك douane.gov.ma (أخبار/نتائج، robots مرفوض من WAF)، إعلانات
+  finances.gov.ma (مختلطة بعمليات خزينة وبلا آجال)، sante.gov.ma
+  (إعلانات استشاريين لا مباريات)، tgr.gov.ma وonee.ma (لا قائمة)،
+  cndh.ma/ar/recrutement (إعلانات مفتوحة فعلاً لكن الأجل في PDF فقط)،
+  anda.gov.ma (WP REST يعمل لكن آخر إعلان بلا أجل في النص)،
+  narsa.ma وuca.ma وancfcc.gov.ma (آجال في PDF فقط)،
+  recrutement.protectioncivile.ma (مراحل لوائح حالياً، أجل الإغلاق غير
+  مؤكد البنية)، abhgzr.ma (قائمة فارغة وبنية Next.js غير مؤكدة)،
+  masen وiam.csod.com (منصات خارجية ديناميكية بلا HTML قابل للتحليل)،
+  habous.gov.ma (مسارات المباريات القديمة 404 في الموقع الحالي).
+- **بيانات مفتوحة/RSS**: data.gov.ma يعمل لكن مجموعات التوظيف إحصائيات
+  XLSX قديمة (آخر تحديث 24/11/2025) لا إعلانات حية؛ لا RSS/API رسمي
+  وطني للمباريات. توجد API غير رسمية (wadifa-info.com) لم تُستعمل
+  التزاماً بقاعدة المصادر الرسمية فقط ما لم يقرر المالك استثناءً.
+
+زمن التشغيل: emploi-public وحده يكلّف نحو 4–5 دقائق في كل تشغيل
+(robots + 3 فئات، كل محاولة مهلة 20 ثانية وإعادتان مع backoff) دون أي
+بيانات منذ البداية. الاقتراح (لم يُنفذ، قرار للمالك): إما تعطيله مؤقتاً
+حتى يجيب من بيئة الجلب — المصادر الأربعة الأخرى تغطي مباريات نشطة
+حقيقية الآن — أو إضافة إعداد مهلة/إعادات لكل مصدر وتقليله لهذا المصدر
+وحده. لا تعديل على workflow نفسه في هذه الجولة.
+
+الرابط: حُدّث الرابط الأساسي إلى https://wadifa.pages.dev في canonical
+وOG وJSON-LD و`config.js` و`BASE_URL` في `generate_pages.py` و
+`social_preview.py` وsitemap.xml وrobots.txt وREADME وdocs والاختبارات
+(28 ملفاً)، وأُضيف canonical لصفحتي الأكاديمية والأدوات اللتين كانتا
+بلاه. لا بقايا للرابط القديم في `public/`، والروابط الداخلية نسبية
+ومتحقق منها (0 مفقود). يلزم بعد الدفع: تشغيل workflow والتحقق من
+`data-status.json` أن anef/ofppt/abhshod نجحت من GitHub Actions كما
+نجحت من بيئة التطوير، وأن صفحات تفاصيل المباريات النشطة تولّدت
+بcanonical على النطاق الجديد.

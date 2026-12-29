@@ -4,7 +4,7 @@
 // and the corresponding account setup (AdSense / analytics / payment provider).
 window.CM_CONFIG = {
   siteName: "Concours Maroc",
-  siteUrl: "https://concours-maroc.kadri-y657.workers.dev",
+  siteUrl: "https://wadifa.pages.dev",
   ads: {
     enabled: false,
     provider: null, // e.g. "adsense" after owner approval + account approval

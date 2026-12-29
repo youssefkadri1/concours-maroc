@@ -1,89 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/</loc>
+    <loc>https://wadifa.pages.dev/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/about/</loc>
+    <loc>https://wadifa.pages.dev/about/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/privacy/</loc>
+    <loc>https://wadifa.pages.dev/privacy/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/terms/</loc>
+    <loc>https://wadifa.pages.dev/terms/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/contact/</loc>
+    <loc>https://wadifa.pages.dev/contact/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/academy/</loc>
+    <loc>https://wadifa.pages.dev/academy/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/academy/sante/</loc>
+    <loc>https://wadifa.pages.dev/academy/sante/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/academy/mef/</loc>
+    <loc>https://wadifa.pages.dev/tools/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/academy/interieur/</loc>
+    <loc>https://wadifa.pages.dev/calendar/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/academy/justice/</loc>
+    <loc>https://wadifa.pages.dev/guides/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/tools/</loc>
+    <loc>https://wadifa.pages.dev/guides/education/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/calendar/</loc>
+    <loc>https://wadifa.pages.dev/guides/sante/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/</loc>
+    <loc>https://wadifa.pages.dev/guides/justice/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/education/</loc>
+    <loc>https://wadifa.pages.dev/guides/securite-defense/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/sante/</loc>
+    <loc>https://wadifa.pages.dev/guides/finances-douane/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/justice/</loc>
+    <loc>https://wadifa.pages.dev/guides/collectivites/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/securite-defense/</loc>
+    <loc>https://wadifa.pages.dev/guides/administrateurs/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/finances-douane/</loc>
+    <loc>https://wadifa.pages.dev/guides/techniciens/</loc>
   </url>
   <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/collectivites/</loc>
+    <loc>https://wadifa.pages.dev/archive/</loc>
   </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/administrateurs/</loc>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/guides/techniciens/</loc>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/archive/</loc>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-9b5bb1/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-714d70/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-86f7d0/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-c6d3db/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
+  <url><loc>https://wadifa.pages.dev/academy/mef/</loc></url>
+  <url><loc>https://wadifa.pages.dev/academy/interieur/</loc></url>
+  <url><loc>https://wadifa.pages.dev/academy/justice/</loc></url>
 </urlset>

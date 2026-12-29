@@ -191,7 +191,7 @@ class TestGeneratePages(unittest.TestCase):
             self.assertIn("/concours/active-job/", sitemap)
             self.assertIn("/academy/", sitemap)
             robots = (out / "robots.txt").read_text(encoding="utf-8")
-            self.assertIn("Sitemap: https://concours-maroc.kadri-y657.workers.dev/sitemap.xml",
+            self.assertIn("Sitemap: https://wadifa.pages.dev/sitemap.xml",
                           robots)
 
             # Stale slug cleanup, confined to concours/.
@@ -241,4 +241,87 @@ class TestJusticeParser(unittest.TestCase):
         self.assertEqual(item["published_at"], "2026-11-13")
         self.assertTrue(item["pdf_url"].endswith("cnc_arrt51.pdf"))
         self.assertTrue(item["official_url"].endswith("/annonces/annonce-9002.aspx"))
+        self.assertTrue(update_jobs.is_publishable(item))
+
+
+class TestAnefParser(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        fixture = (ROOT / "tests" / "fixtures" / "anef_sample.json").read_text(
+            encoding="utf-8")
+        cls.items = update_jobs.parse_anef_json(fixture, "https://anef.gov.ma")
+
+    def test_dedupes_and_fields(self):
+        # 4 records, one exact duplicate annonce link -> 3 items.
+        self.assertEqual(len(self.items), 3)
+        item = self.items[0]
+        self.assertEqual(item["positions"], 30)
+        self.assertEqual(item["scale"], 9)
+        self.assertEqual(item["grade"], "Technicien de 3ème grade")
+        self.assertEqual(item["deadline"], "2027-01-05")
+        self.assertIsNone(item["exam_date"])  # "Non communiquée" stays None
+        self.assertEqual(item["official_url"], "https://anef.gov.ma/concours")
+        self.assertIn("/download/arrete/", item["pdf_url"])
+        self.assertTrue(update_jobs.is_publishable(item))
+
+    def test_expired_and_missing_deadline(self):
+        expired = self.items[1]
+        self.assertEqual(expired["positions"], 1)
+        self.assertEqual(expired["exam_date"], "2025-12-13")
+        jobs, review, _ = update_jobs.merge_jobs(
+            [], self.items,
+            {"source_name": "anef.gov.ma", "sector": "القطاع العام",
+             "category": "المياه والغابات"},
+            "2026-12-29T10:00:00Z")
+        statuses = sorted(j["status"] for j in jobs)
+        self.assertEqual(statuses, ["active", "expired"])
+        # Record without a deadline is unpublished review, never guessed.
+        self.assertEqual(len(review), 1)
+        self.assertIn("deadline", review[0]["reason"])
+
+    def test_bad_json_is_empty_not_crash(self):
+        self.assertEqual(update_jobs.parse_anef_json("<html>nope", "https://anef.gov.ma"), [])
+
+
+class TestOfpptParser(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        fixture = (ROOT / "tests" / "fixtures" / "ofppt_sample.html").read_text(
+            encoding="utf-8")
+        cls.items = update_jobs.parse_ofppt_listing(
+            fixture, "https://recrutement.ofppt.ma")
+
+    def test_cards_dedupe_and_deadlines(self):
+        self.assertEqual(len(self.items), 3)
+        first = self.items[0]
+        self.assertEqual(first["title"], "Cadre Juriste")
+        self.assertEqual(first["deadline"], "2027-01-13")
+        self.assertIsNone(first["positions"])  # not stated in listing
+        self.assertTrue(first["source_url"].endswith("/offre/3908"))
+        self.assertTrue(update_jobs.is_publishable(first))
+        # "(Expirée)" suffix is stripped from the title.
+        self.assertEqual(self.items[1]["title"], "Gestionnaire de Projet")
+        self.assertEqual(self.items[1]["deadline"], "2026-12-28")
+        # No expiration date -> unpublished review, never guessed.
+        self.assertIsNone(self.items[2]["deadline"])
+        self.assertFalse(update_jobs.is_publishable(self.items[2]))
+
+
+class TestAbhshodParser(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        fixture = (ROOT / "tests" / "fixtures" / "abhshod_sample.html").read_text(
+            encoding="utf-8")
+        cls.items = update_jobs.parse_abhshod_listing(
+            fixture, "https://abhshod.ma")
+
+    def test_open_card_extracted_result_card_skipped(self):
+        self.assertEqual(len(self.items), 1)
+        item = self.items[0]
+        self.assertIn("Technicien de 3ème grade", item["title"])
+        self.assertEqual(item["deadline"], "2027-01-20")
+        self.assertEqual(item["exam_date"], "2027-02-07")
+        self.assertEqual(item["positions"], 3)
+        self.assertEqual(item["scale"], 9)
+        self.assertIn("/concours/details/", item["source_url"])
         self.assertTrue(update_jobs.is_publishable(item))

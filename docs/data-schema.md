@@ -88,7 +88,7 @@
 - **المفضلة**: `localStorage` بالمفتاح **`cm_favorites`** (قائمة slugs) —
   نفس المفتاح الذي يجب أن يستعمله الفرونت-إند.
 - **SEO**: canonical على
-  `https://concours-maroc.kadri-y657.workers.dev/concours/<slug>/`،
+  `https://wadifa.pages.dev/concours/<slug>/`،
   meta/OG، BreadcrumbList JSON-LD دائماً، وJobPosting JSON-LD **فقط**
   عندما `status=active` والأجل مستقبلي والحقول الأساسية متوفرة
   (`validThrough`=الأجل، `datePosted`=تاريخ النشر أو أول ظهور). يختفي

@@ -48,6 +48,60 @@
       ]
     },
     {
+      "name": "anef",
+      "enabled": true,
+      "parser": "anef_json",
+      "base_url": "https://anef.gov.ma",
+      "robots_url": "https://anef.gov.ma/robots.txt",
+      "source_name": "anef.gov.ma",
+      "note": "Verified reachable 2026-12-29 from the dev environment (foreign IP). Public concours page https://anef.gov.ma/concours is explicitly Allow-ed in robots.txt and loads its table from the public JSON endpoint /public/concours/data (not disallowed). Records carry title/grade/scale/positions, deadline, exam date when communicated, and the official arrêté document link. Live dry-run 2026-12-29: 15 records, 2 active (deadline 2027-01-05), 13 expired, 0 to review.",
+      "categories": [
+        {
+          "id": "concours",
+          "label": "المياه والغابات",
+          "sector": "القطاع العام",
+          "pages": 1,
+          "url_template": "https://anef.gov.ma/public/concours/data"
+        }
+      ]
+    },
+    {
+      "name": "ofppt",
+      "enabled": true,
+      "parser": "ofppt",
+      "base_url": "https://recrutement.ofppt.ma",
+      "robots_url": "https://recrutement.ofppt.ma/robots.txt",
+      "source_name": "recrutement.ofppt.ma",
+      "note": "Verified reachable 2026-12-29 from the dev environment (foreign IP); robots.txt on this subdomain is 404 (no published restriction). Listing cards state title, reference and explicit expiration date, newest first, 5 per page. Only the first 3 pages are fetched so the 2753-offer archive is never crawled. Live check 2026-12-29: pages 1-3 held 13 active offers (deadlines 2027-01-06 to 2027-01-13) and 2 expired.",
+      "categories": [
+        {
+          "id": "offres",
+          "label": "التكوين المهني",
+          "sector": "القطاع العام",
+          "pages": 3,
+          "url_template": "https://recrutement.ofppt.ma/offres?page={page}"
+        }
+      ]
+    },
+    {
+      "name": "abhshod",
+      "enabled": true,
+      "parser": "abhshod",
+      "base_url": "https://abhshod.ma",
+      "robots_url": "https://abhshod.ma/robots.txt",
+      "source_name": "abhshod.ma",
+      "note": "Verified reachable 2026-12-29; robots.txt disallows only /wp-admin/. Concours page cards state deadline (+time), code, title, positions, exam date and a link to the official emploi-public detail. Result-list cards are skipped. On 2026-12-29 the page showed 0 open concours (2 previous result cards), so this source currently yields 0 items and will publish automatically when a concours opens.",
+      "categories": [
+        {
+          "id": "concours",
+          "label": "الحوض المائي",
+          "sector": "القطاع العام",
+          "pages": 1,
+          "url_template": "https://abhshod.ma/concours/"
+        }
+      ]
+    },
+    {
       "base_url": null,
       "categories": [],
       "enabled": false,

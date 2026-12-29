@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE_URL = "https://concours-maroc.kadri-y657.workers.dev"
+BASE_URL = "https://wadifa.pages.dev"
 HEADER = """# مسودات منشورات — معاينة فقط، لا نشر تلقائي
 
 > هذه مسودات مولّدة من `public/jobs.json` للمراجعة اليدوية فقط.

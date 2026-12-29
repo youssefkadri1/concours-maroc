@@ -488,6 +488,191 @@ def parse_justice_listing(html_text, base_url, max_posts=80):
 
 
 # --------------------------------------------------------------------------
+# ANEF parser (Agence Nationale des Eaux et Forêts, anef.gov.ma/concours)
+# Verified reachable 2026-12-29 from the dev environment (foreign IP) while
+# emploi-public.ma and most ministry DRH portals timed out. The public
+# concours page (explicitly Allow-ed in robots.txt) loads its table from a
+# public JSON endpoint, /public/concours/data (DataTables format), which is
+# not disallowed by robots.txt. Each record carries the avis title (with
+# grade/scale/positions), the deadline ("date_limite_depot", DD/MM/YYYY),
+# the exam date when communicated, and an "annonce" link to the official
+# arrêté document. Nothing is guessed: "Non communiquée" stays None.
+# --------------------------------------------------------------------------
+
+def parse_anef_json(json_text, base_url):
+    """Extract concours from the ANEF public DataTables JSON payload."""
+    import html as _html
+    try:
+        payload = json.loads(json_text)
+    except ValueError:
+        return []
+    records = payload.get("data") if isinstance(payload, dict) else None
+    if not isinstance(records, list):
+        return []
+    listing_url = urllib.parse.urljoin(base_url, "/concours")
+    items, seen = [], set()
+    for rec in records:
+        if not isinstance(rec, dict):
+            continue
+        title = " ".join(_html.unescape(str(rec.get("avis") or "")).split())
+        if not title:
+            continue
+        annonce_html = str(rec.get("annonce") or "")
+        href_m = re.search(r'href=["\']([^"\']+)["\']', annonce_html)
+        annonce_url = (_html.unescape(href_m.group(1)) if href_m else None)
+        if annonce_url:
+            annonce_url = urllib.parse.urljoin(base_url, annonce_url)
+        deadline = parse_date(re.sub(r"<[^>]+>", " ",
+                                     str(rec.get("date_limite_depot") or "")))
+        exam = parse_date(re.sub(r"<[^>]+>", " ",
+                                 str(rec.get("date_concours") or "")))
+        pos_m = re.search(r"\((\d+)\s*postes?\)", title, re.IGNORECASE)
+        scale_m = re.search(r"[ée]chelle\s*(\d+)", title, re.IGNORECASE)
+        grade_m = re.search(
+            r":\s*(.+?)(?:\s*[-—]\s*[ée]chelle|\s*\(|\s*—|$)", title,
+            re.IGNORECASE)
+        source_url = annonce_url or (
+            listing_url + "#" + stable_id(None, title, "ANEF", deadline))
+        if clean_url(source_url) in seen:
+            continue
+        seen.add(clean_url(source_url))
+        items.append({
+            "title": title,
+            "organization": "الوكالة الوطنية للمياه والغابات (ANEF)",
+            "positions": int(pos_m.group(1)) if pos_m else None,
+            "grade": grade_m.group(1).strip() if grade_m else None,
+            "scale": int(scale_m.group(1)) if scale_m else None,
+            "city": None, "region": None,
+            "published_at": None, "deadline": deadline,
+            "exam_date": exam,
+            "cancelled": bool(_CANCEL_RE.search(title)),
+            "source_url": source_url,
+            "official_url": listing_url,
+            "pdf_url": annonce_url,
+        })
+    return items
+
+
+# --------------------------------------------------------------------------
+# OFPPT parser (recrutement.ofppt.ma/offres)
+# Verified reachable 2026-12-29 from the dev environment (foreign IP);
+# robots.txt on this subdomain is 404 (no published restriction). Listing
+# cards carry title, reference and an explicit "Date d'expiration"
+# (DD.MM.YYYY), newest first, 5 per page (?page=N). Only the first pages
+# are fetched (see sources.json) so the 2753-offer archive is never crawled.
+# Positions are not stated in the listing, so they stay None.
+# --------------------------------------------------------------------------
+
+def parse_ofppt_listing(html_text, base_url):
+    """Extract offers from one OFPPT listing page."""
+    import html as _html
+    anchors = list(re.finditer(
+        r'href=["\']([^"\']*/offre/(\d+))["\'][^>]*>(.*?)</a>',
+        html_text, re.S | re.IGNORECASE))
+    items, seen = [], set()
+    for n, m in enumerate(anchors):
+        offer_id = m.group(2)
+        if offer_id in seen:
+            continue  # title link + "Détails de l'offre" link share the id
+        seen.add(offer_id)
+        title = " ".join(_html.unescape(
+            re.sub(r"<[^>]+>", " ", m.group(3))).split())
+        title = re.sub(r"\(Expirée?\)\s*$", "", title).strip()
+        if not title or title.lower().startswith("détails"):
+            continue
+        seg_end = anchors[n + 1].start() if n + 1 < len(anchors) else len(html_text)
+        segment = " ".join(_html.unescape(re.sub(
+            r"<[^>]+>", " ", html_text[m.end():seg_end])).split())
+        deadline = None
+        dl = re.search(r"Date d['’]expiration\s*:?\s*"
+                       r"(\d{1,2}[./]\d{1,2}[./]\d{4})", segment, re.IGNORECASE)
+        if dl:
+            deadline = parse_date(dl.group(1))
+        source_url = urllib.parse.urljoin(base_url, m.group(1))
+        items.append({
+            "title": title,
+            "organization": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+            "positions": None, "grade": None, "scale": None,
+            "city": None, "region": None,
+            "published_at": None, "deadline": deadline,
+            "exam_date": None,
+            "cancelled": bool(_CANCEL_RE.search(title)),
+            "source_url": source_url, "official_url": source_url,
+            "pdf_url": None,
+        })
+    return items
+
+
+# --------------------------------------------------------------------------
+# ABHSHOD parser (abhshod.ma/concours — Agence du Bassin Hydraulique de la
+# Sakia El Hamra et Oued Eddahab)
+# Verified reachable 2026-12-29; robots.txt disallows only /wp-admin/.
+# Cards state "Date limite" (+ time), code, title, positions and exam date,
+# with a "Voir le concours" link to the official emploi-public detail page.
+# Result-list cards ("Résultat" / "Publication de la liste...") are skipped:
+# only genuine open/announced concours are extracted. On 2026-12-29 the page
+# honestly showed 0 open concours and 2 previous result cards.
+# --------------------------------------------------------------------------
+
+_ABHSHOD_SKIP_RE = re.compile(
+    r"(résultat|publication de la liste|liste des (?:candidats|résultats)|"
+    r"admis|retenus)", re.IGNORECASE)
+
+
+def parse_abhshod_listing(html_text, base_url):
+    """Extract concours cards from the ABHSHOD concours page."""
+    import html as _html
+    voir_links = [urllib.parse.urljoin(base_url, _html.unescape(h))
+                  for h in re.findall(
+                      r'href=["\']([^"\']+)["\'][^>]*>\s*Voir le concours',
+                      html_text, re.IGNORECASE)]
+    lines = _strip_tags(re.sub(
+        r"<script.*?</script>|<style.*?</style>", "", html_text, flags=re.S))
+    items, seen, card_no = [], set(), 0
+    for i, line in enumerate(lines):
+        if line.strip().lower() != "date limite":
+            continue
+        window = lines[i:i + 14]
+        joined = "\n".join(window)
+        deadline = parse_date(" ".join(window[1:3]))
+        title = None
+        for ln in window[1:]:
+            if len(ln) > 25 and not re.match(
+                    r"(date|code|postes|voir|résultat|\d)", ln, re.IGNORECASE):
+                title = ln
+                break
+        source_url = (voir_links[card_no] if card_no < len(voir_links)
+                      else urllib.parse.urljoin(base_url, "/concours/"))
+        card_no += 1
+        if not title or _ABHSHOD_SKIP_RE.search(title) \
+                or _ABHSHOD_SKIP_RE.search(joined.split(title)[0]):
+            continue
+        if clean_url(source_url) in seen:
+            continue
+        seen.add(clean_url(source_url))
+        pos_m = re.search(r"(\d+)[ \t]*postes?\b", joined, re.IGNORECASE)
+        scale_m = re.search(r"[ée]chelle\s*(\d+)", title, re.IGNORECASE)
+        exam = None
+        ex = re.search(r"Date du concours\s*\n?\s*(.+)", joined, re.IGNORECASE)
+        if ex:
+            exam = parse_date(ex.group(1))
+        items.append({
+            "title": title,
+            "organization": "وكالة الحوض المائي للساقية الحمراء ووادي الذهب (ABHSHOD)",
+            "positions": int(pos_m.group(1)) if pos_m else None,
+            "grade": None,
+            "scale": int(scale_m.group(1)) if scale_m else None,
+            "city": None, "region": None,
+            "published_at": None, "deadline": deadline,
+            "exam_date": exam,
+            "cancelled": bool(_CANCEL_RE.search(title)),
+            "source_url": source_url, "official_url": source_url,
+            "pdf_url": None,
+        })
+    return items
+
+
+# --------------------------------------------------------------------------
 # Job schema / merging
 # --------------------------------------------------------------------------
 
@@ -689,6 +874,15 @@ def fetch_source(source, max_pages, delay_s):
             pages_fetched += 1
             if source.get("parser") == "justice_drh":
                 page_items = parse_justice_listing(
+                    html_text, source.get("base_url") or url)
+            elif source.get("parser") == "anef_json":
+                page_items = parse_anef_json(
+                    html_text, source.get("base_url") or url)
+            elif source.get("parser") == "ofppt":
+                page_items = parse_ofppt_listing(
+                    html_text, source.get("base_url") or url)
+            elif source.get("parser") == "abhshod":
+                page_items = parse_abhshod_listing(
                     html_text, source.get("base_url") or url)
             else:
                 page_items = parse_listing(html_text, source.get("base_url") or url)

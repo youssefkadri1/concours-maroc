@@ -25,7 +25,7 @@
   (canonical, Open Graph, Breadcrumbs, JobPosting للمباريات النشطة المؤهلة فقط)،
   عداد تنازلي، مشاركة WhatsApp/Telegram/Facebook، وإضافة للتقويم (ICS).
 - جلب تلقائي كل 3 ساعات من المصادر الرسمية المفعّلة في `scripts/sources.json`
-  (emploi-public.ma، وزارة العدل، ANEF، OFPPT، ABHSHOD — انظر جدول
+  (وزارة العدل، ANEF، OFPPT، ABHSHOD؛ وemploi-public.ma معطّل مؤقتاً لتعذر الوصول — انظر جدول
   المصادر في `PROJECT_STATUS.md`) عبر GitHub Actions، مع منع التكرار،
   كشف التمديد/الإلغاء، الأرشفة عند الانتهاء، سجل تعديلات، ومراجعة يدوية
   للعناصر غير المؤكدة (`data/review.json`، غير منشور).
@@ -126,8 +126,7 @@ Cloudflare Workers Static Assets (الخطة المجانية). لا دومين 
 - `/archive/` + `public/data-archive.json` — مباريات سابقة موثقة
   (سنة، قطاع، مؤسسة، مناصب إن موثقة، رابط مصدر) قابلة للبحث والفلترة.
 - مصادر الجلب المفعّلة (فحص حي 2026-12-29، التفاصيل في
-  `PROJECT_STATUS.md`): emploi-public.ma (timeout من GitHub Actions
-  حالياً)، بوابة وزارة العدل `drh.justice.gov.ma`، الوكالة الوطنية
+  `PROJECT_STATUS.md`): بوابة وزارة العدل `drh.justice.gov.ma`، الوكالة الوطنية
   للمياه والغابات `anef.gov.ma` (مباراتان نشطتان بأجل 05/01/2027 عند
   الفحص)، مكتب التكوين المهني `recrutement.ofppt.ma` (13 عرضاً نشطاً
   عند الفحص، أول 3 صفحات فقط)، ووكالة الحوض المائي للساقية الحمراء

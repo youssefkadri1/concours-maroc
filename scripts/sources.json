@@ -1,114 +1,115 @@
 {
-  "comment": "Sources for scripts/update_jobs.py. Only enabled sources are fetched. Disabled entries are future candidates: before enabling any of them, verify the site's terms of use and robots.txt, confirm the listing URL structure by hand, and write/adjust a parser. They are NOT known to work today.",
-  "sources": [
+ "comment": "Sources for scripts/update_jobs.py. Only enabled sources are fetched. Disabled entries are future candidates: before enabling any of them, verify the site's terms of use and robots.txt, confirm the listing URL structure by hand, and write/adjust a parser. They are NOT known to work today.",
+ "sources": [
+  {
+   "base_url": "https://www.emploi-public.ma",
+   "categories": [
     {
-      "base_url": "https://www.emploi-public.ma",
-      "categories": [
-        {
-          "id": "service_etat",
-          "label": "مصالح الدولة",
-          "sector": "القطاع العام",
-          "url_template": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat&page={page}"
-        },
-        {
-          "id": "collec",
-          "label": "الجماعات الترابية",
-          "sector": "القطاع العام",
-          "url_template": "https://www.emploi-public.ma/fr/concours-liste?stat=collec&page={page}"
-        },
-        {
-          "id": "etab_publics",
-          "label": "المؤسسات والمقاولات العمومية",
-          "sector": "القطاع العام",
-          "url_template": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics&page={page}"
-        }
-      ],
-      "enabled": true,
-      "name": "emploi-public",
-      "parser": "emploi_public",
-      "robots_url": "https://www.emploi-public.ma/robots.txt",
-      "source_name": "emploi-public.ma"
+     "id": "service_etat",
+     "label": "مصالح الدولة",
+     "sector": "القطاع العام",
+     "url_template": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat&page={page}"
     },
     {
-      "name": "justice-drh",
-      "enabled": true,
-      "parser": "justice_drh",
-      "base_url": "https://drh.justice.gov.ma",
-      "robots_url": "https://drh.justice.gov.ma/robots.txt",
-      "source_name": "drh.justice.gov.ma",
-      "note": "Verified reachable 2026-12-29 (HTTP 200, current announcements list) while emploi-public.ma timed out from dev env and GitHub Actions. Parser extracts only genuine recruitment concours; lists/results/responsibility posts are ignored. Items without a deadline in the listing go to review, unpublished.",
-      "categories": [
-        {
-          "id": "annonces",
-          "label": "العدل",
-          "sector": "القطاع العام",
-          "pages": 1,
-          "url_template": "https://drh.justice.gov.ma/annonces/Default.aspx"
-        }
-      ]
+     "id": "collec",
+     "label": "الجماعات الترابية",
+     "sector": "القطاع العام",
+     "url_template": "https://www.emploi-public.ma/fr/concours-liste?stat=collec&page={page}"
     },
     {
-      "name": "anef",
-      "enabled": true,
-      "parser": "anef_json",
-      "base_url": "https://anef.gov.ma",
-      "robots_url": "https://anef.gov.ma/robots.txt",
-      "source_name": "anef.gov.ma",
-      "note": "Verified reachable 2026-12-29 from the dev environment (foreign IP). Public concours page https://anef.gov.ma/concours is explicitly Allow-ed in robots.txt and loads its table from the public JSON endpoint /public/concours/data (not disallowed). Records carry title/grade/scale/positions, deadline, exam date when communicated, and the official arrêté document link. Live dry-run 2026-12-29: 15 records, 2 active (deadline 2027-01-05), 13 expired, 0 to review.",
-      "categories": [
-        {
-          "id": "concours",
-          "label": "المياه والغابات",
-          "sector": "القطاع العام",
-          "pages": 1,
-          "url_template": "https://anef.gov.ma/public/concours/data"
-        }
-      ]
-    },
-    {
-      "name": "ofppt",
-      "enabled": true,
-      "parser": "ofppt",
-      "base_url": "https://recrutement.ofppt.ma",
-      "robots_url": "https://recrutement.ofppt.ma/robots.txt",
-      "source_name": "recrutement.ofppt.ma",
-      "note": "Verified reachable 2026-12-29 from the dev environment (foreign IP); robots.txt on this subdomain is 404 (no published restriction). Listing cards state title, reference and explicit expiration date, newest first, 5 per page. Only the first 3 pages are fetched so the 2753-offer archive is never crawled. Live check 2026-12-29: pages 1-3 held 13 active offers (deadlines 2027-01-06 to 2027-01-13) and 2 expired.",
-      "categories": [
-        {
-          "id": "offres",
-          "label": "التكوين المهني",
-          "sector": "القطاع العام",
-          "pages": 3,
-          "url_template": "https://recrutement.ofppt.ma/offres?page={page}"
-        }
-      ]
-    },
-    {
-      "name": "abhshod",
-      "enabled": true,
-      "parser": "abhshod",
-      "base_url": "https://abhshod.ma",
-      "robots_url": "https://abhshod.ma/robots.txt",
-      "source_name": "abhshod.ma",
-      "note": "Verified reachable 2026-12-29; robots.txt disallows only /wp-admin/. Concours page cards state deadline (+time), code, title, positions, exam date and a link to the official emploi-public detail. Result-list cards are skipped. On 2026-12-29 the page showed 0 open concours (2 previous result cards), so this source currently yields 0 items and will publish automatically when a concours opens.",
-      "categories": [
-        {
-          "id": "concours",
-          "label": "الحوض المائي",
-          "sector": "القطاع العام",
-          "pages": 1,
-          "url_template": "https://abhshod.ma/concours/"
-        }
-      ]
-    },
-    {
-      "base_url": null,
-      "categories": [],
-      "enabled": false,
-      "name": "future-official-sites",
-      "note": "Candidate future sources (official ministry/agency announcement pages, official gazette notices). Not implemented and not verified. Enable only after checking each site's terms and robots.txt and confirming a stable, public listing structure. Do not scrape behind login or CAPTCHA, ever.",
-      "parser": null,
-      "source_name": null
+     "id": "etab_publics",
+     "label": "المؤسسات والمقاولات العمومية",
+     "sector": "القطاع العام",
+     "url_template": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics&page={page}"
     }
-  ]
+   ],
+   "enabled": false,
+   "name": "emploi-public",
+   "parser": "emploi_public",
+   "robots_url": "https://www.emploi-public.ma/robots.txt",
+   "source_name": "emploi-public.ma",
+   "note": "Temporarily disabled 2026-12-29 by owner decision: unreachable (connection timeout) from GitHub Actions and dev environment in every run since 2026-12-29, costing ~4-5 min per run with zero data. Re-enable after verifying reachability from the fetch environment."
+  },
+  {
+   "name": "justice-drh",
+   "enabled": true,
+   "parser": "justice_drh",
+   "base_url": "https://drh.justice.gov.ma",
+   "robots_url": "https://drh.justice.gov.ma/robots.txt",
+   "source_name": "drh.justice.gov.ma",
+   "note": "Verified reachable 2026-12-29 (HTTP 200, current announcements list) while emploi-public.ma timed out from dev env and GitHub Actions. Parser extracts only genuine recruitment concours; lists/results/responsibility posts are ignored. Items without a deadline in the listing go to review, unpublished.",
+   "categories": [
+    {
+     "id": "annonces",
+     "label": "العدل",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://drh.justice.gov.ma/annonces/Default.aspx"
+    }
+   ]
+  },
+  {
+   "name": "anef",
+   "enabled": true,
+   "parser": "anef_json",
+   "base_url": "https://anef.gov.ma",
+   "robots_url": "https://anef.gov.ma/robots.txt",
+   "source_name": "anef.gov.ma",
+   "note": "Verified reachable 2026-12-29 from the dev environment (foreign IP). Public concours page https://anef.gov.ma/concours is explicitly Allow-ed in robots.txt and loads its table from the public JSON endpoint /public/concours/data (not disallowed). Records carry title/grade/scale/positions, deadline, exam date when communicated, and the official arrêté document link. Live dry-run 2026-12-29: 15 records, 2 active (deadline 2027-01-05), 13 expired, 0 to review.",
+   "categories": [
+    {
+     "id": "concours",
+     "label": "المياه والغابات",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://anef.gov.ma/public/concours/data"
+    }
+   ]
+  },
+  {
+   "name": "ofppt",
+   "enabled": true,
+   "parser": "ofppt",
+   "base_url": "https://recrutement.ofppt.ma",
+   "robots_url": "https://recrutement.ofppt.ma/robots.txt",
+   "source_name": "recrutement.ofppt.ma",
+   "note": "Verified reachable 2026-12-29 from the dev environment (foreign IP); robots.txt on this subdomain is 404 (no published restriction). Listing cards state title, reference and explicit expiration date, newest first, 5 per page. Only the first 3 pages are fetched so the 2753-offer archive is never crawled. Live check 2026-12-29: pages 1-3 held 13 active offers (deadlines 2027-01-06 to 2027-01-13) and 2 expired.",
+   "categories": [
+    {
+     "id": "offres",
+     "label": "التكوين المهني",
+     "sector": "القطاع العام",
+     "pages": 3,
+     "url_template": "https://recrutement.ofppt.ma/offres?page={page}"
+    }
+   ]
+  },
+  {
+   "name": "abhshod",
+   "enabled": true,
+   "parser": "abhshod",
+   "base_url": "https://abhshod.ma",
+   "robots_url": "https://abhshod.ma/robots.txt",
+   "source_name": "abhshod.ma",
+   "note": "Verified reachable 2026-12-29; robots.txt disallows only /wp-admin/. Concours page cards state deadline (+time), code, title, positions, exam date and a link to the official emploi-public detail. Result-list cards are skipped. On 2026-12-29 the page showed 0 open concours (2 previous result cards), so this source currently yields 0 items and will publish automatically when a concours opens.",
+   "categories": [
+    {
+     "id": "concours",
+     "label": "الحوض المائي",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://abhshod.ma/concours/"
+    }
+   ]
+  },
+  {
+   "base_url": null,
+   "categories": [],
+   "enabled": false,
+   "name": "future-official-sites",
+   "note": "Candidate future sources (official ministry/agency announcement pages, official gazette notices). Not implemented and not verified. Enable only after checking each site's terms and robots.txt and confirming a stable, public listing structure. Do not scrape behind login or CAPTCHA, ever.",
+   "parser": null,
+   "source_name": null
+  }
+ ]
 }

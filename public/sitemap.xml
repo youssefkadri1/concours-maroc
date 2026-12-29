@@ -19,6 +19,9 @@
     <loc>https://concours-maroc.kadri-y657.workers.dev/academy/</loc>
   </url>
   <url>
+    <loc>https://concours-maroc.kadri-y657.workers.dev/academy/sante/</loc>
+  </url>
+  <url>
     <loc>https://concours-maroc.kadri-y657.workers.dev/tools/</loc>
   </url>
   <url>
@@ -53,25 +56,5 @@
   </url>
   <url>
     <loc>https://concours-maroc.kadri-y657.workers.dev/archive/</loc>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-9b5bb1/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-714d70/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-86f7d0/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours-c6d3db/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://concours-maroc.kadri-y657.workers.dev/concours/concours/</loc>
-    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

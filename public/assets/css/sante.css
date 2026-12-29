@@ -1,0 +1,106 @@
+/* Concours Maroc — اختبارات وزارة الصحة (إضافات فوق academy-tools.css) */
+
+.header-inner{flex-wrap:wrap}
+.theme-btn{margin-inline-start:0}
+.main-nav{margin-inline-start:auto}
+@media(max-width:859px){ .theme-btn{margin-inline-start:auto} .theme-btn + .theme-btn{margin-inline-start:0} }
+
+.hero-stats{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+.hero-stats .hstat{
+  background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.3);
+  border-radius:999px; padding:4px 14px; font-size:.9rem; font-weight:700;
+}
+.hero-progress{margin-top:14px; background:rgba(255,255,255,.25)}
+.hero-progress .progress-bar{background:#fff}
+.hero-progress-text{margin:4px 0 0; font-size:.9rem; opacity:.93}
+
+.section-nav{margin:18px 0 4px}
+.card{scroll-margin-top:84px}
+
+.axis-card{
+  text-align:start; width:100%; cursor:pointer; font:inherit; color:var(--text);
+  background:var(--surface-2); border:1px solid var(--border);
+  border-radius:12px; padding:16px;
+}
+.axis-card:hover{border-color:var(--green)}
+.axis-card h4{margin:0 0 4px; font-size:1.02rem; color:var(--navy)}
+:root[data-theme="dark"] .axis-card h4{color:var(--text)}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .axis-card h4{color:var(--text)} }
+.axis-card p{margin:0 0 8px; color:var(--muted); font-size:.93rem}
+.count-badge{
+  display:inline-block; background:var(--accent-soft); color:var(--green);
+  border-radius:999px; padding:1px 12px; font-size:.85rem; font-weight:800;
+}
+
+.filter-block{margin:12px 0 2px}
+.filter-label{display:block; font-weight:700; margin-bottom:6px; font-size:.95rem}
+.filter-chips{margin-bottom:6px}
+.filter-chips button{
+  background:var(--surface); border:1px solid var(--border); color:var(--text);
+  padding:7px 14px; border-radius:999px; font:inherit; font-size:.92rem; cursor:pointer;
+}
+.filter-chips button:hover{border-color:var(--green); color:var(--green)}
+.filter-chips button[aria-pressed="true"]{
+  background:var(--green); border-color:var(--green); color:#fff; font-weight:800;
+}
+.filter-chips button .cnt{opacity:.75; font-size:.85em; font-variant-numeric:tabular-nums}
+.filter-actions{margin-top:12px}
+.filter-actions .btn{margin-top:0}
+
+.qcard{
+  border:1px solid var(--border); border-radius:12px;
+  padding:16px; margin-bottom:14px; background:var(--surface);
+}
+.qcard-head{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:8px}
+.q-num{font-weight:800; color:var(--green)}
+.q-code{
+  font-family:ui-monospace,Consolas,monospace; font-size:.8rem; direction:ltr;
+  background:var(--surface-2); border:1px solid var(--border);
+  border-radius:6px; padding:0 8px; color:var(--muted);
+}
+.q-tag{
+  background:var(--accent-soft); color:var(--green);
+  border-radius:999px; padding:1px 11px; font-size:.8rem; font-weight:700;
+}
+.q-tag.axis{background:var(--surface-2); color:var(--muted); border:1px solid var(--border)}
+.qcard .q-text{margin:6px 0 12px}
+.choice .letter{font-weight:800; color:var(--green); margin-inline-end:8px}
+.qcard .feedback{margin-top:12px}
+.qcard .feedback p{margin:4px 0}
+.q-source{font-size:.88rem; color:var(--muted); overflow-wrap:anywhere}
+.qcard .btn-row{margin-top:10px}
+.qcard .btn{margin-top:0}
+.empty-msg{
+  border:1px dashed var(--border); border-radius:12px; padding:22px 16px;
+  text-align:center; color:var(--muted);
+}
+
+.exam-dots{display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 14px}
+.exam-dots button{
+  width:38px; height:38px; border-radius:10px; cursor:pointer; font:inherit;
+  background:var(--surface); border:1px solid var(--border); color:var(--text);
+  font-variant-numeric:tabular-nums;
+}
+.exam-dots button.answered{background:var(--accent-soft); border-color:var(--green); font-weight:800}
+.exam-dots button.current{outline:3px solid var(--green); outline-offset:1px}
+
+.oral-points,.plan-box{
+  margin-top:12px; background:var(--surface-2); border:1px solid var(--border);
+  border-radius:12px; padding:12px 16px;
+}
+.oral-points ul,.plan-box ul{margin:4px 0; padding-inline-start:20px}
+.plan-box h4{margin:10px 0 2px; font-size:.98rem; color:var(--green)}
+.plan-box h4:first-child{margin-top:0}
+.plan-box p{margin:2px 0 6px}
+
+.src-list{list-style:none; margin:10px 0; padding:0}
+.src-list li{
+  display:flex; flex-wrap:wrap; gap:6px 12px; align-items:baseline;
+  padding:10px 4px; border-bottom:1px solid var(--border);
+}
+.src-list li:last-child{border-bottom:none}
+.src-list .checked{color:var(--muted); font-size:.88rem}
+
+#examSystemBody .axis-card{cursor:default}
+#examSystemBody .axis-card p{color:var(--text); margin:0}
+.oral-points p{margin:8px 0 2px}

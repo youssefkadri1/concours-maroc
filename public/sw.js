@@ -3,7 +3,7 @@
    - هيكل الموقع: cache-first مع تحديث في الخلفية
    - jobs.json و data-status.json: network-first مع fallback للكاش (يعمل دون اتصال
      ويعرض الواجهة تاريخ آخر تحديث من داخل الملف نفسه) */
-const VERSION = "cm-v3";
+const VERSION = "cm-v5";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const SHELL = [
@@ -21,6 +21,13 @@ const SHELL = [
   "/assets/css/sante.css",
   "/assets/js/sante-questions.js",
   "/assets/js/sante.js",
+  "/academy/mef/",
+  "/academy/interieur/",
+  "/academy/justice/",
+  "/assets/js/sector-tests.js",
+  "/assets/js/mef-questions.js",
+  "/assets/js/interieur-questions.js",
+  "/assets/js/justice-questions.js",
   "/tools/",
   "/assets/img/logo.svg",
   "/favicon.svg",

@@ -103,6 +103,173 @@
    ]
   },
   {
+   "name": "aukh",
+   "enabled": true,
+   "parser": "aukh_json",
+   "base_url": "https://aukh.gov.ma",
+   "robots_url": "https://aukh.gov.ma/robots.txt",
+   "source_name": "aukh.gov.ma",
+   "note": "Verified reachable 2026-12-29; robots.txt has no Disallow. Offers page loads public JSON /pagedata/offresemp/ (poste/date/date_finale/nbr_postes/fichiers). Live dry-run: 7 items, 2 active (deadline 2027-01-04). Responsibility posts skipped.",
+   "categories": [
+    {
+     "id": "offres",
+     "label": "الوكالة الحضرية للخميسات",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://aukh.gov.ma/pagedata/offresemp/"
+    }
+   ]
+  },
+  {
+   "name": "anp",
+   "enabled": true,
+   "parser": "anp_json",
+   "base_url": "https://www.anp.org.ma",
+   "robots_url": "https://www.anp.org.ma/robots.txt",
+   "source_name": "anp.org.ma",
+   "note": "Verified reachable 2026-12-29; no robots.txt (SharePoint error page). Public site loads offers from SharePoint list JSON /Fra/_api/web/lists/GetByTitle('OffresEmplois')/items with structured DelaiDepot. Only latest 10 fetched. Live: 1 active (deadline 2026-12-31). Responsibility posts skipped.",
+   "categories": [
+    {
+     "id": "offres",
+     "label": "الوكالة الوطنية للموانئ",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://www.anp.org.ma/Fra/_api/web/lists/GetByTitle('OffresEmplois')/items?$top=10&$orderby=DatePublication%20desc&$select=Title,DatePublication,DelaiDepot,DateConcours,NbPoste,EtapeActuelle,Annonce,Num_Poste,Id"
+    }
+   ],
+   "accept": "application/json;odata=nometadata"
+  },
+  {
+   "name": "adm",
+   "enabled": true,
+   "parser": "etalent_adm",
+   "base_url": "https://adm.etalent.ma",
+   "robots_url": "https://adm.etalent.ma/robots.txt",
+   "source_name": "adm.etalent.ma",
+   "note": "Verified reachable 2026-12-29; eTalent platform robots.txt 404 (no restriction). Server-rendered cards state explicit expiration date. Live: 1 active offer (deadline 2027-01-12).",
+   "categories": [
+    {
+     "id": "offres",
+     "label": "الطرق السيارة",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://adm.etalent.ma/offres"
+    }
+   ]
+  },
+  {
+   "name": "abht",
+   "enabled": true,
+   "parser": "abht",
+   "base_url": "https://abht.ma",
+   "robots_url": "https://abht.ma/robots.txt",
+   "source_name": "abht.ma",
+   "note": "Verified reachable 2026-12-29; robots disallows only /wp-admin/. WordPress table with Poste/Délai dépôt/Date d'examen. Live: 10 rows, 0 active.",
+   "categories": [
+    {
+     "id": "recrutements",
+     "label": "حوض تانسيفت المائي",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://abht.ma/e-service/recrutements/"
+    }
+   ]
+  },
+  {
+   "name": "auc",
+   "enabled": true,
+   "parser": "auc",
+   "base_url": "https://www.auc.ma",
+   "robots_url": "https://www.auc.ma/robots.txt",
+   "source_name": "auc.ma",
+   "note": "Verified reachable 2026-12-29; robots disallows /wp-admin/ and bot-check path only. Table with reference/title/deadline (YYYY/MM/DD)/positions/status. Live: 8 rows all closed, 0 active.",
+   "categories": [
+    {
+     "id": "offres",
+     "label": "الوكالة الحضرية للدار البيضاء",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://www.auc.ma/recrutement/offres-demploi/"
+    }
+   ]
+  },
+  {
+   "name": "ormva-haouz",
+   "enabled": true,
+   "parser": "ormva_haouz",
+   "base_url": "https://ormva-haouz.ma",
+   "robots_url": "https://ormva-haouz.ma/robots.txt",
+   "source_name": "ormva-haouz.ma",
+   "note": "Verified reachable 2026-12-29; robots disallows only /wp-admin/. Recruitment cards on homepage (code/title/positions/deadline, official emploi-public detail link), duplicated desktop/mobile deduped by code. Live: 3 cards all closed, 0 active. Homepage ~240KB fetched once per run.",
+   "categories": [
+    {
+     "id": "recrutement",
+     "label": "ORMVA الحوز",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://ormva-haouz.ma/"
+    }
+   ]
+  },
+  {
+   "name": "alomrane",
+   "enabled": true,
+   "parser": "alomrane",
+   "base_url": "https://alomrane.gov.ma",
+   "robots_url": "https://alomrane.gov.ma/robots.txt",
+   "source_name": "alomrane.gov.ma",
+   "note": "Verified reachable 2026-12-29; robots does not disallow /Carrieres/. Deadline documented only on detail pages ('dernier délai... fixé au'), detail-enriched (max 10). First listing page only; 'Afficher plus' pagination unverified and never guessed. Live: 1 offer, deadline 2026-12-29.",
+   "max_details": 10,
+   "categories": [
+    {
+     "id": "offres",
+     "label": "مجموعة العمران",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://alomrane.gov.ma/Le-groupe/Offre-d-emplois"
+    }
+   ]
+  },
+  {
+   "name": "ammc",
+   "enabled": true,
+   "parser": "ammc",
+   "base_url": "https://www.ammc.ma",
+   "robots_url": "https://www.ammc.ma/robots.txt",
+   "source_name": "ammc.ma",
+   "note": "Verified reachable 2026-12-29; Drupal robots does not disallow the offers list. Deadline/positions/publication on detail pages, detail-enriched (max 10). Internal-only calls, responsibility posts and expired-labelled offers skipped; list keeps old offers so deadline filtering is strict.",
+   "max_details": 10,
+   "categories": [
+    {
+     "id": "offres",
+     "label": "الهيئة المغربية لسوق الرساميل",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://www.ammc.ma/fr/carrieres/liste-offre"
+    }
+   ]
+  },
+  {
+   "name": "bam",
+   "enabled": true,
+   "parser": "bam_csod",
+   "base_url": "https://bkam.csod.com/ats/careersite/",
+   "robots_url": "https://bkam.csod.com/robots.txt",
+   "source_name": "bkam.csod.com",
+   "note": "Official Bank Al-Maghrib CSOD careers platform linked from bkam.ma, verified reachable 2026-12-29. robots.txt sets Crawl-delay: 10, respected via per-source delay and robots crawl-delay parsing. Deadline on detail pages, detail-enriched (max 6). Live list: 5 offers, verified deadlines ending 2026-12-29.",
+   "max_details": 6,
+   "delay_s": 10,
+   "categories": [
+    {
+     "id": "offres",
+     "label": "بنك المغرب",
+     "sector": "القطاع العام",
+     "pages": 1,
+     "url_template": "https://bkam.csod.com/ats/careersite/search.aspx?site=11&c=bkam"
+    }
+   ]
+  },
+  {
    "base_url": null,
    "categories": [],
    "enabled": false,

@@ -25,7 +25,7 @@
   (canonical, Open Graph, Breadcrumbs, JobPosting للمباريات النشطة المؤهلة فقط)،
   عداد تنازلي، مشاركة WhatsApp/Telegram/Facebook، وإضافة للتقويم (ICS).
 - جلب تلقائي كل 3 ساعات من المصادر الرسمية المفعّلة في `scripts/sources.json`
-  (وزارة العدل، ANEF، OFPPT، ABHSHOD؛ وemploi-public.ma معطّل مؤقتاً لتعذر الوصول — انظر جدول
+  (العدل، ANEF، OFPPT، ABHSHOD، AUKH، ANP، ADM، ABHT، AUC، ORMVA الحوز، العمران، AMMC، بنك المغرب؛ وemploi-public.ma معطّل مؤقتاً — انظر جدول
   المصادر في `PROJECT_STATUS.md`) عبر GitHub Actions، مع منع التكرار،
   كشف التمديد/الإلغاء، الأرشفة عند الانتهاء، سجل تعديلات، ومراجعة يدوية
   للعناصر غير المؤكدة (`data/review.json`، غير منشور).
@@ -130,7 +130,12 @@ Cloudflare Workers Static Assets (الخطة المجانية). لا دومين 
   للمياه والغابات `anef.gov.ma` (مباراتان نشطتان بأجل 05/01/2027 عند
   الفحص)، مكتب التكوين المهني `recrutement.ofppt.ma` (13 عرضاً نشطاً
   عند الفحص، أول 3 صفحات فقط)، ووكالة الحوض المائي للساقية الحمراء
-  `abhshod.ma` (0 مفتوح عند الفحص، جاهز للنشر عند الفتح). العناصر بلا
+  `abhshod.ma` (0 مفتوح عند الفحص، جاهز للنشر عند الفتح)، وجولة ثانية
+  2026-12-29: `aukh.gov.ma` (نشطان)، `anp.org.ma` (نشط)،
+  `adm.etalent.ma` (نشط)، `abht.ma` و`auc.ma` و`ormva-haouz.ma`
+  (0 نشط عند الفحص)، `alomrane.gov.ma` (نشط، أجل في التفاصيل)،
+  `ammc.ma` (0 نشط، أجل في التفاصيل)، `bkam.csod.com` بنك المغرب
+  (4 نشطة، Crawl-delay 10 محترم). العناصر بلا
   أجل موثق تبقى في `data/review.json` ولا تُنشر، ولا مصدر غير رسمي
   يُستعمل.
 

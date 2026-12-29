@@ -325,3 +325,80 @@ class TestAbhshodParser(unittest.TestCase):
         self.assertEqual(item["scale"], 9)
         self.assertIn("/concours/details/", item["source_url"])
         self.assertTrue(update_jobs.is_publishable(item))
+
+
+class TestRound2Sources(unittest.TestCase):
+    """Round-2 official sources (verified live 2026-12-29)."""
+
+    def fixture(self, name):
+        return (ROOT / "tests" / "fixtures" / name).read_text(encoding="utf-8")
+
+    def test_aukh_json_skips_responsibility(self):
+        items = update_jobs.parse_aukh_json(
+            self.fixture("aukh_sample.json"), "https://aukh.gov.ma")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["deadline"], "2027-01-04")
+        self.assertEqual(items[0]["positions"], 1)
+        self.assertTrue(items[0]["pdf_url"].endswith("avis.pdf"))
+
+    def test_anp_json_structured_deadline(self):
+        items = update_jobs.parse_anp_json(
+            self.fixture("anp_sample.json"), "https://www.anp.org.ma")
+        self.assertEqual(len(items), 1)  # Chef de Service skipped
+        self.assertEqual(items[0]["deadline"], "2026-12-31T00:00:00")
+        self.assertIn("annonce=anp-1249", items[0]["source_url"])
+
+    def test_etalent_adm(self):
+        items = update_jobs.parse_etalent_listing(
+            self.fixture("adm_sample.html"), "https://adm.etalent.ma", "ADM")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["deadline"], "2027-01-12")
+
+    def test_abht_table(self):
+        items = update_jobs.parse_abht_listing(
+            self.fixture("abht_sample.html"), "https://abht.ma")
+        self.assertEqual(len(items), 1)  # Chefs de service skipped
+        self.assertEqual(items[0]["deadline"], "2025-11-24")
+        self.assertEqual(items[0]["positions"], 1)
+
+    def test_auc_ignores_oral_table(self):
+        items = update_jobs.parse_auc_listing(
+            self.fixture("auc_sample.html"), "https://www.auc.ma")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["deadline"], "2026-09-14")
+        self.assertEqual(items[0]["positions"], 3)
+
+    def test_haouz_cards_deduped(self):
+        items = update_jobs.parse_haouz_listing(
+            self.fixture("haouz_sample.html"), "https://ormva-haouz.ma")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["deadline"], "2026-05-26")
+        self.assertEqual(items[0]["positions"], 21)
+        self.assertEqual(items[0]["scale"], 9)
+
+    def test_detail_page_enrichment(self):
+        item = {"title": "slug title", "source_url": "https://x.ma/a",
+                "deadline": None, "positions": None, "pdf_url": None}
+        out = update_jobs.parse_detail_page(
+            "alomrane", self.fixture("detail_sample.html"), dict(item))
+        self.assertEqual(out["deadline"], "2026-12-29")
+        self.assertEqual(out["positions"], 1)
+        self.assertTrue(out["title"].startswith("AVIS DE RECRUTEMENT"))
+
+    def test_detail_listings_filter(self):
+        ammc = update_jobs.parse_ammc_listing(
+            '<a href="/fr/carrieres/appel-candidature-analyste">Analyste</a>'
+            '<a href="/fr/carrieres/appel-candidature-interne-chef">'
+            'Appel interne Chef de Service</a>',
+            "https://www.ammc.ma")
+        self.assertEqual(len(ammc), 1)
+        self.assertIn("_detail_url", ammc[0])
+        bam = update_jobs.parse_bam_listing(
+            '<a href="JobDetails.aspx?id=1600&site=11">CHARGÉS (H/F)</a>',
+            "https://bkam.csod.com/ats/careersite/")
+        self.assertEqual(len(bam), 1)
+        self.assertTrue(bam[0]["_detail_url"].endswith("id=1600&site=11"))
+        alo = update_jobs.parse_alomrane_listing(
+            '<a href="/Carrieres/Avis-topographe">Plus de détails</a>',
+            "https://alomrane.gov.ma")
+        self.assertEqual(len(alo), 1)

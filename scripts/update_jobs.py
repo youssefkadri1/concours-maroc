@@ -123,7 +123,7 @@ _AR_MONTH_RE = "|".join(sorted(ARABIC_MONTHS, key=len, reverse=True))
 _DATE_AR_RE = re.compile(
     r"(\d{1,2})\s+(" + _AR_MONTH_RE + r")\s+(\d{4})")
 _DATE_NUM_RE = re.compile(
-    r"(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?"
+    r"(\d{4})[-/](\d{2})[-/](\d{2})(?:[T ](\d{2}):(\d{2}))?"
     r"|(\d{1,2})[/.\-](\d{1,2})[/.\-](\d{4})(?:\s+(\d{1,2})[:hH](\d{2}))?")
 
 
@@ -532,7 +532,7 @@ def parse_anef_json(json_text, base_url):
             r":\s*(.+?)(?:\s*[-—]\s*[ée]chelle|\s*\(|\s*—|$)", title,
             re.IGNORECASE)
         source_url = annonce_url or (
-            listing_url + "#" + stable_id(None, title, "ANEF", deadline))
+            listing_url + "?annonce=" + stable_id(None, title, "ANEF", deadline))
         if clean_url(source_url) in seen:
             continue
         seen.add(clean_url(source_url))
@@ -672,6 +672,408 @@ def parse_abhshod_listing(html_text, base_url):
     return items
 
 
+
+# --------------------------------------------------------------------------
+# Round-2 sources (verified live 2026-12-29 from the dev environment).
+# Same rules everywhere: official source only, nothing guessed, items
+# without a documented deadline go to review unpublished, responsibility
+# posts and internal-only calls are skipped (site scope is concours).
+# --------------------------------------------------------------------------
+
+_RESPONSIBILITY_RE = re.compile(
+    r"(chefs? d[eu] (?:service|département|division)|directeur|responsable de|"
+    r"مناصب المسؤولية|شغل منصب|رئيس (?:قسم|مصلحة|مقاطعة))", re.IGNORECASE)
+
+
+def _job(title, organization, source_url, deadline=None, positions=None,
+         published_at=None, exam_date=None, official_url=None, pdf_url=None,
+         grade=None, scale=None, city=None, detail_url=None):
+    item = {
+        "title": title, "organization": organization,
+        "positions": positions, "grade": grade, "scale": scale,
+        "city": city, "region": None, "published_at": published_at,
+        "deadline": deadline, "exam_date": exam_date,
+        "cancelled": bool(_CANCEL_RE.search(title or "")),
+        "source_url": source_url,
+        "official_url": official_url or source_url, "pdf_url": pdf_url,
+    }
+    if detail_url:
+        item["_detail_url"] = detail_url
+    return item
+
+
+def _text_lines(html_text):
+    cleaned = re.sub(r"<script.*?</script>|<style.*?</style>", "",
+                     html_text, flags=re.S | re.IGNORECASE)
+    return _strip_tags(cleaned)
+
+
+def _table_rows(html_text):
+    """Yield (cells, links) for each <tr> with at least 2 cells."""
+    import html as _html
+    cleaned = re.sub(r"<script.*?</script>|<style.*?</style>", "",
+                     html_text, flags=re.S | re.IGNORECASE)
+    for tr in re.findall(r"<tr.*?</tr>", cleaned, re.S | re.IGNORECASE):
+        cells = [" ".join(_html.unescape(
+            re.sub(r"<[^>]+>", " ", c)).split())
+            for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr,
+                                re.S | re.IGNORECASE)]
+        links = [_html.unescape(h) for h in
+                 re.findall(r'href=["\']([^"\']+)', tr, re.IGNORECASE)]
+        if len(cells) >= 2:
+            yield cells, links
+
+
+def _scale_of(title):
+    m = re.search(r"[ée]chelle\s*(\d+)", title or "", re.IGNORECASE)
+    return int(m.group(1)) if m else None
+
+
+# --- AUKH: Agence Urbaine de Khemisset, public JSON of its own site -------
+# https://aukh.gov.ma/offres-d-emploi/ loads /pagedata/offresemp/ (robots
+# has no Disallow). Records: poste, date, date_finale, nbr_postes,
+# fichiers[] (official PDFs). Live 2026-12-29: 7 items, 2 active.
+
+def parse_aukh_json(json_text, base_url):
+    try:
+        payload = json.loads(json_text)
+    except ValueError:
+        return []
+    records = ((payload.get("emploi") or {}).get("Offre d'Emploi")
+               if isinstance(payload, dict) else None)
+    if not isinstance(records, list):
+        return []
+    listing_url = urllib.parse.urljoin(base_url, "/offres-d-emploi/")
+    items, seen = [], set()
+    for rec in records:
+        if not isinstance(rec, dict):
+            continue
+        title = " ".join(str(rec.get("poste") or "").split()).strip(" -")
+        if not title or _RESPONSIBILITY_RE.search(title):
+            continue
+        files = [urllib.parse.urljoin(base_url, f)
+                 for f in (rec.get("fichiers") or []) if f]
+        deadline = parse_date(str(rec.get("date_finale") or ""))
+        source_url = files[0] if files else (
+            listing_url + "?annonce=" + stable_id(None, title, "AUKH", deadline))
+        if clean_url(source_url) in seen:
+            continue
+        seen.add(clean_url(source_url))
+        try:
+            positions = int(str(rec.get("nbr_postes")).strip())
+        except (TypeError, ValueError):
+            positions = None
+        items.append(_job(
+            title, "الوكالة الحضرية للخميسات (AUKH)", source_url,
+            deadline=deadline, positions=positions,
+            published_at=parse_date(str(rec.get("date") or "")),
+            official_url=listing_url, pdf_url=files[0] if files else None))
+    return items
+
+
+# --- ANP: Agence Nationale des Ports, SharePoint list JSON ----------------
+# The public site (Angular/SharePoint, no robots.txt) loads its offers
+# from /Fra/_api/web/lists/GetByTitle('OffresEmplois')/items. Fields:
+# Title, DatePublication, DelaiDepot, DateConcours, NbPoste,
+# EtapeActuelle. Only the latest page (top=10, newest first) is fetched.
+# Live 2026-12-29: 1 active (Cadre Financier, deadline 2026-12-31).
+
+def parse_anp_json(json_text, base_url):
+    try:
+        payload = json.loads(json_text)
+    except ValueError:
+        return []
+    records = payload.get("value") if isinstance(payload, dict) else None
+    if not isinstance(records, list):
+        return []
+    listing_url = urllib.parse.urljoin(base_url, "/Fra/Pages/OffresEmplois.aspx")
+    items, seen = [], set()
+    for rec in records:
+        if not isinstance(rec, dict):
+            continue
+        title = " ".join(str(rec.get("Title") or "").split())
+        if not title or _RESPONSIBILITY_RE.search(title):
+            continue
+        deadline = parse_date(str(rec.get("DelaiDepot") or ""))
+        source_url = listing_url + "?annonce=anp-" + str(rec.get("Id") or stable_id(
+            None, title, "ANP", deadline))
+        if clean_url(source_url) in seen:
+            continue
+        seen.add(clean_url(source_url))
+        try:
+            positions = int(float(rec.get("NbPoste")))
+        except (TypeError, ValueError):
+            positions = None
+        items.append(_job(
+            title, "الوكالة الوطنية للموانئ (ANP)", source_url,
+            deadline=deadline, positions=positions,
+            published_at=parse_date(str(rec.get("DatePublication") or "")),
+            exam_date=parse_date(str(rec.get("DateConcours") or "")),
+            official_url=listing_url))
+    return items
+
+
+# --- eTalent listings (ADM: adm.etalent.ma/offres) -------------------------
+# Server-rendered cards: title link /offre/{id}, reference, explicit
+# "Date d'expiration: DD.MM.YYYY" in the listing. Live 2026-12-29:
+# 1 active offer (deadline 2027-01-12).
+
+def parse_etalent_listing(html_text, base_url, organization):
+    import html as _html
+    anchors = list(re.finditer(
+        r'href=["\']([^"\']*/offre/(\d+))["\'][^>]*>(.*?)</a>',
+        html_text, re.S | re.IGNORECASE))
+    items, seen = [], set()
+    for n, m in enumerate(anchors):
+        if m.group(2) in seen:
+            continue
+        title = " ".join(_html.unescape(
+            re.sub(r"<[^>]+>", " ", m.group(3))).split())
+        if not title or title.lower().startswith("détails"):
+            continue
+        seen.add(m.group(2))
+        seg_end = anchors[n + 1].start() if n + 1 < len(anchors) else len(html_text)
+        segment = " ".join(_html.unescape(re.sub(
+            r"<[^>]+>", " ", html_text[m.end():seg_end])).split())
+        dl = re.search(r"Date d['’]expiration\s*:?\s*"
+                       r"(\d{1,2}[./]\d{1,2}[./]\d{4})", segment, re.IGNORECASE)
+        items.append(_job(
+            title, organization,
+            urllib.parse.urljoin(base_url, m.group(1)),
+            deadline=parse_date(dl.group(1)) if dl else None))
+    return items
+
+
+# --- ABHT: Agence du Bassin Hydraulique du Tensift -------------------------
+# WordPress table /e-service/recrutements/: Poste | Délai dépôt |
+# Date d'examen | Avis... Live 2026-12-29: 10 rows, 0 active.
+
+def parse_abht_listing(html_text, base_url):
+    listing_url = urllib.parse.urljoin(base_url, "/e-service/recrutements/")
+    items, seen = [], set()
+    for cells, links in _table_rows(html_text):
+        if len(cells) < 4 or not cells[0].isdigit():
+            continue
+        title, deadline = cells[1], parse_date(cells[2])
+        if not title or _RESPONSIBILITY_RE.search(title):
+            continue
+        source_url = listing_url + "?annonce=abht-" + cells[0]
+        if clean_url(source_url) in seen:
+            continue
+        seen.add(clean_url(source_url))
+        pos_m = re.match(r"(\d+)\s+", title)
+        pdfs = [urllib.parse.urljoin(base_url, h) for h in links
+                if h.lower().endswith(".pdf")]
+        items.append(_job(
+            title, "وكالة الحوض المائي لتانسيفت (ABHT)", source_url,
+            deadline=deadline,
+            positions=int(pos_m.group(1)) if pos_m else None,
+            exam_date=parse_date(cells[3]), official_url=listing_url,
+            pdf_url=pdfs[0] if pdfs else None, scale=_scale_of(title)))
+    return items
+
+
+# --- AUC: Agence Urbaine de Casablanca --------------------------------------
+# Table /recrutement/offres-demploi/: Référence | Concours | Fiches |
+# Date Limite (YYYY/MM/DD) | Nombre de Postes | Statut. Rows of one
+# campaign share the same avis PDF, so identity anchors on the listing.
+# Live 2026-12-29: 8 rows, all closed (deadline 2026-09-14), 0 active.
+
+def parse_auc_listing(html_text, base_url):
+    listing_url = urllib.parse.urljoin(base_url, "/recrutement/offres-demploi/")
+    items, seen = [], set()
+    for cells, links in _table_rows(html_text):
+        # Second table on the page lists oral/results dates, not deadlines:
+        # only rows whose positions cell says "N Poste(s)" are announcements.
+        if (len(cells) < 5 or not re.match(r"RA\s*\d+/\d{4}", cells[0])
+                or "poste" not in cells[4].lower()):
+            continue
+        title, deadline = cells[1], parse_date(cells[3])
+        if not title or _RESPONSIBILITY_RE.search(title):
+            continue
+        source_url = listing_url + "?annonce=" + stable_id(
+            None, cells[0] + title, "AUC", deadline)
+        if clean_url(source_url) in seen:
+            continue
+        seen.add(clean_url(source_url))
+        pos_m = re.search(r"(\d+)\s*Postes?", cells[4], re.IGNORECASE)
+        pdfs = [urllib.parse.urljoin(base_url, h) for h in links
+                if h.lower().endswith(".pdf")]
+        items.append(_job(
+            title, "الوكالة الحضرية للدار البيضاء (AUC)", source_url,
+            deadline=deadline,
+            positions=int(pos_m.group(1)) if pos_m else None,
+            official_url=listing_url, pdf_url=pdfs[0] if pdfs else None))
+    return items
+
+
+# --- ORMVA Haouz: recruitment cards on the homepage -------------------------
+# Cards (duplicated desktop/mobile, deduped by code): C41843/26 | title |
+# status | org | positions | Nombre de postes | deadline | Date limite,
+# with an official emploi-public detail link. Live 2026-12-29: 3 cards,
+# all closed (deadline 2026-05-26), 0 active. Homepage is heavy (~240 KB)
+# but fetched once per run.
+
+def parse_haouz_listing(html_text, base_url):
+    import html as _html
+    detail_links = [urllib.parse.urljoin(base_url, _html.unescape(h))
+                    for h in re.findall(
+                        r'href=["\']([^"\']*emploi-public\.ma/fr/concours/'
+                        r'details/[^"\']+)["\']', html_text, re.IGNORECASE)]
+    lines = _text_lines(html_text)
+    items, seen = [], set()
+    for i, line in enumerate(lines):
+        if not re.match(r"C\d+/\d{2}$", line) or line in seen:
+            continue
+        window = lines[i:i + 12]
+        title = window[1] if len(window) > 1 else None
+        if not title or _RESPONSIBILITY_RE.search(title):
+            continue
+        # The detailed (mobile) copy carries positions + deadline.
+        positions = deadline = None
+        for j in range(i, min(i + 30, len(lines) - 1)):
+            if lines[j].lower().startswith("nombre de postes") and j > i:
+                if lines[j - 1].isdigit():
+                    positions = int(lines[j - 1])
+            if lines[j].lower().startswith("date limite"):
+                deadline = parse_date(lines[j - 1]) if j > i else None
+                break
+        seen.add(line)
+        idx = len(items)
+        source_url = (detail_links[idx] if idx < len(detail_links)
+                      else urllib.parse.urljoin(base_url, "/") + "?annonce=" + line)
+        items.append(_job(
+            title, "المكتب الجهوي للاستثمار الفلاحي للحوز (ORMVA Haouz)",
+            source_url, deadline=deadline, positions=positions,
+            official_url=source_url, scale=_scale_of(title)))
+    return items
+
+
+# --- Detail-enriched sources: deadline lives on the detail page ------------
+# Listing parsers return items with _detail_url and deadline=None;
+# fetch_source then fetches each detail page (bounded, robots-checked,
+# crawl-delay respected) and parse_detail_page fills the fields.
+
+def parse_alomrane_listing(html_text, base_url):
+    """Groupe Al Omrane offers list; first page only (the 'Afficher plus'
+    pagination mechanism is unverified, so we never guess it)."""
+    import html as _html
+    items, seen = [], set()
+    for href, txt in re.findall(
+            r'href=["\'](/Carrieres/[^"\']+)["\'][^>]*>(.*?)</a>',
+            html_text, re.S | re.IGNORECASE):
+        url = urllib.parse.urljoin(base_url, _html.unescape(href))
+        if clean_url(url) in seen:
+            continue
+        seen.add(clean_url(url))
+        slug_title = href.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
+        items.append(_job(
+            slug_title, "مجموعة العمران (Al Omrane)", url, detail_url=url))
+    return items
+
+
+def parse_ammc_listing(html_text, base_url):
+    """AMMC offers list. Internal-only calls, responsibility posts and
+    expired-labelled offers are skipped; the rest are detail-enriched."""
+    import html as _html
+    items, seen = [], set()
+    for href, txt in re.findall(
+            r'href=["\'](/fr/carrieres/appel-candidature[^"\']*)["\'][^>]*>'
+            r'(.*?)</a>', html_text, re.S | re.IGNORECASE):
+        title = " ".join(_html.unescape(
+            re.sub(r"<[^>]+>", " ", txt)).split())
+        url = urllib.parse.urljoin(base_url, _html.unescape(href))
+        if not title or clean_url(url) in seen:
+            continue
+        if ("interne" in title.lower() or "expiré" in title.lower()
+                or _RESPONSIBILITY_RE.search(title)):
+            continue
+        seen.add(clean_url(url))
+        items.append(_job(
+            title, "الهيئة المغربية لسوق الرساميل (AMMC)", url,
+            detail_url=url))
+    return items
+
+
+def parse_bam_listing(html_text, base_url):
+    """Bank Al-Maghrib CSOD careers list (robots: Crawl-delay 10)."""
+    import html as _html
+    items, seen = [], set()
+    for href, _jid, txt in re.findall(
+            r'href=["\']([^"\']*JobDetails\.aspx\?id=(\d+)[^"\']*)["\'][^>]*>'
+            r'(.*?)</a>', html_text, re.S | re.IGNORECASE):
+        if href and m_id(href) in seen:
+            continue
+        title = " ".join(_html.unescape(
+            re.sub(r"<[^>]+>", " ", txt)).split())
+        if not title:
+            continue
+        seen.add(m_id(href))
+        url = urllib.parse.urljoin(base_url, _html.unescape(href))
+        items.append(_job(
+            title, "بنك المغرب (Bank Al-Maghrib)", url, detail_url=url))
+    return items
+
+
+def m_id(href):
+    m = re.search(r"id=(\d+)", href)
+    return m.group(1) if m else href
+
+
+_DETAIL_DEADLINE_RES = [
+    re.compile(r"dernier délai de réception des candidatures est fixé au\s*"
+               r"(\d{1,2}/\d{1,2}/\d{4})", re.IGNORECASE),
+    re.compile(r"Date limite de dépôt des candidatures\s*\n?\s*"
+               r"(\d{1,2}/\d{1,2}/\d{4})", re.IGNORECASE),
+    re.compile(r"Date limite de candidature\s*:\s*"
+               r"(\d{1,2}/\d{1,2}/\d{4})", re.IGNORECASE),
+]
+
+
+def parse_detail_page(parser_name, html_text, item):
+    """Fill deadline/positions/published/title from a detail page.
+    Only labelled, explicit values are taken; anything else stays None."""
+    import html as _html
+    lines = _text_lines(html_text)
+    joined = "\n".join(lines)
+    for rx in _DETAIL_DEADLINE_RES:
+        m = rx.search(joined)
+        if m:
+            item["deadline"] = parse_date(m.group(1))
+            break
+    m = re.search(r"Nombre de postes\s*\n?\s*(\d+)", joined, re.IGNORECASE)
+    if m:
+        item["positions"] = int(m.group(1))
+    m = re.search(r"Date de publication\s*\n?\s*(\d{1,2}/\d{1,2}/\d{4})",
+                  joined, re.IGNORECASE)
+    if m:
+        item["published_at"] = parse_date(m.group(1))
+    if parser_name == "alomrane":
+        # Detail title is the authoritative wording (listing has slugs).
+        for line in lines:
+            if "AVIS DE RECRUTEMENT" in line.upper() and len(line) > 25:
+                item["title"] = re.sub(r"^Groupe AL OMRANE\s*-\s*", "",
+                                       line.split("|")[0].strip(),
+                                       flags=re.IGNORECASE)
+                pos = re.search(r"\((\d+)\)", item["title"])
+                if pos and item.get("positions") is None:
+                    item["positions"] = int(pos.group(1))
+                break
+    if parser_name == "bam":
+        m = re.search(r"(\d+)\s+[A-ZÀ-Þ][^\n]{5,80}\(H/F\)", joined)
+        if m and item.get("positions") is None:
+            item["positions"] = int(m.group(1))
+        m = re.search(r"basé\(s\) à\s*([A-ZÀ-Þ][A-ZÀ-Þ \-]+)", joined)
+        if m:
+            item["city"] = m.group(1).strip().title()
+    pdfs = [h for h in re.findall(r'href=["\']([^"\']+\.pdf)["\']',
+                                  html_text, re.IGNORECASE)]
+    if pdfs and not item.get("pdf_url"):
+        item["pdf_url"] = urllib.parse.urljoin(item["source_url"],
+                                               _html.unescape(pdfs[0]))
+    return item
+
+
 # --------------------------------------------------------------------------
 # Job schema / merging
 # --------------------------------------------------------------------------
@@ -800,10 +1202,10 @@ class FetchError(Exception):
     pass
 
 
-def http_get(url, timeout=TIMEOUT_S):
+def http_get(url, timeout=TIMEOUT_S, accept=None):
     req = urllib.request.Request(url, headers={
         "User-Agent": USER_AGENT,
-        "Accept": "text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.8",
+        "Accept": accept or "text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.8",
         "Accept-Language": "fr,ar;q=0.8",
     })
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -811,7 +1213,7 @@ def http_get(url, timeout=TIMEOUT_S):
         return resp.read().decode(charset, errors="replace")
 
 
-def fetch_with_retries(url, delay_s, state):
+def fetch_with_retries(url, delay_s, state, accept=None):
     """GET with >=delay between requests, limited retries + backoff.
     403/429 are a hard stop for the source (no retry, no circumvention)."""
     last_err = None
@@ -821,7 +1223,7 @@ def fetch_with_retries(url, delay_s, state):
             time.sleep(wait)
         state["last_request"] = time.monotonic()
         try:
-            return http_get(url)
+            return http_get(url, accept=accept)
         except urllib.error.HTTPError as e:
             if e.code in (403, 429):
                 raise FetchError(f"HTTP {e.code} (blocked/rate-limited; stopping source)")
@@ -856,7 +1258,12 @@ def fetch_source(source, max_pages, delay_s):
     """Fetch all categories of one source. Returns (raw_items_with_meta, info).
     Raises FetchError only if every category failed."""
     state = {}
+    delay_s = max(delay_s, float(source.get("delay_s") or 0))
     rp, robots_status = check_robots(source, delay_s, state)
+    if rp is not None:
+        crawl_delay = rp.crawl_delay(USER_AGENT)
+        if crawl_delay:
+            delay_s = max(delay_s, float(crawl_delay))
     items, errors, pages_fetched = [], [], 0
     for category in source.get("categories", []):
         seen_ids = set()
@@ -867,25 +1274,44 @@ def fetch_source(source, max_pages, delay_s):
                 errors.append(f"{category['id']}: disallowed by robots.txt")
                 break
             try:
-                html_text = fetch_with_retries(url, delay_s, state)
+                html_text = fetch_with_retries(url, delay_s, state,
+                                              accept=source.get("accept"))
             except FetchError as e:
                 errors.append(f"{category['id']} p{page}: {e}")
                 break
             pages_fetched += 1
-            if source.get("parser") == "justice_drh":
-                page_items = parse_justice_listing(
-                    html_text, source.get("base_url") or url)
-            elif source.get("parser") == "anef_json":
-                page_items = parse_anef_json(
-                    html_text, source.get("base_url") or url)
-            elif source.get("parser") == "ofppt":
-                page_items = parse_ofppt_listing(
-                    html_text, source.get("base_url") or url)
-            elif source.get("parser") == "abhshod":
-                page_items = parse_abhshod_listing(
-                    html_text, source.get("base_url") or url)
+            parser_name = source.get("parser")
+            base = source.get("base_url") or url
+            if parser_name == "justice_drh":
+                page_items = parse_justice_listing(html_text, base)
+            elif parser_name == "anef_json":
+                page_items = parse_anef_json(html_text, base)
+            elif parser_name == "ofppt":
+                page_items = parse_ofppt_listing(html_text, base)
+            elif parser_name == "abhshod":
+                page_items = parse_abhshod_listing(html_text, base)
+            elif parser_name == "aukh_json":
+                page_items = parse_aukh_json(html_text, base)
+            elif parser_name == "anp_json":
+                page_items = parse_anp_json(html_text, base)
+            elif parser_name == "etalent_adm":
+                page_items = parse_etalent_listing(
+                    html_text, base,
+                    "الشركة الوطنية للطرق السيارة بالمغرب (ADM)")
+            elif parser_name == "abht":
+                page_items = parse_abht_listing(html_text, base)
+            elif parser_name == "auc":
+                page_items = parse_auc_listing(html_text, base)
+            elif parser_name == "ormva_haouz":
+                page_items = parse_haouz_listing(html_text, base)
+            elif parser_name == "alomrane":
+                page_items = parse_alomrane_listing(html_text, base)
+            elif parser_name == "ammc":
+                page_items = parse_ammc_listing(html_text, base)
+            elif parser_name == "bam_csod":
+                page_items = parse_bam_listing(html_text, base)
             else:
-                page_items = parse_listing(html_text, source.get("base_url") or url)
+                page_items = parse_listing(html_text, base)
             new_items = []
             for it in page_items:
                 key = clean_url(it["source_url"])
@@ -900,6 +1326,28 @@ def fetch_source(source, max_pages, delay_s):
             items.extend(new_items)
             if not new_items:
                 break  # empty / repeated page: stop paginating this category
+    # Detail enrichment: deadline documented only on detail pages.
+    # Bounded (max_details), robots-checked, same polite delay; a failed
+    # detail leaves the item deadline-less, i.e. unpublished in review.
+    max_details = int(source.get("max_details") or 10)
+    details_fetched = 0
+    for it in items:
+        detail_url = it.pop("_detail_url", None)
+        if not detail_url or it.get("deadline"):
+            continue
+        if details_fetched >= max_details:
+            continue
+        if rp is not None and not rp.can_fetch(USER_AGENT, detail_url):
+            errors.append(f"detail disallowed by robots.txt: {detail_url}")
+            continue
+        try:
+            detail_html = fetch_with_retries(detail_url, delay_s, state)
+        except FetchError as e:
+            errors.append(f"detail {detail_url}: {e}")
+            continue
+        details_fetched += 1
+        pages_fetched += 1
+        parse_detail_page(source.get("parser"), detail_html, it)
     info = {"robots": robots_status, "pages_fetched": pages_fetched,
             "items_found": len(items), "errors": errors}
     if pages_fetched == 0 and errors:

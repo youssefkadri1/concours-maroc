@@ -1,0 +1,32 @@
+/* Concours Maroc — calendar / guides / archive pages (on top of app.css) */
+.page{max-width:1080px;margin:0 auto;padding:20px 16px 96px}
+.page h1{font-size:1.7rem;line-height:1.5;margin:.2em 0 .4em}
+.lede{line-height:1.95;color:var(--muted);font-size:1.05rem}
+.notice{border:1px solid var(--border);border-inline-start:5px solid var(--emerald);background:var(--surface);border-radius:12px;padding:14px 16px;line-height:1.9;margin:16px 0}
+.notice.warn{border-inline-start-color:#d97706}
+.guide-grid{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0}
+@media(min-width:720px){.guide-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.guide-grid{grid-template-columns:repeat(3,1fr)}}
+.guide-card h3{margin:0}
+.guide-card p{line-height:1.85;color:var(--muted);margin:0}
+.tag{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 10px;font-size:.85rem;font-weight:700}
+.src{font-size:.92rem}
+.src a{word-break:break-word}
+table.cal,table.arch{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+table.cal th,table.cal td,table.arch th,table.arch td{border-bottom:1px solid var(--border);padding:10px 12px;text-align:start;vertical-align:top;line-height:1.75}
+table.cal th,table.arch th{background:var(--surface-2,var(--surface));font-weight:800}
+.table-wrap{overflow-x:auto;margin:14px 0;border-radius:12px}
+.month-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:720px){.month-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.month-grid{grid-template-columns:repeat(3,1fr)}}
+.month-card h3{margin:0 0 6px}
+.month-card ul{margin:0;padding-inline-start:1.2em;line-height:1.9}
+.filter-row{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:16px 0}
+.filter-row label{display:grid;gap:4px;font-weight:700}
+.filter-row select,.filter-row input{border:1px solid var(--border);border-radius:10px;padding:10px 12px;background:var(--surface);color:inherit;font:inherit;min-width:160px}
+.plan{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:860px){.plan{grid-template-columns:repeat(3,1fr)}}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.toc a{border:1px solid var(--border);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:700;background:var(--surface)}
+.crumb{color:var(--muted);font-size:.95rem;margin:6px 0}
+.verified{color:var(--muted);font-size:.92rem}

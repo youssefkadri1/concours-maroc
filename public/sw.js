@@ -3,7 +3,7 @@
    - هيكل الموقع: cache-first مع تحديث في الخلفية
    - jobs.json و data-status.json: network-first مع fallback للكاش (يعمل دون اتصال
      ويعرض الواجهة تاريخ آخر تحديث من داخل الملف نفسه) */
-const VERSION = "cm-v1";
+const VERSION = "cm-v2";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const SHELL = [
@@ -24,7 +24,21 @@ const SHELL = [
   "/about/",
   "/privacy/",
   "/terms/",
-  "/contact/"
+  "/contact/",
+  "/assets/css/guides.css",
+  "/assets/js/guides.js",
+  "/calendar/",
+  "/guides/",
+  "/guides/education/",
+  "/guides/sante/",
+  "/guides/justice/",
+  "/guides/securite-defense/",
+  "/guides/finances-douane/",
+  "/guides/collectivites/",
+  "/guides/administrateurs/",
+  "/guides/techniciens/",
+  "/archive/",
+  "/data-archive.json"
 ];
 
 self.addEventListener("install", (event) => {
@@ -49,7 +63,7 @@ self.addEventListener("message", (event) => {
 });
 
 function isDataRequest(url) {
-  return url.pathname === "/jobs.json" || url.pathname === "/data-status.json";
+  return url.pathname === "/jobs.json" || url.pathname === "/data-status.json" || url.pathname === "/data-archive.json";
 }
 
 async function networkFirst(request) {

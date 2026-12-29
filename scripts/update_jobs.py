@@ -114,9 +114,17 @@ _MONTH_RE = "|".join(sorted(FRENCH_MONTHS, key=len, reverse=True))
 _DATE_FR_RE = re.compile(
     r"(\d{1,2})\s+(" + _MONTH_RE + r")\s+(\d{4})"
     r"(?:\s*[-–àa]\s*(\d{1,2})[:hH](\d{2}))?", re.IGNORECASE)
+ARABIC_MONTHS = {
+    "يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4, "ابريل": 4, "ماي": 5,
+    "يونيو": 6, "يوليوز": 7, "غشت": 8, "شتنبر": 9, "أكتوبر": 10,
+    "اكتوبر": 10, "نونبر": 11, "دجنبر": 12,
+}
+_AR_MONTH_RE = "|".join(sorted(ARABIC_MONTHS, key=len, reverse=True))
+_DATE_AR_RE = re.compile(
+    r"(\d{1,2})\s+(" + _AR_MONTH_RE + r")\s+(\d{4})")
 _DATE_NUM_RE = re.compile(
     r"(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?"
-    r"|(\d{1,2})[/.](\d{1,2})[/.](\d{4})(?:\s+(\d{1,2})[:hH](\d{2}))?")
+    r"|(\d{1,2})[/.\-](\d{1,2})[/.\-](\d{4})(?:\s+(\d{1,2})[:hH](\d{2}))?")
 
 
 def parse_date(text):
@@ -130,6 +138,10 @@ def parse_date(text):
         day, month, year = int(m.group(1)), FRENCH_MONTHS[m.group(2).lower()], int(m.group(3))
         if m.group(4):
             return f"{year:04d}-{month:02d}-{day:02d}T{int(m.group(4)):02d}:{m.group(5)}:00"
+        return f"{year:04d}-{month:02d}-{day:02d}"
+    m = _DATE_AR_RE.search(text)
+    if m:
+        day = int(m.group(1)); month = ARABIC_MONTHS[m.group(2)]; year = int(m.group(3))
         return f"{year:04d}-{month:02d}-{day:02d}"
     m = _DATE_NUM_RE.search(text)
     if m:
@@ -382,6 +394,99 @@ def parse_listing(html_text, base_url):
     return items
 
 
+
+# --------------------------------------------------------------------------
+# Justice DRH parser (drh.justice.gov.ma/annonces/Default.aspx)
+# Verified reachable 2026-12-29 while emploi-public.ma timed out from both
+# the dev environment and GitHub Actions. Layout: div.post blocks with an
+# h2.title, a div.entry (decision PDFs + registration links) and a div.meta
+# carrying the publication date (DD-MM-YYYY) and a "more" detail link
+# /annonces/annonce-<id>.aspx. The list mixes concours announcements with
+# candidate lists, results and responsibility-post calls; only genuine
+# recruitment concours are extracted, everything else is ignored (never
+# published as a job). A single post may announce several concours, each
+# with its own decision PDF, which becomes that item's source_url.
+# --------------------------------------------------------------------------
+
+_JUSTICE_SKIP_RE = re.compile(
+    r"(اللوائح|لوائح|النتائج|الناجحين|المقبولين|قوائم الانتظار|مناصب المسؤولية|"
+    r"شغل منصب|الكفاءة المهنية|مقابلة الانتقاء)")
+_JUSTICE_SUB_RE = re.compile(r"مباراة لتوظيف\s+([^\n<]+)")
+
+
+def _strip_tags(fragment):
+    text = re.sub(r"<[^>]+>", "\n", fragment)
+    import html as _html
+    lines = [" ".join(ln.split()) for ln in _html.unescape(text).splitlines()]
+    return [ln for ln in lines if ln]
+
+
+def parse_justice_listing(html_text, base_url, max_posts=80):
+    """Extract recruitment concours from the Justice DRH announcements list."""
+    posts = re.split(r'<div class="post">', html_text)[1:max_posts + 1]
+    items, seen = [], set()
+    for post in posts:
+        m = re.search(r'<h2 class="title">(.*?)</h2>', post, re.S)
+        if not m:
+            continue
+        title = " ".join(_strip_tags(m.group(1)))
+        if _JUSTICE_SKIP_RE.search(title):
+            continue
+        detail_m = re.search(r'href=[\'"]\s*(/annonces/annonce-\d+\.aspx)', post)
+        detail_url = (urllib.parse.urljoin(base_url, detail_m.group(1))
+                      if detail_m else None)
+        date_m = re.search(r"(\d{2}-\d{2}-\d{4})", post)
+        published = parse_date(date_m.group(1)) if date_m else None
+        lines = _strip_tags(post)
+        joined = "\n".join(lines)
+        deadline = None
+        dl = re.search(r"آخر أجل", joined)
+        if dl:
+            # The date may precede the label ("02 دجنبر 2026 آخر أجل")
+            # or follow it; search a window on both sides.
+            deadline = parse_date(joined[max(0, dl.start() - 60):dl.start() + 80])
+        exam = None
+        ex = re.search(r"(?:المقرر إجراؤها|تاريخ المباراة|يوم)\s+[^\n]{0,40}", joined)
+        if ex:
+            exam = parse_date(ex.group(0))
+        pdfs = [urllib.parse.urljoin(base_url, u) for u in
+                re.findall(r'href=[\'"]([^\'"]+\.pdf)[\'"]', post, re.I)]
+        subs = [s.strip(" -–") for s in _JUSTICE_SUB_RE.findall(joined)]
+        if subs:
+            for i, sub in enumerate(subs):
+                pdf_url = pdfs[i] if i < len(pdfs) else (pdfs[0] if pdfs else None)
+                source_url = pdf_url or detail_url
+                if not source_url or clean_url(source_url) in seen:
+                    continue
+                seen.add(clean_url(source_url))
+                items.append({
+                    "title": "مباراة لتوظيف " + sub,
+                    "organization": "وزارة العدل",
+                    "positions": None, "grade": None, "scale": None,
+                    "city": None, "region": None,
+                    "published_at": published, "deadline": deadline,
+                    "exam_date": exam, "cancelled": bool(_CANCEL_RE.search(joined)),
+                    "source_url": source_url,
+                    "official_url": detail_url or source_url,
+                    "pdf_url": pdf_url,
+                })
+        elif "مباراة" in title and "توظيف" in title and detail_url:
+            if clean_url(detail_url) in seen:
+                continue
+            seen.add(clean_url(detail_url))
+            pos = re.search(r"(\d+)\s*(?:منصباً|منصبا|مناصب|منصب)\b", joined)
+            items.append({
+                "title": title, "organization": "وزارة العدل",
+                "positions": int(pos.group(1)) if pos else None,
+                "grade": None, "scale": None, "city": None, "region": None,
+                "published_at": published, "deadline": deadline,
+                "exam_date": exam, "cancelled": bool(_CANCEL_RE.search(joined)),
+                "source_url": detail_url, "official_url": detail_url,
+                "pdf_url": pdfs[0] if pdfs else None,
+            })
+    return items
+
+
 # --------------------------------------------------------------------------
 # Job schema / merging
 # --------------------------------------------------------------------------
@@ -513,7 +618,7 @@ class FetchError(Exception):
 def http_get(url, timeout=TIMEOUT_S):
     req = urllib.request.Request(url, headers={
         "User-Agent": USER_AGENT,
-        "Accept": "text/html,application/xhtml+xml",
+        "Accept": "text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.8",
         "Accept-Language": "fr,ar;q=0.8",
     })
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -570,7 +675,8 @@ def fetch_source(source, max_pages, delay_s):
     items, errors, pages_fetched = [], [], 0
     for category in source.get("categories", []):
         seen_ids = set()
-        for page in range(1, max_pages + 1):
+        cat_pages = min(max_pages, int(category.get("pages") or max_pages))
+        for page in range(1, cat_pages + 1):
             url = category["url_template"].format(page=page)
             if rp is not None and not rp.can_fetch(USER_AGENT, url):
                 errors.append(f"{category['id']}: disallowed by robots.txt")
@@ -581,7 +687,11 @@ def fetch_source(source, max_pages, delay_s):
                 errors.append(f"{category['id']} p{page}: {e}")
                 break
             pages_fetched += 1
-            page_items = parse_listing(html_text, source.get("base_url") or url)
+            if source.get("parser") == "justice_drh":
+                page_items = parse_justice_listing(
+                    html_text, source.get("base_url") or url)
+            else:
+                page_items = parse_listing(html_text, source.get("base_url") or url)
             new_items = []
             for it in page_items:
                 key = clean_url(it["source_url"])

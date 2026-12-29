@@ -4,7 +4,7 @@ const I18N = {
   ar: {
     skip: "تجاوز إلى المحتوى", brandSub: "مباريات التوظيف بالمغرب",
     navJobs: "المباريات", navEligibility: "أداة الأهلية", navAcademy: "الأكاديمية",
-    navTools: "الأدوات", navAbout: "حول المنصة", themeAria: "تبديل الوضع الليلي",
+    navTools: "الأدوات", navAbout: "حول المنصة", navGuides: "الأدلة", navCalendar: "الرزنامة", navArchive: "الأرشيف", themeAria: "تبديل الوضع الليلي",
     heroBadge: "منصة مستقلة · المصدر الرسمي هو المرجع",
     heroTitle: "لقى المباراة اللي تناسب الشهادة ديالك، قبل ما يسالي الأجل",
     heroSub: "ابحث بالعربية أو الفرنسية، صفِّ حسب المدينة والشهادة والتخصص، واحفظ مفضّلتك. كل إعلان مربوط بمصدره الرسمي للتحقق قبل الترشيح.",
@@ -74,7 +74,7 @@ const I18N = {
   fr: {
     skip: "Aller au contenu", brandSub: "Concours de recrutement au Maroc",
     navJobs: "Concours", navEligibility: "Éligibilité", navAcademy: "Académie",
-    navTools: "Outils", navAbout: "À propos", themeAria: "Basculer le mode sombre",
+    navTools: "Outils", navAbout: "À propos", navGuides: "Guides", navCalendar: "Calendrier", navArchive: "Archive", themeAria: "Basculer le mode sombre",
     heroBadge: "Plateforme indépendante · la source officielle fait foi",
     heroTitle: "Trouvez le concours adapté à votre diplôme, avant la date limite",
     heroSub: "Recherchez en arabe ou en français, filtrez par ville, diplôme et spécialité, et gardez vos favoris. Chaque annonce renvoie à sa source officielle.",

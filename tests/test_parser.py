@@ -39,6 +39,11 @@ class TestDatesAndSlug(unittest.TestCase):
         self.assertEqual(update_jobs.parse_date("31/12/2026"), "2026-12-31")
         self.assertIsNone(update_jobs.parse_date("aucune date"))
 
+    def test_arabic_and_numeric_dates(self):
+        self.assertEqual(update_jobs.parse_date("02 دجنبر 2026"), "2026-12-02")
+        self.assertEqual(update_jobs.parse_date("13 نونبر 2026"), "2026-11-13")
+        self.assertEqual(update_jobs.parse_date("28-12-2026"), "2026-12-28")
+
     def test_slug(self):
         self.assertEqual(update_jobs.slugify("Concours de Techniciens!"),
                          "concours-de-techniciens")
@@ -211,3 +216,29 @@ class TestGeneratePages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestJusticeParser(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        fixture = (ROOT / "tests" / "fixtures" / "justice_drh_sample.html").read_text(
+            encoding="utf-8")
+        cls.items = update_jobs.parse_justice_listing(
+            fixture, "https://drh.justice.gov.ma")
+
+    def test_only_real_concours_extracted(self):
+        # Candidate-list post and responsibility-post call are ignored;
+        # the multi-concours post yields one item per sub-concours.
+        self.assertEqual(len(self.items), 2)
+        titles = [i["title"] for i in self.items]
+        self.assertTrue(any("منتدبين قضائيين من الدرجة الثانية" in t for t in titles))
+        self.assertTrue(any("محررين قضائيين من الدرجة الرابعة" in t for t in titles))
+
+    def test_justice_fields(self):
+        item = self.items[0]
+        self.assertEqual(item["organization"], "وزارة العدل")
+        self.assertEqual(item["deadline"], "2026-12-02")
+        self.assertEqual(item["published_at"], "2026-11-13")
+        self.assertTrue(item["pdf_url"].endswith("cnc_arrt51.pdf"))
+        self.assertTrue(item["official_url"].endswith("/annonces/annonce-9002.aspx"))
+        self.assertTrue(update_jobs.is_publishable(item))

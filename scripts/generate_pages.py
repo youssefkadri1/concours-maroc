@@ -27,7 +27,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://concours-maroc.kadri-y657.workers.dev"
 STATIC_PATHS = ["/", "/about/", "/privacy/", "/terms/", "/contact/",
-                "/academy/", "/tools/"]
+                "/academy/", "/tools/", "/calendar/", "/guides/",
+                "/guides/education/", "/guides/sante/", "/guides/justice/",
+                "/guides/securite-defense/", "/guides/finances-douane/",
+                "/guides/collectivites/", "/guides/administrateurs/",
+                "/guides/techniciens/", "/archive/"]
 FAVORITES_KEY = "cm_favorites"  # localStorage key, shared with front-end
 
 STATUS_LABELS = {

@@ -687,10 +687,12 @@ _RESPONSIBILITY_RE = re.compile(
 
 def _job(title, organization, source_url, deadline=None, positions=None,
          published_at=None, exam_date=None, official_url=None, pdf_url=None,
-         grade=None, scale=None, city=None, detail_url=None):
+         grade=None, scale=None, city=None, detail_url=None,
+         specialties=None):
     item = {
         "title": title, "organization": organization,
         "positions": positions, "grade": grade, "scale": scale,
+        "specialties": specialties or [],
         "city": city, "region": None, "published_at": published_at,
         "deadline": deadline, "exam_date": exam_date,
         "cancelled": bool(_CANCEL_RE.search(title or "")),
@@ -1020,6 +1022,113 @@ def m_id(href):
     return m.group(1) if m else href
 
 
+# --------------------------------------------------------------------------
+# GST Fès-Meknès parser (recrutement.gst-fm.ma public API)
+# Verified reachable 2026-12-29: the official application platform loads
+# its sessions from GET /gestRecrutBackend/api/concour (JSON, robots 404 =
+# no published restriction; main site gst-fm.ma robots Allow: /). Each
+# session carries structured debut/fin_validite and listCadre with
+# specialties; positions per cadre are NOT in the API, so they stay None
+# (the scanned PDF avis is never relied on). Test/empty sessions skipped.
+# fin_validite is taken as written (official deadline 16:30 Morocco time;
+# the +00:00 suffix is not converted).
+# --------------------------------------------------------------------------
+
+def parse_gstfm_json(json_text, base_url):
+    """One item per cadre of each non-test session with cadres."""
+    try:
+        payload = json.loads(json_text)
+    except ValueError:
+        return []
+    if not isinstance(payload, list):
+        return []
+    items = []
+    for session in payload:
+        if not isinstance(session, dict):
+            continue
+        title_s = " ".join(str(session.get("intitule") or "").split())
+        cadres = session.get("listCadre") or []
+        if not title_s or not cadres or "test" in title_s.lower():
+            continue
+        deadline = parse_date(str(session.get("fin_validite") or "")[:16]
+                              .replace("T", " "))
+        published = parse_date(str(session.get("debut_validite") or "")[:10])
+        exam = None
+        m = re.search(r"session du\s*(\d{1,2})[-/](\d{1,2})[-/](\d{4})",
+                      title_s, re.IGNORECASE)
+        if m:
+            exam = f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+        for cadre in cadres:
+            if not isinstance(cadre, dict):
+                continue
+            cadre_name = " ".join(str(cadre.get("cadre") or "").split())
+            if not cadre_name:
+                continue
+            specialties = [
+                " ".join(str(s.get("specialite") or "").split())
+                for s in (cadre.get("listSpecialites") or [])
+                if isinstance(s, dict) and str(s.get("specialite") or "").strip()
+            ]
+            url = (urllib.parse.urljoin(base_url, "/")
+                   + f"?annonce=gstfm-{session.get('idConcour')}"
+                   f"-{cadre.get('id_cadre')}")
+            items.append(_job(
+                f"{title_s} — {cadre_name}",
+                "المجموعة الصحية الترابية فاس-مكناس (GST)",
+                url, deadline=deadline, published_at=published,
+                exam_date=exam, grade=cadre_name,
+                official_url="https://gst-fm.ma/annonces/",
+                specialties=specialties))
+    return items
+
+
+# --------------------------------------------------------------------------
+# Ministère de l'Industrie et du Commerce parser (mcinet.gov.ma)
+# Verified reachable 2026-12-29: the emplois page lists regular blocks
+# (h3 title + "Date limite de dépôt" with <time datetime> + PDF links).
+# Only "concours de recrutement" blocks are kept; responsibility posts
+# and EAP calls are skipped like other sources. Grade/positions detail
+# lives only in a scanned PDF, so one grouped item is published with the
+# official title and PDF link, nothing invented. Note: robots.txt is
+# answered by the WAF with a "Request Rejected" body (HTTP 200) — same
+# documented situation as Douane; fetching stays low-rate on public
+# pages and stops hard on 403/429 (fetch_with_retries).
+# --------------------------------------------------------------------------
+
+def parse_mcinet_listing(html_text, base_url):
+    """Grouped concours blocks from the MCINET emplois page."""
+    import html as _html
+    items, seen = [], set()
+    blocks = re.split(r"<h3[^>]*>", html_text, flags=re.IGNORECASE)[1:]
+    for block in blocks:
+        title_m = re.match(r"(.*?)</h3>", block, re.S | re.IGNORECASE)
+        if not title_m:
+            continue
+        title = " ".join(_html.unescape(
+            re.sub(r"<[^>]+>", " ", title_m.group(1))).split())
+        if "concours de recrutement" not in title.lower():
+            continue
+        time_m = re.search(
+            r'Date limite de dépôt.*?datetime="(\d{4}-\d{2}-\d{2})T'
+            r'(\d{2}:\d{2})', block, re.S | re.IGNORECASE)
+        deadline = (f"{time_m.group(1)}T{time_m.group(2)}:00"
+                    if time_m else None)
+        pdf_m = re.search(r'href=["\']([^"\']+\.pdf)["\']', block,
+                          re.IGNORECASE)
+        pdf_url = (urllib.parse.urljoin(base_url, _html.unescape(pdf_m.group(1)))
+                   if pdf_m else None)
+        listing = urllib.parse.urljoin(
+            base_url, "/fr/emplois-et-candidatures-aux-postes-de-responsabilite")
+        url = listing + "?annonce=" + stable_id(None, title, "MCINET", deadline)
+        if clean_url(url) in seen:
+            continue
+        seen.add(clean_url(url))
+        items.append(_job(
+            title, "وزارة الصناعة والتجارة", url, deadline=deadline,
+            official_url=listing, pdf_url=pdf_url))
+    return items
+
+
 _DETAIL_DEADLINE_RES = [
     re.compile(r"dernier délai de réception des candidatures est fixé au\s*"
                r"(\d{1,2}/\d{1,2}/\d{4})", re.IGNORECASE),
@@ -1162,8 +1271,9 @@ def merge_jobs(existing_jobs, raw_items, source_meta, seen_at):
             stats["cancelled"] += 1
 
         for field in ("title", "organization", "positions", "grade", "scale",
-                      "city", "region", "published_at", "deadline",
-                      "exam_date", "official_url", "pdf_url", "source_url"):
+                      "specialties", "city", "region", "published_at",
+                      "deadline", "exam_date", "official_url", "pdf_url",
+                      "source_url"):
             if raw.get(field) is not None:
                 job[field] = raw[field]
         job["sector"] = source_meta.get("sector") or job.get("sector")
@@ -1310,6 +1420,10 @@ def fetch_source(source, max_pages, delay_s):
                 page_items = parse_ammc_listing(html_text, base)
             elif parser_name == "bam_csod":
                 page_items = parse_bam_listing(html_text, base)
+            elif parser_name == "gstfm_json":
+                page_items = parse_gstfm_json(html_text, base)
+            elif parser_name == "mcinet":
+                page_items = parse_mcinet_listing(html_text, base)
             else:
                 page_items = parse_listing(html_text, base)
             new_items = []

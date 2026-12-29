@@ -1,0 +1,11 @@
+{
+  // Restricted fetch relay for emploi-public.ma — NOT deployed yet.
+  // Activation steps for the owner: worker/README.md.
+  "name": "concours-maroc-fetch",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-29",
+  // Run near emploi-public.ma. Note: Cron/scheduled() is NOT placed,
+  // which is why GitHub Actions calls this Worker on demand instead.
+  "placement": { "hostname": "www.emploi-public.ma" }
+  // FETCH_TOKEN is a Secret set in the Cloudflare dashboard, never here.
+}

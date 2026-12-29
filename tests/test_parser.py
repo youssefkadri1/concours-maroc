@@ -402,3 +402,29 @@ class TestRound2Sources(unittest.TestCase):
             '<a href="/Carrieres/Avis-topographe">Plus de détails</a>',
             "https://alomrane.gov.ma")
         self.assertEqual(len(alo), 1)
+
+
+class TestRound3Sources(unittest.TestCase):
+    """GST Fès-Meknès + MCINET (verified live 2026-12-29)."""
+
+    def fixture(self, name):
+        return (ROOT / "tests" / "fixtures" / name).read_text(encoding="utf-8")
+
+    def test_gstfm_json_skips_test_session(self):
+        items = update_jobs.parse_gstfm_json(
+            self.fixture("gstfm_sample.json"),
+            "https://recrutement.gst-fm.ma")
+        self.assertEqual(len(items), 2)  # one per cadre, test skipped
+        self.assertEqual(items[0]["deadline"], "2027-01-11T16:30:00")
+        self.assertEqual(items[0]["exam_date"], "2027-01-24")
+        self.assertEqual(items[0]["grade"], "Médecin 1er grade")
+        self.assertEqual(items[0]["specialties"],
+                         ["Médecine générale", "Pédiatrie"])
+        self.assertIsNone(items[0]["positions"])  # not in API, not guessed
+
+    def test_mcinet_grouped_block_only(self):
+        items = update_jobs.parse_mcinet_listing(
+            self.fixture("mcinet_sample.html"), "https://www.mcinet.gov.ma")
+        self.assertEqual(len(items), 1)  # responsibility post skipped
+        self.assertEqual(items[0]["deadline"], "2027-01-13T16:30:00")
+        self.assertTrue(items[0]["pdf_url"].endswith("avis-concours-2026.pdf"))

@@ -1,12 +1,9 @@
 {
-  "updated_at": "2026-12-29T11:11:15Z",
+  "updated_at": "2026-12-29T11:25:51Z",
   "sources": {
     "emploi-public": {
-      "enabled": true,
-      "last_attempt_at": "2026-12-29T11:11:15Z",
-      "last_success_at": null,
-      "last_error": "service_etat p1: URLError: timed out; collec p1: URLError: timed out; etab_publics p1: URLError: timed out",
-      "last_error_at": "2026-12-29T11:15:42Z"
+      "enabled": false,
+      "note": "disabled; not fetched"
     },
     "future-official-sites": {
       "enabled": false,
@@ -14,8 +11,8 @@
     },
     "justice-drh": {
       "enabled": true,
-      "last_attempt_at": "2026-12-29T11:15:42Z",
-      "last_success_at": "2026-12-29T11:15:47Z",
+      "last_attempt_at": "2026-12-29T11:25:51Z",
+      "last_success_at": "2026-12-29T11:25:57Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -28,36 +25,36 @@
     },
     "anef": {
       "enabled": true,
-      "last_attempt_at": "2026-12-29T11:15:47Z",
-      "last_success_at": "2026-12-29T11:15:49Z",
+      "last_attempt_at": "2026-12-29T11:25:57Z",
+      "last_success_at": "2026-12-29T11:25:59Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
       "items_found": 15,
       "partial_errors": [],
-      "new": 15,
-      "updated": 0,
+      "new": 0,
+      "updated": 15,
       "cancelled": 0,
       "review": 0
     },
     "ofppt": {
       "enabled": true,
-      "last_attempt_at": "2026-12-29T11:15:49Z",
-      "last_success_at": "2026-12-29T11:15:56Z",
+      "last_attempt_at": "2026-12-29T11:25:59Z",
+      "last_success_at": "2026-12-29T11:26:06Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 3,
       "items_found": 15,
       "partial_errors": [],
-      "new": 15,
-      "updated": 0,
+      "new": 0,
+      "updated": 15,
       "cancelled": 0,
       "review": 0
     },
     "abhshod": {
       "enabled": true,
-      "last_attempt_at": "2026-12-29T11:15:56Z",
-      "last_success_at": "2026-12-29T11:16:00Z",
+      "last_attempt_at": "2026-12-29T11:26:06Z",
+      "last_success_at": "2026-12-29T11:26:10Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,

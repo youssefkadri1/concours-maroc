@@ -1192,7 +1192,7 @@ JOB_FIELDS = [
     "specialties", "diplomas", "conditions", "age_min", "age_max", "city",
     "region", "sector", "category", "published_at", "deadline", "exam_date",
     "documents", "apply_method", "official_url", "pdf_url", "source_url",
-    "source_name", "status", "first_seen_at", "last_seen_at",
+    "source_name", "source_note", "status", "first_seen_at", "last_seen_at",
     "last_verified_at", "history",
 ]
 _LIST_FIELDS = {"specialties", "diplomas", "documents", "history"}
@@ -1233,8 +1233,13 @@ def merge_jobs(existing_jobs, raw_items, source_meta, seen_at):
             stats["review"] += 1
             continue
 
-        jid = stable_id(raw["source_url"], raw.get("title"),
-                        raw.get("organization"), raw.get("deadline"))
+        if raw.get("identity_key"):
+            # Source URL is shared (e.g. a category list page), so identity
+            # comes from title+organisation+deadline instead of the URL.
+            jid = stable_id(None, raw["identity_key"])
+        else:
+            jid = stable_id(raw["source_url"], raw.get("title"),
+                            raw.get("organization"), raw.get("deadline"))
         job = by_id.get(jid)
         if job is None:
             job = blank_job()
@@ -1273,7 +1278,7 @@ def merge_jobs(existing_jobs, raw_items, source_meta, seen_at):
         for field in ("title", "organization", "positions", "grade", "scale",
                       "specialties", "city", "region", "published_at",
                       "deadline", "exam_date", "official_url", "pdf_url",
-                      "source_url"):
+                      "source_url", "source_note", "apply_method"):
             if raw.get(field) is not None:
                 job[field] = raw[field]
         job["sector"] = source_meta.get("sector") or job.get("sector")

@@ -66,6 +66,47 @@ class TestConvert(unittest.TestCase):
         raw, _ = import_emploi.convert_item(FIXTURE["items"][4])
         self.assertIsNone(raw["source_url"])
 
+    def test_fabricated_uuid_rejected_to_review(self):
+        # Browser extraction twice invented UUIDs: zero runs and
+        # sequential hex. Both must be refused (url None -> review).
+        for bad in ("31d4be77-2e4a-45c2-8d9b-000000000000",
+                    "7616593d-1234-4abc-8def-0123456789ab",
+                    "e5864225-0000-4000-8000-000000000000"):
+            item = dict(FIXTURE["items"][0], verified_detail_url=True,
+                        url=f"https://www.emploi-public.ma/fr/concours/"
+                            f"details/{bad}")
+            raw, _ = import_emploi.convert_item(item)
+            self.assertIsNone(raw["source_url"], bad)
+        doc = {"items": [dict(
+            FIXTURE["items"][0], verified_detail_url=True,
+            url="https://www.emploi-public.ma/fr/concours/details/"
+                "31d4be77-2e4a-45c2-8d9b-000000000000")]}
+        jobs, review, stats = import_emploi.import_document([], doc, SEEN)
+        self.assertEqual((len(jobs), len(review), stats["review"]),
+                         (0, 1, 1))
+
+    def test_unverified_detail_url_publishes_category_list(self):
+        # Spot-checks showed extracted UUIDs can open a different
+        # concours: unverified items publish the category list URL with
+        # a note, never the extracted detail link.
+        item = dict(FIXTURE["items"][0], verified_detail_url=False)
+        raw, _ = import_emploi.convert_item(item)
+        self.assertEqual(
+            raw["source_url"],
+            "https://www.emploi-public.ma/fr/concours-liste"
+            "?stat=service_etat")
+        self.assertIn("غير متحقق", raw["source_note"])
+        self.assertTrue(raw["identity_key"])
+        # Two unverified items in one category share the list URL but
+        # keep distinct identities (title+organisation+deadline).
+        other = dict(FIXTURE["items"][1], verified_detail_url=False)
+        jobs, _r, stats = import_emploi.import_document(
+            [], {"items": [item, other]}, SEEN)
+        self.assertEqual(stats["new"], 2)
+        self.assertEqual(len({j["id"] for j in jobs}), 2)
+        self.assertTrue(all("/details/" not in j["source_url"]
+                            for j in jobs))
+
 
 class TestImportDocument(unittest.TestCase):
     def test_import_dedupe_and_review(self):

@@ -1,0 +1,587 @@
+{
+  "fetched_at": "2026-12-29T13:27:11Z",
+  "pages_per_category": 3,
+  "source": "https://www.emploi-public.ma/fr/concours-liste",
+  "rejected_pages": [
+    {
+      "category": "service_etat",
+      "page": 2,
+      "reason": "browser extraction returned fabricated UUIDs (long zero runs); page rejected, not imported"
+    },
+    {
+      "category": "etab_publics",
+      "page": 3,
+      "reason": "browser extraction returned fabricated/sequential UUIDs; page rejected, not imported"
+    }
+  ],
+  "detail_url_policy": "Only service_etat page 1 detail URLs are cross-checked (verified_detail_url=true) and published. All other extracted detail URLs are unverified (spot-check opened a different concours) and kept here raw only; published link is the official category list.",
+  "items": [
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Adjoint technique 2ème grade",
+      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/1dcfab5b-564e-4ba6-8287-727fcb94d329",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
+      "posts": "5 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/65883f6a-4cb8-41bb-ab9a-81ce7863a7d0",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10",
+      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/7616593d-3c5c-4fbb-89ae-8e4f4d862223",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
+      "posts": "13 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/78c447e1-a454-4f78-acc2-4c008079948b",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
+      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
+      "posts": "13 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e89fe865-5b15-4ed3-81b6-aa7abfc87841",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": "70 postes",
+      "deadline_text": "Limite de dépôt : 12 Mars 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b174cced-d777-4d29-9597-fd23a4714360",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Ministère de l’Equipement, de l’Eau et des Forêts",
+      "posts": "10 postes",
+      "deadline_text": "Limite de dépôt : 31 Décembre 2026 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b2d19a89-ea88-44da-94ae-2ed2ef90a6b9",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Cadre de gestion et d'encadrement B",
+      "institution": "Conseil national des droits de l'Homme",
+      "posts": "5 postes",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/ddb32705-eb23-438d-bedf-7b1fdaf3e1d9",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Cadre de gestion et d'encadrement A",
+      "institution": "Conseil national des droits de l'Homme",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/860fc5fe-4280-4adf-bbaf-0f98d749051d",
+      "verified_detail_url": true
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 4 Janvier 2027 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": "6 postes",
+      "title": "Avis de concours de recrutement de Chirurgien dentiste premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/abbb4a24-0173-4e1c-802d-f41ae285c96d",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 4 Janvier 2027 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": "4 postes",
+      "title": "Avis de concours de recrutement de Pharmacien premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/dacacefb-c6ad-4cd9-ace0-551cb1c9143a",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 4 Janvier 2027 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": "8 postes",
+      "title": "Avis de concours de recrutement de Médecins premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e8ce98e1-ebd7-4f70-8265-26a04f2a1f83",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 30 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": "6 postes",
+      "title": "Avis de concours de recrutement de Chirurgien dentiste premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/7048958b-c7fa-4330-8e74-475216893b8b",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 30 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": "10 postes",
+      "title": "Avis de concours de recrutement de Pharmacien premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/363392d6-d6e3-4c41-b234-b38d00313907",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 28 Décembre 2026 - 16:00",
+      "institution": "Ministère de la Famille, du Développement social et de l’Égalité",
+      "posts": "1 poste",
+      "title": "Avis de concours de recrutement de Adjoint technique 2ème grade",
+      "url": "https://www.emploi-public.ma/fr/concours/details/02708edf-6fe7-44c6-b172-f767b9e11e88",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 24 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": "8 postes",
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Médecins premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/54503bff-579b-45fe-84d0-08d834f28c23",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 18 Décembre 2026 - 16:30",
+      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
+      "posts": "27 postes",
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358",
+      "verified_detail_url": false
+    },
+    {
+      "category": "service_etat",
+      "deadline_text": "Limite de dépôt : 18 Décembre 2026 - 16:30",
+      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
+      "posts": "10 postes",
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Administrateur 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/5af8bed9-4956-466b-89f1-b1bb561a16fe",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 14 Janvier 2027 - 16:30",
+      "institution": "Préfecture m'diq fnideq - MARTIL",
+      "posts": "5 postes",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/ba38737b-d79b-43f7-b907-2d5d9a9a2ea0",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 14 Janvier 2027 - 16:30",
+      "institution": "Préfecture m'diq fnideq - MARTIL",
+      "posts": "3 postes",
+      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/542ee212-5a4b-4bc3-b5cb-b1f94d122b81",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 14 Janvier 2027 - 16:30",
+      "institution": "Préfecture m'diq fnideq - FNIDQ",
+      "posts": "15 postes",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e461533f-9a06-40ad-9c00-440169991811",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 15 Janvier 2027 - 16:30",
+      "institution": "Province d'El Hajeb - RAS IJERRI",
+      "posts": "1 poste",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/00828913-cd40-4116-ab0f-f6bfb4cde306",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 15 Janvier 2027 - 16:30",
+      "institution": "Province d'El Hajeb - RAS IJERRI",
+      "posts": "3 postes",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e68d9a70-c422-425f-99ff-4ce9b672cc73",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "institution": "Province d'El Jadida - OULAD HAMDANE",
+      "posts": "4 postes",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/5356bc15-b703-4ede-b616-dadeac8d69f8",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "institution": "Province Ouarzazate - OUISSELSATE",
+      "posts": "2 postes",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/84b73401-ea39-49d8-950b-379cb599140d",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "institution": "Province Ouarzazate - OUISSELSATE",
+      "posts": "2 postes",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4c09386a-ba7f-4cbd-922e-b0fd120c4982",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "institution": "Province de Chichaoua - IROHALEN",
+      "posts": "2 postes",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b5057e1b-b2fc-4428-9dd3-7539b8585ad4",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province de Moulay Yacoub - MIKKES",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/5587ddd6-a8ec-49cb-9d2f-2d6e4d4342c1",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province de Moulay Yacoub - MIKKES",
+      "posts": "3 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/12709b57-49d6-410e-8058-eb4c81fa8504",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province Tiznit - TASSRIRT",
+      "posts": "3 postes",
+      "deadline_text": "Limite de dépôt : 11 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4d5b00a4-4eae-44ea-8c15-9b4f6db540ae",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province de Mèknes - CHARQAOUA",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 4 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/d1ae2d90-a50a-4a32-8bd4-6430dfcc4578",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province de Boulemane - ALMIS MARMOUCHA",
+      "posts": "3 postes",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c197d087-05b0-46d2-afe5-c6f10916a607",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Médecins veterinaires premier grade - Echelle 11",
+      "institution": "Province Tiznit - TIZNIT",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/943fc095-9429-4ac7-9c1f-a22dd8b34554",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Médecins premier grade - Echelle 11",
+      "institution": "Province Tiznit - TIZNIT",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/2569fc14-ad7a-4a6a-9d03-4ad99eaedcbf",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Architecte 1er grade - Echelle 11",
+      "institution": "Province Tiznit - TIZNIT",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/aadb69d5-4527-4296-959b-af5e655af5bb",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de santé de premier grade - Echelle 10",
+      "institution": "Province Tiznit - TIZNIT",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c570ae83-9d69-4578-aac7-786b99a957cb",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province Tiznit - TIZNIT",
+      "posts": "4 postes",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/99be9e0f-42e1-4304-8adf-bd563016b5c7",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province Tiznit - TIZNIT",
+      "posts": "3 postes",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/fc63526f-c3b0-42ca-abf4-3b9ac2aae37a",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province Chtouka ait baha - TANALT",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b9c2803a-b3a1-4dcf-8b11-5102b5fa7f03",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province Chtouka ait baha - TANALT",
+      "posts": "3 postes",
+      "deadline_text": "Limite de dépôt : 8 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/1e6238a6-b10d-4281-b52a-ebeafa495a2a",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
+      "institution": "Province de Boulemane - EL MERS",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 6 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/3ec681e0-ec2a-4a80-b8fb-5b39f555f2a7",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province de Boulemane - EL MERS",
+      "posts": "4 postes",
+      "deadline_text": "Limite de dépôt : 6 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/1e85161a-b051-4eaa-80a4-93707de8b504",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province de Mèknes - AIT-OUALLAL",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 7 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/79c042d9-1b02-4ed4-adb0-009ad8da50e4",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province de Mèknes - AIT-OUALLAL",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 7 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/760bd7a3-bc34-4aa6-9e15-ba35126c5cd1",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province Tiznit - TARSOUAT",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 15 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/6b682a58-2dc4-4d1f-b417-697edf25daf7",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférences au profit de la faculté des Sciences Oujda.",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/78bc5843-735e-4ca5-ab32-c5ce2dbc716e",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférences au profit de l'Ecole Nationale Supérieure d'Informatique et d'Analyse des Systèmes",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/f7cda436-aa1b-4f77-bb23-0fd74e6f402a",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférences au profit de la Faculté des Sciences de la Société Berkane",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/8829bb84-a7bc-4b69-bb0f-99db9ea80466",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférences au profit de la Faculté des Sciences de la Société Berkane",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/5d9a9b50-9acc-40cf-a4fc-26a34d043cb6",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférences au profit de la Faculté des Sciences de la Société Berkane",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/367d15b8-54a1-4641-8154-a2e98dccb817",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur de deuxième grade au profit de la Faculté des Sciences de la Société Berkane",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/1133c150-0b19-480a-b15c-21330be832cb",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur de deuxième grade au profit de la faculté des Sciences Oujda.",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/75cdd39d-11fa-4ca8-a065-904f98297ded",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur de deuxième grade au profit de l’Ecole Nationale d’Intelligence Artificielle et du Digital Berkane.",
+      "institution": "Université Mohammed Premier - Oujda",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/072f865f-e516-4f75-a7a5-8f7561c1aaa6",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Architecte",
+      "institution": "Agence Urbaine de Berrechid Benslimane",
+      "posts": "3 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/5d963724-de3f-44e9-b81f-61a2557e0427",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10",
+      "institution": "Office du Développement de la Coopération",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/3330d48c-0ff7-48a1-a891-77f3ce315e40",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Université Sidi Mohamed Ben Abdellah -Fès-",
+      "posts": "4 postes",
+      "deadline_text": "Limite de dépôt : 13 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/af6e4821-43c4-4ba3-863f-0cbd5a9e1c41",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Agence du Bassin Hydraulique de Souss Massa",
+      "posts": "2 postes",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/f8d177ea-3f94-429d-b6e7-54f26138c002",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10",
+      "institution": "Agence du Bassin Hydraulique de Souss Massa",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/8d4baeef-b048-4169-b2ae-6b6763a7b895",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "institution": "Agence du Bassin Hydraulique de Souss Massa",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/86c10a39-f187-46d6-8491-9ad9e516f42b",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de comptable",
+      "institution": "Société de développement local Grand Agadir pour la Mobilité et les Déplacement Urbains",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 12 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/2fbdd525-abe6-4259-817f-37d437d23364",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Contrôleur senior du réseau de distribution",
+      "institution": "Autorité de Contrôle des Assurances et de la Prévoyance Sociale",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 28 Janvier 2027",
+      "url": "https://www.emploi-public.ma/fr/concours/details/94d5a0b7-98b6-42c9-958f-3aedef8e1ccc",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Chef de Projets Travaux",
+      "institution": "Fondation Mohammed VI de Promotion des Œuvres Sociales de l´Éducation-Formation",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/30b71407-0478-472a-9a43-57c6e6977b02",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Chef de Projets Fluides",
+      "institution": "Fondation Mohammed VI de Promotion des Œuvres Sociales de l´Éducation-Formation",
+      "posts": "1 poste",
+      "deadline_text": "Limite de dépôt : 22 Janvier 2027 - 16:30",
+      "url": "https://www.emploi-public.ma/fr/concours/details/50b92b9d-4164-4654-acca-efc65071ea5d",
+      "verified_detail_url": false
+    }
+  ]
+}

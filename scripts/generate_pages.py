@@ -93,6 +93,7 @@ def _field_rows(job):
     add("الوثائق المطلوبة", "، ".join(job.get("documents") or []))
     add("طريقة الترشيح", job.get("apply_method"))
     add("المصدر", job.get("source_name"))
+    add("ملاحظة المصدر", job.get("source_note"))
     add("آخر تحقق من المعلومة", _fmt_date((job.get("last_verified_at") or "")[:10] or None))
     return rows
 

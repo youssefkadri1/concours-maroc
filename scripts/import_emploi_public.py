@@ -108,23 +108,72 @@ def _grade_of(title):
     return grade or None
 
 
+_UUID_RE = re.compile(
+    r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
+    re.IGNORECASE)
+_SEQUENTIAL = ("0123456789abcdef", "fedcba9876543210")
+
+
+def _suspicious_uuid(url):
+    """True when the detail URL's UUID looks fabricated, not copied.
+
+    Browser extraction twice returned invented UUIDs (long zero runs,
+    sequential hex). A real emploi-public UUID is random hex; a run of
+    4+ identical characters or a 6+ sequential hex run is a fabrication
+    marker, so the item is routed to review unpublished instead."""
+    m = _UUID_RE.search(url or "")
+    if not m:
+        return False
+    compact = m.group().replace("-", "").lower()
+    if re.search(r"(.)\1{3,}", compact):
+        return True
+    for seq in _SEQUENTIAL:
+        for i in range(len(seq) - 5):
+            if seq[i:i + 6] in compact:
+                return True
+    return False
+
+
 def convert_item(item):
     """One extracted browser item -> raw job dict for uj.merge_jobs.
 
     Returns (raw, category_label). Missing/unparseable fields stay None;
     merge_jobs routes those to review, unpublished."""
     title = _clean_text(item.get("title"))
-    url = _clean_text(item.get("url") or item.get("source_url"))
-    if url:
-        host = urllib.parse.urlsplit(url).netloc.lower()
-        if host not in ("emploi-public.ma", "www.emploi-public.ma"):
-            url = None  # never publish a non-official link as the source
+    organization = _clean_text(item.get("institution")
+                               or item.get("organization"))
     deadline = uj.parse_date(_clean_text(item.get("deadline_text"))
                              or _clean_text(item.get("deadline")))
+    category_key = _clean_text(item.get("category"))
+    if category_key not in CATEGORIES:
+        category_key = None
+    # Extracted detail UUIDs proved unreliable: spot-checks opened a
+    # different concours, and two pages returned fabricated UUIDs. Only
+    # items explicitly marked verified_detail_url (cross-checked in the
+    # browser) publish their detail link. Every other item publishes the
+    # official category list URL with a clear note, keeps the extracted
+    # URL only in the raw audit file, and takes its identity from
+    # title+organisation+deadline.
+    detail_url = _clean_text(item.get("url") or item.get("source_url"))
+    url, source_note, identity_key = None, None, None
+    if item.get("verified_detail_url") is True and detail_url:
+        host = urllib.parse.urlsplit(detail_url).netloc.lower()
+        if host in ("emploi-public.ma", "www.emploi-public.ma") \
+                and not _suspicious_uuid(detail_url):
+            url = detail_url
+        # verified but non-official/fabricated -> url stays None -> review
+    elif category_key:
+        url = ("https://www.emploi-public.ma/fr/concours-liste"
+               f"?stat={category_key}")
+        source_note = ("رابط المصدر هو قائمة الفئة في emploi-public.ma؛ "
+                       "رابط تفاصيل هذه المباراة غير متحقق منه بعد، "
+                       "ابحث عنها في القائمة الرسمية")
+        identity_key = "|".join((
+            _norm_key_text(title), _norm_key_text(organization),
+            uj.date_part(deadline) or ""))
     raw = {
         "title": title,
-        "organization": _clean_text(item.get("institution")
-                                    or item.get("organization")),
+        "organization": organization,
         "positions": _parse_posts(item.get("posts", item.get("positions"))),
         "grade": _grade_of(title),
         "scale": uj._scale_of(title),
@@ -137,6 +186,8 @@ def convert_item(item):
         "cancelled": bool(uj._CANCEL_RE.search(title or "")),
         "source_url": url,
         "official_url": url,
+        "source_note": source_note,
+        "identity_key": identity_key,
         "pdf_url": _clean_text(item.get("pdf_url")),
     }
     category = _CATEGORY_ALIASES.get(
@@ -188,7 +239,11 @@ def import_document(existing_jobs, doc, seen_at):
                                    "pdf_url": None}})
             continue
         raw, category = convert_item(item)
-        url_key = uj.clean_url(raw["source_url"]) if raw["source_url"] else None
+        # Only detail URLs identify a concours; category list URLs are
+        # shared by every item in the category and must not dedupe.
+        url_key = uj.clean_url(raw["source_url"]) \
+            if raw["source_url"] and "/details/" in raw["source_url"] \
+            else None
         key = _dedupe_key(raw)
         # Duplicate inside the extraction itself (same concours listed in
         # two categories, or a page overlap): keep the first occurrence.
@@ -284,6 +339,8 @@ def run(args):
     audit = {"fetched_at": fetched_at,
              "pages_per_category": doc.get("pages_per_category"),
              "source": "https://www.emploi-public.ma/fr/concours-liste",
+             "rejected_pages": doc.get("rejected_pages") or [],
+             "detail_url_policy": doc.get("detail_url_policy"),
              "items": doc.get("items") or []}
     uj.atomic_write_json(EXTRACTION_PATH, audit)
     uj.atomic_write_json(uj.JOBS_PATH,

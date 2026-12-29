@@ -208,6 +208,54 @@
 
 ---
 
+## Concours de recrutement - Session du 24-01-2027 — Administrateur 2eme grade
+
+🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
+⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
+📝 تاريخ المباراة: 2027-01-24
+🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-administrateur-2eme-grad/
+📄 المصدر الرسمي: https://gst-fm.ma/annonces/
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Concours de recrutement - Session du 24-01-2027 — Ingénieur d'Etat 1er grade
+
+🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
+⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
+📝 تاريخ المباراة: 2027-01-24
+🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-ingenieur-d-etat-1er-gra/
+📄 المصدر الرسمي: https://gst-fm.ma/annonces/
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Concours de recrutement - Session du 24-01-2027 — Médecin 1er grade
+
+🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
+⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
+📝 تاريخ المباراة: 2027-01-24
+🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-medecin-1er-grade/
+📄 المصدر الرسمي: https://gst-fm.ma/annonces/
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Concours de recrutement - Session du 24-01-2027 — Technicien 3eme grade
+
+🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
+⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
+📝 تاريخ المباراة: 2027-01-24
+🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-technicien-3eme-grade/
+📄 المصدر الرسمي: https://gst-fm.ma/annonces/
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## CADRE CHARGE DU DEVELOPPEMENT DURABLE ET RSE
 
 🏛️ الشركة الوطنية للطرق السيارة بالمغرب (ADM)
@@ -269,6 +317,17 @@
 ⏳ آخر أجل للترشيح: 2027-01-13
 🔗 التفاصيل: https://wadifa.pages.dev/concours/secretaire-de-direction/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3905
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Annonce de 5 concours de recrutement au titre de l’année 2026
+
+🏛️ وزارة الصناعة والتجارة
+⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/annonce-de-5-concours-de-recrutement-au-titre-de-lannee-2026/
+📄 المصدر الرسمي: https://www.mcinet.gov.ma/fr/emplois-et-candidatures-aux-postes-de-responsabilite
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 

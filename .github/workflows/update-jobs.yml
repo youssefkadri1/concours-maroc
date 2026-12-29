@@ -1,0 +1,43 @@
+name: Update jobs data
+
+on:
+  schedule:
+    # Every 3 hours (UTC). The script is polite: identifiable UA, >=2s
+    # between requests, max 5 pages per category, robots.txt respected.
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+  push:
+    # Only code changes trigger a refresh. The bot's own data commits touch
+    # public/ and data/ only, which are NOT listed here, so no loop.
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-jobs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-jobs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch listings and regenerate pages
+        run: python3 scripts/update_jobs.py
+      - name: Commit data changes if any
+        run: |
+          if [ -z "$(git status --porcelain -- public/ data/)" ]; then
+            echo "No data changes; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/ data/
+          git commit -m "data: refresh concours listings (automated)"
+          git push

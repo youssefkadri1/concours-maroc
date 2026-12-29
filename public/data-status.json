@@ -1,15 +1,18 @@
 {
-  "updated_at": null,
-  "status": "awaiting_first_fetch",
-  "note": "No fetch has run yet. The first scheduled/manual run of scripts/update_jobs.py will populate this file. No data is invented in the meantime.",
-  "total_jobs": 0,
-  "active_jobs": 0,
+  "updated_at": "2026-12-29T09:51:05Z",
   "sources": {
     "emploi-public": {
       "enabled": true,
-      "last_attempt_at": null,
+      "last_attempt_at": "2026-12-29T09:51:05Z",
       "last_success_at": null,
-      "last_error": null
+      "last_error": "service_etat p1: URLError: timed out; collec p1: URLError: timed out; etab_publics p1: URLError: timed out",
+      "last_error_at": "2026-12-29T09:55:31Z"
+    },
+    "future-official-sites": {
+      "enabled": false,
+      "note": "disabled; not fetched"
     }
-  }
+  },
+  "total_jobs": 0,
+  "active_jobs": 0
 }

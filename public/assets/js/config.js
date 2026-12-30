@@ -11,7 +11,7 @@ window.CM_CONFIG = {
     slots: []      // no ad slots are rendered while enabled=false
   },
   analytics: {
-    enabled: false,
-    provider: null // e.g. "cloudflare-web-analytics" after owner setup
+    enabled: true, // owner enabled 2026-12-30; beacon script is in page templates
+    provider: "cloudflare-web-analytics"
   }
 };

@@ -1,735 +1,738 @@
 {
-  "fetched_at": "2026-12-30T06:58:11Z",
+  "fetched_at": "2026-12-30T10:17:00Z",
   "pages_per_category": 3,
   "source": "https://www.emploi-public.ma/fr/concours-liste",
-  "rejected_pages": [
-    {
-      "category": "etab_publics",
-      "page": 3,
-      "reason": "browser extraction returned fabricated/sequential UUID patterns (and C-prefixed codes); page rejected, not imported"
-    }
-  ],
+  "rejected_pages": [],
   "detail_url_policy": "Only verified_detail_url items publish their detail link; others publish the official category list URL with a source note.",
   "items": [
     {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Adjoint technique 2ème grade",
-      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
-      "posts": 2,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45402/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/1dcfab5b-564e-4ba6-8287-727fcb94d329",
-      "verified_detail_url": true
-    },
-    {
-      "category": "service_etat",
+      "category": "collec",
+      "code": "45296/26",
+      "deadline_text": "4 Janvier 2027 - 16:30",
+      "institution": "Province d'Al Haouz - TALAT N'YAAQOUB",
+      "posts": 4,
       "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
-      "posts": 5,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45401/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/65883f6a-4cb8-41bb-ab9a-81ce7863a7d0",
-      "verified_detail_url": true
+      "url": "https://www.emploi-public.ma/fr/concours/details/bceb131d-5ea9-45c1-96b6-c2f75db8927a"
     },
     {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10",
-      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
-      "posts": 2,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45400/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/7616593d-3c5c-4fbb-89ae-8e4f4d862223",
-      "verified_detail_url": true
+      "category": "collec",
+      "code": "45293/26",
+      "deadline_text": "8 Janvier 2027 - 16:30",
+      "institution": "Province de Youssoufia - EL GANTOUR",
+      "posts": 6,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/1d1d614a-1819-4b56-910b-57ec4bceaf03"
     },
     {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
-      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
-      "posts": 13,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45399/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/78c447e1-a454-4f78-acc2-4c008079948b",
-      "verified_detail_url": true
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
-      "institution": "Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique",
-      "posts": 13,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45398/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/e89fe865-5b15-4ed3-81b6-aa7abfc87841",
-      "verified_detail_url": true
-    },
-    {
-      "category": "service_etat",
+      "category": "collec",
+      "code": "45292/26",
+      "deadline_text": "8 Janvier 2027 - 16:30",
+      "institution": "Province de Youssoufia - EL GANTOUR",
+      "posts": 4,
       "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/46270989-75df-4b94-b765-8f22c68b6b29"
+    },
+    {
+      "category": "collec",
+      "code": "45288/26",
+      "deadline_text": "8 Janvier 2027 - 16:30",
+      "institution": "Province Berrechid - SIDI RAHAL CHATAI",
+      "posts": 10,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/d550faba-f601-4efc-9e48-8f6203b10f5c"
+    },
+    {
+      "category": "collec",
+      "code": "45287/26",
+      "deadline_text": "8 Janvier 2027 - 16:30",
+      "institution": "Province Berrechid - SIDI RAHAL CHATAI",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Technicien de santé de premier grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/aa2492e5-b4a9-462c-b056-808fddf488d2"
+    },
+    {
+      "category": "collec",
+      "code": "45286/26",
+      "deadline_text": "8 Janvier 2027 - 16:30",
+      "institution": "Province Berrechid - SIDI RAHAL CHATAI",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/3550b6f8-56d5-47b6-b3af-f67c0986ba19"
+    },
+    {
+      "category": "collec",
+      "code": "45285/26",
+      "deadline_text": "7 Janvier 2027 - 16:30",
+      "institution": "Province de Moulay Yacoub - LOUADAINE",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/07abbfa4-a2fc-4bdf-ab28-95a59249ace1"
+    },
+    {
+      "category": "collec",
+      "code": "45284/26",
+      "deadline_text": "7 Janvier 2027 - 16:30",
+      "institution": "Province de Moulay Yacoub - LOUADAINE",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/f69c2e57-cdf6-401b-8be2-3c0d0e8932a8"
+    },
+    {
+      "category": "collec",
+      "code": "45255/26",
+      "deadline_text": "7 Janvier 2027 - 16:30",
+      "institution": "Province de Tata - TIZAGHTE",
+      "posts": 3,
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/12300259-5f1a-4b62-9dcc-a18a72e00ea0"
+    },
+    {
+      "category": "collec",
+      "code": "45254/26",
+      "deadline_text": "31 Décembre 2026 - 16:30",
+      "institution": "Province de Boulemane - SKOURA M'DAZ",
+      "posts": 3,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/66e08a5f-2358-4a38-980f-a82764aacaa2"
+    },
+    {
+      "category": "collec",
+      "code": "45249/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province Ouarzazate - TIDILI",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/36ccbf4c-2d08-4171-8f13-817add646a5c"
+    },
+    {
+      "category": "collec",
+      "code": "45248/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province Ouarzazate - TIDILI",
+      "posts": 2,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/1cb26eb4-4777-4192-8603-d8bf0b1007af"
+    },
+    {
+      "category": "collec",
+      "code": "45247/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Préfecture de Marrakech - MARRAKECH",
+      "posts": 30,
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/a3d24e23-c25d-4350-baf3-2a7dc648a80e"
+    },
+    {
+      "category": "collec",
+      "code": "45246/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Préfecture de Marrakech - MARRAKECH",
+      "posts": 10,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b5175540-f575-4b13-922c-4b422701f7a2"
+    },
+    {
+      "category": "collec",
+      "code": "45245/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Préfecture de Marrakech - MARRAKECH",
+      "posts": 2,
+      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b78b82da-cfd3-48da-ab94-3e48f44f7075"
+    },
+    {
+      "category": "collec",
+      "code": "45244/26",
+      "deadline_text": "31 Décembre 2026 - 16:30",
+      "institution": "Province Zagora - ERROUHA",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/6ada9b5c-55d5-4b17-88ee-d31a56835260"
+    },
+    {
+      "category": "collec",
+      "code": "45242/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province de Kénitra - SIDI TAIBI",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Médecins premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/88b4e2c1-0956-4e39-af56-9a712874d35a"
+    },
+    {
+      "category": "collec",
+      "code": "45240/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province de Kénitra - SIDI TAIBI",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/dbb812cb-4444-463e-a5fb-9d587ec2c72a"
+    },
+    {
+      "category": "collec",
+      "code": "45239/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province de Kénitra - SIDI TAIBI",
+      "posts": 3,
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/9034c96b-d0a5-48f4-b5e3-10ba7949bcc9"
+    },
+    {
+      "category": "collec",
+      "code": "45238/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province de Kénitra - SIDI TAIBI",
+      "posts": 12,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/2f23c1a9-faa1-4ea7-bb95-304d874f9b11"
+    },
+    {
+      "category": "collec",
+      "code": "45234/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province de Youssoufia - LAKHOUALQA",
+      "posts": 5,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b954107c-4256-49cf-9b37-e85bb14b63aa"
+    },
+    {
+      "category": "collec",
+      "code": "45229/26",
+      "deadline_text": "22 Décembre 2026 - 16:30",
+      "institution": "Province Oued ed Dahab - Conseil provincial",
+      "posts": 4,
+      "title": "Annulation du concours de recrutement d'un Technicien de santé de premier grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/ba2f0682-46eb-4642-95de-c95c4ab8cad5"
+    },
+    {
+      "category": "collec",
+      "code": "45228/26",
+      "deadline_text": "22 Décembre 2026 - 16:30",
+      "institution": "Province Oued ed Dahab - Conseil provincial",
+      "posts": 3,
+      "title": "Annulation du concours de recrutement d'un Médecins veterinaires premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/2ee6b4b8-7b3d-47a5-8a5f-9c9a9e8f8a5a"
+    },
+    {
+      "category": "collec",
+      "code": "45226/26",
+      "deadline_text": "22 Décembre 2026 - 16:30",
+      "institution": "Province Oued ed Dahab - Conseil provincial",
+      "posts": 8,
+      "title": "Annulation du concours de recrutement d'un Médecins premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/815df619-b59d-4c1f-ba9f-d53d0d0df021"
+    },
+    {
+      "category": "collec",
+      "code": "45225/26",
+      "deadline_text": "25 Décembre 2026 - 16:30",
+      "institution": "Province d'Essaouira - OULAD M'RABET",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/8119b3d7-bb99-4f97-8fe0-10f133d8954c"
+    },
+    {
+      "category": "collec",
+      "code": "45223/26",
+      "deadline_text": "22 Décembre 2026 - 16:30",
+      "institution": "Préfecture de Tanger-Asilah - Conseil provincial",
+      "posts": 1,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Technicien",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e41fce33-5746-4d6b-96c2-fa2ea9c39721"
+    },
+    {
+      "category": "collec",
+      "code": "45222/26",
+      "deadline_text": "22 Décembre 2026 - 16:30",
+      "institution": "Préfecture de Tanger-Asilah - Conseil provincial",
+      "posts": 11,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Infirmier",
+      "url": "https://www.emploi-public.ma/fr/concours/details/14491214-2eeb-4548-86a4-71d75d76d0a5"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45422/26",
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "institution": "Agence du Bassin Hydraulique de Souss Massa",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/8d4baeef-b048-4169-b2ae-6b6763a7b895"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45421/26",
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "institution": "Agence du Bassin Hydraulique de Souss Massa",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/86c10a39-f187-46d6-8491-9ad9e516f42b"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45420/26",
+      "deadline_text": "12 Janvier 2027",
+      "institution": "Société de développement local Grand Agadir pour la Mobilité et les Déplacement Urbains",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de comptable",
+      "url": "https://www.emploi-public.ma/fr/concours/details/2fbdd525-abe6-4259-817f-37d437d23364"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45419/26",
+      "deadline_text": "28 Janvier 2027",
+      "institution": "Autorité de Contrôle des Assurances et de la Prévoyance Sociale",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Contrôleur senior du réseau de distribution",
+      "url": "https://www.emploi-public.ma/fr/concours/details/94d5a0b7-98b6-42c9-958f-3aedef8e1ccc"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45418/26",
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "institution": "Fondation Mohammed VI de Promotion des Œuvres Sociales de l'Éducation-Formation",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Chef de Projets Travaux",
+      "url": "https://www.emploi-public.ma/fr/concours/details/30b71407-0478-472a-9a43-57c6e6977b02"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45417/26",
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "institution": "Fondation Mohammed VI de Promotion des Œuvres Sociales de l'Éducation-Formation",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Chef de Projets Fluides",
+      "url": "https://www.emploi-public.ma/fr/concours/details/50b92b9d-4164-4654-acca-efc65071ea5d"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45416/26",
+      "deadline_text": "13 Janvier 2027",
+      "institution": "Office de la Formation Professionnelle et de la Promotion du Travail",
+      "posts": 5,
+      "title": "Avis de concours de recrutement de Cadre Juriste (RH 218/2026)",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4c43433e-e51d-41ce-b23b-f7c16693f513"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45415/26",
+      "deadline_text": "12 Janvier 2027",
+      "institution": "Université Ibn Tofail - Kénitra",
+      "posts": 2,
+      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/63e7143e-c04d-40b7-8380-c29167a1b2e7"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45414/26",
+      "deadline_text": "12 Janvier 2027",
+      "institution": "Université Ibn Tofail - Kénitra",
+      "posts": 4,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/7d106022-ee13-4fc7-8a33-70e8c0b9da0d"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45413/26",
+      "deadline_text": "12 Janvier 2027",
+      "institution": "Université Ibn Tofail - Kénitra",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/53a0ee7d-49ce-4708-903c-feedbc017097"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45410/26",
+      "deadline_text": "13 Janvier 2027",
+      "institution": "Office de la Formation Professionnelle et de la Promotion du Travail",
+      "posts": 6,
+      "title": "Avis de concours de recrutement de Secrétaire de Direction (RH 215/2026)",
+      "url": "https://www.emploi-public.ma/fr/concours/details/afb1c8be-ff71-40b3-b2e3-771072f842ca"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45408/26",
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "institution": "Fondation Mohammed VI de Promotion des Œuvres Sociales de l'Éducation-Formation",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Chargé des Achats Sénior",
+      "url": "https://www.emploi-public.ma/fr/concours/details/2bf399f4-75ac-413a-bf60-50f88b370eb9"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45407/26",
+      "deadline_text": "13 Janvier 2027",
+      "institution": "Office de la Formation Professionnelle et de la Promotion du Travail",
+      "posts": 28,
+      "title": "Avis de concours de recrutement de Formateur en Gestion, Comptabilité et Finances (RH 214/2026)",
+      "url": "https://www.emploi-public.ma/fr/concours/details/0bbb60b2-810a-4dea-b929-4100227d593e"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45406/26",
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "institution": "Fondation Mohammed VI de Promotion des Œuvres Sociales de l'Éducation-Formation",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Chargé des Achats Junior",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c8c2f390-4aba-4abd-8c57-6a7ae01c4cb4"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45404/26",
+      "deadline_text": "12 Janvier 2027",
+      "institution": "Université Mohammed V",
+      "posts": 4,
+      "title": "Avis de concours de recrutement de Maitres de conférences à UM5 Business School",
+      "url": "https://www.emploi-public.ma/fr/concours/details/d23f04c5-a985-425f-b077-97803ddea0f1"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45403/26",
+      "deadline_text": "12 Janvier 2027",
+      "institution": "Université Mohammed V",
+      "posts": 3,
+      "title": "Avis de concours de recrutement de administrateurs (2) et ingénieur (1) à la présidence",
+      "url": "https://www.emploi-public.ma/fr/concours/details/226fef5f-46d5-4491-8b1b-736e7a478cdf"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45393/26",
+      "deadline_text": "11 Janvier 2027 - 16:30",
+      "institution": "Centre Hospitalier HASSAN II",
+      "posts": 69,
+      "title": "Avis de concours de recrutement de Médecins 1er Grade, Ingénieurs 1er Grade, Administrateurs 2ème Grade et Techniciens 3ème Grade",
+      "url": "https://www.emploi-public.ma/fr/concours/details/d5ce48cb-2643-4615-b459-3009f2630e95"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45392/26",
+      "deadline_text": "8 Janvier 2027",
+      "institution": "Société de développement local Grand Agadir pour la Mobilité et les Déplacement Urbains",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Agent polyvalent",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c1ac6de8-932d-437a-b06c-a3d81e057df6"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45386/26",
+      "deadline_text": "8 Janvier 2027",
+      "institution": "Société de développement local Grand Agadir pour la Mobilité et les Déplacement Urbains",
+      "posts": 1,
+      "title": "Annulation du concours de recrutement d'un Agent polyvalent",
+      "url": "https://www.emploi-public.ma/fr/concours/details/16599625-07b4-4bc2-8a45-78777bd47f95"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45383/26",
+      "deadline_text": "10 Janvier 2027",
+      "institution": "Nador West Med",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Cadre Marketing et Commercial",
+      "url": "https://www.emploi-public.ma/fr/concours/details/3a2854e1-50f6-4cb7-9f47-3d98a4c00f02"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45382/26",
+      "deadline_text": "10 Janvier 2027",
+      "institution": "Nador West Med",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Ingénieur Bâtiment et VRD",
+      "url": "https://www.emploi-public.ma/fr/concours/details/76a55a2e-a781-45f1-b59c-2eefbdec0141"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45380/26",
+      "deadline_text": "13 Janvier 2027 - 16:30",
+      "institution": "Agence urbaine d'El Kalaa des Sraghna",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Architecte 1er grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/7aad69b7-b12f-42f1-bdd5-d171ff2c4e73"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45379/26",
+      "deadline_text": "9 Janvier 2027",
+      "institution": "Office de la Formation Professionnelle et de la Promotion du Travail",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Formateur en tapisserie - Fès (RH 213 2026)",
+      "url": "https://www.emploi-public.ma/fr/concours/details/05ae0041-73a7-4877-9d15-8294e2e9d45c"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45378/26",
+      "deadline_text": "6 Janvier 2027 - 23:55",
+      "institution": "Atlas Multiservices",
+      "posts": 8,
+      "title": "Avis de concours de recrutement de Agent Technique",
+      "url": "https://www.emploi-public.ma/fr/concours/details/d330b7a6-9ffd-4ad0-8707-3d16369df2d0"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45377/26",
+      "deadline_text": "6 Janvier 2027 - 23:55",
+      "institution": "Atlas Multiservices",
+      "posts": 10,
+      "title": "Avis de concours de recrutement de Agent Financier",
+      "url": "https://www.emploi-public.ma/fr/concours/details/db4f32f6-6990-484a-8bb8-d701e1538249"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45376/26",
+      "deadline_text": "23 Janvier 2027",
+      "institution": "Autorité de Contrôle des Assurances et de la Prévoyance Sociale",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de CONTRÔLEUR DE GESTION CONFIRMÉ (H/F)",
+      "url": "https://www.emploi-public.ma/fr/concours/details/8ccbcbb4-2134-469c-afbb-16db6ae0e8ee"
+    },
+    {
+      "category": "etab_publics",
+      "code": "45375/26",
+      "deadline_text": "18 Janvier 2027 - 15:00",
+      "institution": "Institut Royal de la Culture Amazighe (IRCAM)",
+      "posts": 1,
+      "title": "Avis de concours de recrutement de Adjoint technique 2ème grade",
+      "url": "https://www.emploi-public.ma/fr/concours/details/98b7c693-0bd7-4413-82cb-0fad7c247f93"
+    },
+    {
+      "category": "service_etat",
+      "code": "45160/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Ministère de l'Aménagement du Territoire national, de l'Urbanisme, de l'Habitat et de la Politique de la Ville",
+      "posts": 10,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Administrateur 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/5af8bed9-4956-466b-89f1-b1bb561a16fe"
+    },
+    {
+      "category": "service_etat",
+      "code": "45159/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Ministère de l'Aménagement du Territoire national, de l'Urbanisme, de l'Habitat et de la Politique de la Ville",
+      "posts": 10,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Ingénieur d'Etat 1er grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/33d57a78-3cc1-4712-8369-bcf43e9c1173"
+    },
+    {
+      "category": "service_etat",
+      "code": "45158/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Ministère de l'Aménagement du Territoire national, de l'Urbanisme, de l'Habitat et de la Politique de la Ville",
+      "posts": 8,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Adjoint technique 2ème grade",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e1a586c9-a947-44b0-8c70-c5b21f8cfe95"
+    },
+    {
+      "category": "service_etat",
+      "code": "45157/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Ministère de l'Aménagement du Territoire national, de l'Urbanisme, de l'Habitat et de la Politique de la Ville",
+      "posts": 10,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Architecte 1er grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4d1c1105-cae9-43b3-b290-e759505a302a"
+    },
+    {
+      "category": "service_etat",
+      "code": "45062/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 439,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Infirmier de premier grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/86a279ff-f686-4348-ad71-dfec56eff637"
+    },
+    {
+      "category": "service_etat",
+      "code": "45051/26",
+      "deadline_text": "16 Décembre 2026 - 16:30",
+      "institution": "Ministère de l'Enseignement supérieur, de la recherche scientifique et de l'innovation",
+      "posts": 1,
+      "title": "Publication de la liste des résultats pour le concours de recrutement d'un Administrateur 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/cba82f29-a071-4361-8de6-52b03ebe7104"
+    },
+    {
+      "category": "service_etat",
+      "code": "45002/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Conseil Supérieur du Pouvoir Judiciaire",
+      "posts": 300,
+      "title": "Avis de concours de recrutement de Attaché de justice - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/7e420de1-8966-4368-90fb-d80f4e230cd0"
+    },
+    {
+      "category": "service_etat",
+      "code": "45000/26",
+      "deadline_text": "16 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 1,
+      "title": "Publication de la liste des résultats pour le concours de recrutement d'un Pharmacien premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/32478282-4603-43aa-954e-d392e3e2ff29"
+    },
+    {
+      "category": "service_etat",
+      "code": "44999/26",
+      "deadline_text": "16 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 4,
+      "title": "Publication de la liste des résultats pour le concours de recrutement d'un Médecins premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4a766760-a2c7-424b-be18-811cecb52459"
+    },
+    {
+      "category": "service_etat",
+      "code": "44959/26",
+      "deadline_text": "19 Février 2027 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 120,
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/91221b77-0392-49e0-8e6c-b1ca9bb70b9e"
+    },
+    {
+      "category": "service_etat",
+      "code": "44957/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 4,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Pharmacien premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/7d32403a-c665-4897-9772-13e69b32b643"
+    },
+    {
+      "category": "service_etat",
+      "code": "44956/26",
+      "deadline_text": "18 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 74,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Médecins premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/9d21f49c-97f2-47af-83e0-33d28ee13922"
+    },
+    {
+      "category": "service_etat",
+      "code": "44904/26",
+      "deadline_text": "15 Décembre 2026 - 16:30",
+      "institution": "Ministère de l'Agriculture, de la Pêche maritime et de la Souveraineté alimentaire - Département de l'Agriculture",
+      "posts": 38,
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/a1c6e668-6fb2-470a-818c-6d6b8d5f574d"
+    },
+    {
+      "category": "service_etat",
+      "code": "44903/26",
+      "deadline_text": "10 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 10,
+      "title": "Publication de la liste des résultats pour le concours de recrutement d'un Médecins premier grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/6e348f23-624f-4bc8-b7cd-049507d4c8f8"
+    },
+    {
+      "category": "service_etat",
+      "code": "44901/26",
+      "deadline_text": "31 Décembre 2026 - 16:30",
+      "institution": "Ministère de la Santé et de la Protection sociale",
+      "posts": 100,
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/452b86be-aaab-4f8d-aa06-cf054908b8ca"
+    },
+    {
+      "category": "service_etat",
+      "code": "44892/26",
+      "deadline_text": "13 Janvier 2027 - 16:30",
       "institution": "Ministère de la Santé et de la Protection sociale",
       "posts": 70,
-      "deadline_text": "12 Mars 2027 - 16:30",
-      "code": "45365/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b174cced-d777-4d29-9597-fd23a4714360",
-      "verified_detail_url": true
+      "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b69d525c-df85-47d0-b9fc-ed1f3e891f34"
     },
     {
       "category": "service_etat",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Ministère de l’Equipement, de l’Eau et des Forêts",
-      "posts": 10,
-      "deadline_text": "31 Décembre 2026 - 16:30",
-      "code": "45337/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b2d19a89-ea88-44da-94ae-2ed2ef90a6b9",
-      "verified_detail_url": true
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Cadre de gestion et d'encadrement B",
-      "institution": "Conseil national des droits de l'Homme",
-      "posts": 5,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45326/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/ddb32705-eb23-438d-bedf-7b1fdaf3e1d9",
-      "verified_detail_url": true
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Cadre de gestion et d'encadrement A",
-      "institution": "Conseil national des droits de l'Homme",
-      "posts": 2,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45325/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/860fc5fe-4280-4adf-bbaf-0f98d749051d",
-      "verified_detail_url": true
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Ministère de l’intérieur -Province de Fquih Ben Salah-",
-      "posts": 2,
-      "deadline_text": "3 Janvier 2027 - 16:30",
-      "code": "45315/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/9fc6ec70-079b-4127-aef2-63a208e3caac",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Architecte 1er grade - Echelle 11",
-      "institution": "Ministère de l’intérieur -Province de Fquih Ben Salah-",
-      "posts": 1,
-      "deadline_text": "3 Janvier 2027 - 16:30",
-      "code": "45314/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/13d64d75-1237-4115-bd88-bd5696680077",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
-      "institution": "Ministère de l’intérieur -Province de Fquih Ben Salah-",
-      "posts": 1,
-      "deadline_text": "3 Janvier 2027 - 16:30",
-      "code": "45311/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/30661550-6b31-4319-a5a6-6c8f3957e818",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 1,
-      "deadline_text": "31 Décembre 2026 - 16:00",
-      "code": "45302/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/42b3b508-568b-4ce4-b26c-80781ed2c6c9",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 2,
-      "deadline_text": "31 Décembre 2026 - 16:00",
-      "code": "45301/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/a00f8aed-9ca0-4e09-a4f3-f7a1c9d0f6f0",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 2,
-      "deadline_text": "31 Décembre 2026 - 16:00",
-      "code": "45300/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/4d6f3f9c-0c4d-4cbc-82b9-6b30ed8f1c32",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 2,
-      "deadline_text": "31 Décembre 2026 - 16:00",
-      "code": "45299/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/9eafaf35-4a03-472a-aa0b-ae6b9bcf6e1a",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 1,
-      "deadline_text": "31 Décembre 2026 - 16:00",
-      "code": "45298/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/a8fbd4dc-f0f6-4883-a5c2-ee3e90bdcf1a",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 2,
-      "deadline_text": "31 Décembre 2026 - 16:00",
-      "code": "45297/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/e63f5e92-62ed-4b5c-a6f1-0c9f46fbd4f1",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Chirurgien dentiste premier grade - Echelle 11",
+      "code": "44891/26",
+      "deadline_text": "28 Décembre 2026 - 16:30",
       "institution": "Ministère de la Santé et de la Protection sociale",
-      "posts": 6,
-      "deadline_text": "4 Janvier 2027 - 16:30",
-      "code": "45281/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/abbb4a24-0173-4e1c-802d-f41ae285c96d",
-      "verified_detail_url": false
+      "posts": 20,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Ingénieur d'Etat 1er grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4fe77b06-0d8f-4386-a08a-63f0c7878849"
     },
     {
       "category": "service_etat",
-      "title": "Avis de concours de recrutement de Pharmacien premier grade - Echelle 11",
+      "code": "44887/26",
+      "deadline_text": "28 Janvier 2027 - 16:30",
       "institution": "Ministère de la Santé et de la Protection sociale",
-      "posts": 4,
-      "deadline_text": "4 Janvier 2027 - 16:30",
-      "code": "45280/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/dacacefb-c6ad-4cd9-ace0-551cb1c9143a",
-      "verified_detail_url": false
+      "posts": 120,
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/254a4ccc-b3d1-43d0-8b7d-a23d818766b2"
     },
     {
       "category": "service_etat",
-      "title": "Avis de concours de recrutement de Médecins premier grade - Echelle 11",
+      "code": "44886/26",
+      "deadline_text": "28 Janvier 2027 - 16:30",
       "institution": "Ministère de la Santé et de la Protection sociale",
-      "posts": 8,
-      "deadline_text": "4 Janvier 2027 - 16:30",
-      "code": "45279/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/e8ce98e1-ebd7-4f70-8265-26a04f2a1f83",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Chirurgien dentiste premier grade - Echelle 11",
-      "institution": "Ministère de la Santé et de la Protection sociale",
-      "posts": 6,
-      "deadline_text": "30 Décembre 2026 - 16:30",
-      "code": "45276/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/7048958b-c7fa-4330-8e74-475216893b8b",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Avis de concours de recrutement de Pharmacien premier grade - Echelle 11",
-      "institution": "Ministère de la Santé et de la Protection sociale",
-      "posts": 10,
-      "deadline_text": "30 Décembre 2026 - 16:30",
-      "code": "45275/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/363392d6-d6e3-4c41-b234-b38d00313907",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
+      "posts": 160,
       "title": "Avis de concours de recrutement de Adjoint technique 2ème grade",
-      "institution": "Ministère de la Famille, du Développement social et de l’Égalité",
-      "posts": 1,
-      "deadline_text": "28 Décembre 2026 - 16:00",
-      "code": "45273/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/02708edf-6fe7-44c6-b172-f767b9e11e88",
-      "verified_detail_url": false
+      "url": "https://www.emploi-public.ma/fr/concours/details/06f2df84-0753-47a3-95b9-4aa040df8c72"
     },
     {
       "category": "service_etat",
-      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Médecins premier grade - Echelle 11",
-      "institution": "Ministère de la Santé et de la Protection sociale",
-      "posts": 8,
-      "deadline_text": "24 Décembre 2026 - 16:30",
-      "code": "45252/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/54503bff-579b-45fe-84d0-08d834f28c23",
-      "verified_detail_url": false
+      "code": "44744/26",
+      "deadline_text": "2 Décembre 2026 - 16:30",
+      "institution": "Ministère de la justice",
+      "posts": 90,
+      "title": "Avis de concours de recrutement de Rédacteur Judiciaire 4ème grade - Echelle 8",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b7f06f6f-7a68-43b7-80b0-9f40bd3c3d92"
     },
     {
       "category": "service_etat",
-      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Technicien de 3ème grade - Echelle 9",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 27,
-      "deadline_text": "18 Décembre 2026 - 16:30",
-      "code": "45161/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358",
-      "verified_detail_url": false
+      "code": "44743/26",
+      "deadline_text": "2 Décembre 2026 - 16:30",
+      "institution": "Ministère de la justice",
+      "posts": 30,
+      "title": "Avis de concours de recrutement de Rédacteur Judiciaire 3ème grade - Echelle 9",
+      "url": "https://www.emploi-public.ma/fr/concours/details/f13bb4c8-99fa-4be8-bb5b-9b8f83c4d7cb"
     },
     {
       "category": "service_etat",
-      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Administrateur 2ème grade - Echelle 11",
-      "institution": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
-      "posts": 10,
-      "deadline_text": "18 Décembre 2026 - 16:30",
-      "code": "45160/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/5af8bed9-4956-466b-89f1-b1bb561a16fe",
-      "verified_detail_url": false
+      "code": "44742/26",
+      "deadline_text": "2 Décembre 2026 - 16:30",
+      "institution": "Ministère de la justice",
+      "posts": 30,
+      "title": "Avis de concours de recrutement de Commissaire Judiciaire 3ème grade - Echelle 10",
+      "url": "https://www.emploi-public.ma/fr/concours/details/bc81d8d5-5a4f-42a5-b0bb-5e5b4dbf3d8e"
     },
     {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Préfecture m'diq fnideq - MARTIL",
-      "posts": 5,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45412/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/ba38737b-d79b-43f7-b907-2d5d9a9a2ea0",
-      "verified_detail_url": false
+      "category": "service_etat",
+      "code": "44741/26",
+      "deadline_text": "2 Décembre 2026 - 16:30",
+      "institution": "Ministère de la justice",
+      "posts": 100,
+      "title": "Avis de concours de recrutement de Commissaire Judiciaire 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/965c0e46-9b0d-47d3-85e1-df8d6b48d7e5"
     },
     {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
-      "institution": "Préfecture m'diq fnideq - MARTIL",
+      "category": "service_etat",
+      "code": "44727/26",
+      "deadline_text": "4 Décembre 2026 - 16:30",
+      "institution": "Haut commissariat au plan",
       "posts": 3,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45411/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/542ee212-5a4b-4bc3-b5cb-b1f94d122b81",
-      "verified_detail_url": false
+      "title": "Publication de la liste des résultats pour le concours de recrutement d'un Maître de conférences grade A - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/bc216516-0478-4fb6-a857-a114988f6cb3"
     },
     {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Préfecture m'diq fnideq - FNIDQ",
-      "posts": 15,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45409/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/e461533f-9a06-40ad-9c00-440169991811",
-      "verified_detail_url": false
+      "category": "service_etat",
+      "code": "44691/26",
+      "deadline_text": "26 Novembre 2026 - 16:30",
+      "institution": "Délégation générale à l'administration pénitentiaire et à la réinsertion",
+      "posts": 28,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Commandant d'établissement pénitentiaire 2ème grade - Echelle 11",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b2542f15-9180-4680-9a40-56cab838599c"
     },
     {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province d'El Hajeb - RAS IJERRI",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027 - 16:30",
-      "code": "45385/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/00828913-cd40-4116-ab0f-f6bfb4cde306",
-      "verified_detail_url": false
+      "category": "service_etat",
+      "code": "44690/26",
+      "deadline_text": "26 Novembre 2026 - 16:30",
+      "institution": "Délégation générale à l'administration pénitentiaire et à la réinsertion",
+      "posts": 200,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Surveillant d'éducation 4ème grade - Echelle 6",
+      "url": "https://www.emploi-public.ma/fr/concours/details/cc2bd7ff-97cf-4de3-9665-4e7c05c3c825"
     },
     {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province d'El Hajeb - RAS IJERRI",
-      "posts": 3,
-      "deadline_text": "15 Janvier 2027 - 16:30",
-      "code": "45384/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/e68d9a70-c422-425f-99ff-4ce9b672cc73",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province d'El Jadida - OULAD HAMDANE",
-      "posts": 4,
-      "deadline_text": "22 Janvier 2027 - 16:30",
-      "code": "45381/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/5356bc15-b703-4ede-b616-dadeac8d69f8",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province Ouarzazate - OUISSELSATE",
-      "posts": 2,
-      "deadline_text": "22 Janvier 2027 - 16:30",
-      "code": "45358/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/84b73401-ea39-49d8-950b-379cb599140d",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province Ouarzazate - OUISSELSATE",
-      "posts": 2,
-      "deadline_text": "22 Janvier 2027 - 16:30",
-      "code": "45357/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/4c09386a-ba7f-4cbd-922e-b0fd120c4982",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province de Chichaoua - IROHALEN",
-      "posts": 2,
-      "deadline_text": "22 Janvier 2027 - 16:30",
-      "code": "45351/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b5057e1b-b2fc-4428-9dd3-7539b8585ad4",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province de Moulay Yacoub - MIKKES",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45347/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/5587ddd6-a8ec-49cb-9d2f-2d6e4d4342c1",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province de Moulay Yacoub - MIKKES",
-      "posts": 3,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45346/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/12709b57-49d6-410e-8058-eb4c81fa8504",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province Tiznit - TASSRIRT",
-      "posts": 3,
-      "deadline_text": "11 Janvier 2027 - 16:30",
-      "code": "45339/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/4d5b00a4-4eae-44ea-8c15-9b4f6db540ae",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province de Mèknes - CHARQAOUA",
-      "posts": 1,
-      "deadline_text": "4 Janvier 2027 - 16:30",
-      "code": "45338/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/d1ae2d90-a50a-4a32-8bd4-6430dfcc4578",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province de Boulemane - ALMIS MARMOUCHA",
-      "posts": 3,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45336/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/c197d087-05b0-46d2-afe5-c6f10916a607",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Médecins veterinaires premier grade - Echelle 11",
-      "institution": "Province Tiznit - TIZNIT",
-      "posts": 1,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45335/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/943fc095-9429-4ac7-9c1f-a22dd8b34554",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Médecins premier grade - Echelle 11",
-      "institution": "Province Tiznit - TIZNIT",
-      "posts": 1,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45334/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/2569fc14-ad7a-4a6a-9d03-4ad99eaedcbf",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Architecte 1er grade - Echelle 11",
-      "institution": "Province Tiznit - TIZNIT",
-      "posts": 1,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45333/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/aadb69d5-4527-4296-959b-af5e655af5bb",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de santé de premier grade - Echelle 10",
-      "institution": "Province Tiznit - TIZNIT",
-      "posts": 1,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45332/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/c570ae83-9d69-4578-aac7-786b99a957cb",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province Tiznit - TIZNIT",
-      "posts": 4,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45331/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/99be9e0f-42e1-4304-8adf-bd563016b5c7",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province Tiznit - TIZNIT",
-      "posts": 3,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45329/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/fc63526f-c3b0-42ca-abf4-3b9ac2aae37a",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province Chtouka ait baha - TANALT",
-      "posts": 1,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45321/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b9c2803a-b3a1-4dcf-8b11-5102b5fa7f03",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province Chtouka ait baha - TANALT",
-      "posts": 3,
-      "deadline_text": "8 Janvier 2027 - 16:30",
-      "code": "45320/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/1e6238a6-b10d-4281-b52a-ebeafa495a2a",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
-      "institution": "Province de Boulemane - EL MERS",
-      "posts": 1,
-      "deadline_text": "6 Janvier 2027 - 16:30",
-      "code": "45313/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/3ec681e0-ec2a-4a80-b8fb-5b39f555f2a7",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province de Boulemane - EL MERS",
-      "posts": 4,
-      "deadline_text": "6 Janvier 2027 - 16:30",
-      "code": "45312/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/1e85161a-b051-4eaa-80a4-93707de8b504",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Province de Mèknes - AIT-OUALLAL",
-      "posts": 1,
-      "deadline_text": "7 Janvier 2027 - 16:30",
-      "code": "45309/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/79c042d9-1b02-4ed4-adb0-009ad8da50e4",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province de Mèknes - AIT-OUALLAL",
-      "posts": 2,
-      "deadline_text": "7 Janvier 2027 - 16:30",
-      "code": "45308/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/760bd7a3-bc34-4aa6-9e15-ba35126c5cd1",
-      "verified_detail_url": false
-    },
-    {
-      "category": "collec",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Province Tiznit - TARSOUAT",
-      "posts": 2,
-      "deadline_text": "15 Janvier 2027 - 16:30",
-      "code": "45306/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/6b682a58-2dc4-4d1f-b417-697edf25daf7",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Cadre en développement Informatique",
-      "institution": "Agence urbaine de Laâyoune",
-      "posts": 1,
-      "deadline_text": "22 Janvier 2027 - 16:30",
-      "code": "45448/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b7d0b745-9a40-43ef-a5ee-512cff821c11",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45447/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/8a76e2e0-45fb-44ee-80d5-ce318f49b51d",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45446/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/1c568798-c6bb-4047-b35e-0c506607e6a7",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45445/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/ec65da8c-01d0-452c-85f1-17d406db6d3b",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45444/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/dccbf900-d9d2-4faa-b984-9644fd6ddd91",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 2,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45443/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/c5c414a1-8780-48c8-8cf0-2139bb378054",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Adjoint technique 2ème grade",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 2,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45442/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/70d985cc-9e39-47c2-bcd9-b51e57c31137",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien Spécialisé en Gestion des Entreprises",
-      "institution": "Agence urbaine de Meknès",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45441/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/25ccfca4-2e54-4091-a439-d173ff8b8580",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maître de conférences à la FST Guelmim spécialité CHIMIE PHYSIQUE",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45440/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/a171ec86-9427-4e14-a27f-4b5b654597b1",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférence à l’EST Laâyoune spécialité Informatique",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45439/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/887576ac-e327-49a9-b86c-19e757458678",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférence à la ENTA Laâyoune spécialité CHIMIE PHYSIQUE",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45438/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/f90860e2-6a42-4f1b-9ae6-c2f788fb772a",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférence à l’ENCG Dakhla spécialité Gestion",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45437/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/d22a89a1-2f8c-4cdc-9bbf-a53d376d9b61",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de (INGENIEUR GEOMETRE TOPOGRAPHE OU INGENIEUR EN GEOINFORMATION) & (INGENIEUR EN GEOPHYSIQUE OU MASTER EN GEOPHYSIQUE) & (TECHNICIEN EN ARCHITECTURE ET URBANISME)",
-      "institution": "Agence Urbaine d'Al Hoceima",
-      "posts": 4,
-      "deadline_text": "15 Janvier 2027 - 16:30",
-      "code": "45436/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/300f9d19-73f6-4526-aa02-a024f1a4b34c",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Chargé (e) d'Archivage",
-      "institution": "Agence Marocaine des Médicaments et des Produits de Santé",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 18:00",
-      "code": "45435/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/684ae7e9-0937-407a-abde-21be0316d9d6",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférences au profit de la faculté des Sciences Oujda.",
-      "institution": "Université Mohammed Premier - Oujda",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45434/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/78bc5843-735e-4ca5-ab32-c5ce2dbc716e",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférences au profit de l'Ecole Nationale Supérieure de l'Industrie Alimentaire et des Biotechnologies Berkane",
-      "institution": "Université Mohammed Premier - Oujda",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45433/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/f7cda436-aa1b-4f77-bb23-0fd74e6f402a",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférences au profit de la Faculté des Sciences de la Société Berkane",
-      "institution": "Université Mohammed Premier - Oujda",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45432/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/8829bb84-a7bc-4b69-bb0f-99db9ea80466",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférences au profit de la Faculté des Sciences de la Société Berkane",
-      "institution": "Université Mohammed Premier - Oujda",
-      "posts": 2,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45431/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/5d9a9b50-9acc-40cf-a4fc-26a34d043cb6",
-      "verified_detail_url": false
+      "category": "service_etat",
+      "code": "44689/26",
+      "deadline_text": "26 Novembre 2026 - 116:30",
+      "institution": "Délégation générale à l'administration pénitentiaire et à la réinsertion",
+      "posts": 120,
+      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Surveillant d'éducation 3ème grade - Echelle 7",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c1856307-e18c-4053-8079-1efd4ebd63dd"
     }
   ]
 }

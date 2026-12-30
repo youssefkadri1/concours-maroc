@@ -918,6 +918,18 @@
 
 ---
 
+## Avis de concours de recrutement de Gestionnaire ALM
+
+🏛️ Caisse de Dépôt et de Gestion
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-13
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-gestionnaire-alm/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Maitre de conférence à la ENTA Laâyoune spécialité CHIMIE PHYSIQUE
 
 🏛️ Université Ibn Zohr - Agadir
@@ -1188,6 +1200,18 @@
 
 ---
 
+## Avis de concours de recrutement de Inspecteur des Finances - Echelle 11
+
+🏛️ Ministère de l’Economie, des Finances et de la Performance publique
+📌 عدد المناصب: 25
+⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-inspecteur-des-finances-echelle-11/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
 
 🏛️ Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique
@@ -1231,6 +1255,18 @@
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-5b1604/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Agents de maîtrise
+
+🏛️ Atlas Multiservices
+📌 عدد المناصب: 30
+⏳ آخر أجل للترشيح: 2027-01-13 — 23:55
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-agents-de-maitrise/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 
@@ -1344,6 +1380,18 @@
 
 ---
 
+## Avis de concours de recrutement de Chef de pôle gestion et commerce - Errachidia (RH 219/2026)
+
+🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-chef-de-pole-gestion-et-commerce-er/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Technicien Spécialisé en Gestion des Entreprises
 
 🏛️ Agence urbaine de Meknès
@@ -1362,6 +1410,18 @@
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe-ou-in/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique de Bouregreg et de la Chaouia
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-85ec1a/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1410,6 +1470,54 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-18 — 15:00
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-294fec/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Architecte
+
+🏛️ Agence urbaine de Ouarzazate-Zagora
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-18 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-architecte-18edde/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Cadre Supérieur Urbaniste
+
+🏛️ Agence urbaine de Ouarzazate-Zagora
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-18 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-cadre-superieur-urbaniste/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Ingénieur Géomètre Topographe
+
+🏛️ Agence urbaine de Ouarzazate-Zagora
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-18 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Agent chargé des appels d'offres et marchés
+
+🏛️ Tanger Région Sport
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-20 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-agent-charge-des-appels-d-offres-et/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc

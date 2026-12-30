@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:30:39Z",
+  "updated_at": "2026-12-30T13:07:52Z",
   "sources": {
     "emploi-public": {
       "enabled": false,
@@ -228,20 +228,20 @@
     "emploi-public-browser": {
       "enabled": true,
       "method": "browser extraction (emploi-public unreachable from GitHub Actions / Cloudflare egress)",
-      "last_attempt_at": "2026-12-30T10:17:00Z",
-      "last_success_at": "2026-12-30T10:17:00Z",
+      "last_attempt_at": "2026-12-30T13:07:12Z",
+      "last_success_at": "2026-12-30T13:07:12Z",
       "last_error": null,
       "pages_per_category": 3,
       "items_found": 81,
-      "publishable": 75,
-      "active": 112,
-      "new": 75,
-      "updated": 0,
-      "cancelled": 4,
+      "publishable": 18,
+      "active": 121,
+      "new": 9,
+      "updated": 9,
+      "cancelled": 0,
       "review": 0,
-      "duplicates": 6
+      "duplicates": 63
     }
   },
-  "total_jobs": 243,
-  "active_jobs": 137
+  "total_jobs": 252,
+  "active_jobs": 146
 }

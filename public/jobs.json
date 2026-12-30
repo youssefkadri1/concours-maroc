@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:32:37Z",
+  "updated_at": "2026-12-30T13:07:52Z",
   "jobs": [
     {
       "id": "d22d810584b15927",
@@ -270,8 +270,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -1590,8 +1590,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -1630,8 +1630,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -3124,6 +3124,46 @@
       ]
     },
     {
+      "id": "477359e25bf6be40",
+      "slug": "avis-de-concours-de-recrutement-de-gestionnaire-alm",
+      "title": "Avis de concours de recrutement de Gestionnaire ALM",
+      "organization": "Caisse de Dépôt et de Gestion",
+      "positions": 1,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-13",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-13"
+        }
+      ]
+    },
+    {
       "id": "d8109dd00a019a24",
       "slug": "avis-de-concours-de-recrutement-de-maitre-de-conference-a-la-enta-laay",
       "title": "Avis de concours de recrutement de Maitre de conférence à la ENTA Laâyoune spécialité CHIMIE PHYSIQUE",
@@ -3752,8 +3792,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -3792,8 +3832,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -3832,8 +3872,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -4032,11 +4072,51 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-13T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "c50c2fed1963310f",
+      "slug": "avis-de-concours-de-recrutement-de-inspecteur-des-finances-echelle-11",
+      "title": "Avis de concours de recrutement de Inspecteur des Finances - Echelle 11",
+      "organization": "Ministère de l’Economie, des Finances et de la Performance publique",
+      "positions": 25,
+      "grade": "Inspecteur d",
+      "scale": 11,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "مصالح الدولة",
+      "published_at": null,
+      "deadline": "2027-01-13T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
           "type": "first_seen",
           "old": null,
           "new": "2027-01-13T16:30:00"
@@ -4072,8 +4152,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -4200,6 +4280,46 @@
           "type": "first_seen",
           "old": null,
           "new": "2027-01-13T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "d79a77c06e43e92d",
+      "slug": "avis-de-concours-de-recrutement-de-agents-de-maitrise",
+      "title": "Avis de concours de recrutement de Agents de maîtrise",
+      "organization": "Atlas Multiservices",
+      "positions": 30,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-13T23:55:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-13T23:55:00"
         }
       ]
     },
@@ -4564,6 +4684,46 @@
       ]
     },
     {
+      "id": "0347e2ba8e8dac97",
+      "slug": "avis-de-concours-de-recrutement-de-chef-de-pole-gestion-et-commerce-er",
+      "title": "Avis de concours de recrutement de Chef de pôle gestion et commerce - Errachidia (RH 219/2026)",
+      "organization": "Office de la Formation Professionnelle et de la Promotion du Travail",
+      "positions": 1,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-15",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-15"
+        }
+      ]
+    },
+    {
       "id": "e5123b68e41455a0",
       "slug": "avis-de-concours-de-recrutement-de-technicien-specialise-en-gestion-de",
       "title": "Avis de concours de recrutement de Technicien Spécialisé en Gestion des Entreprises",
@@ -4637,6 +4797,46 @@
       "history": [
         {
           "at": "2026-12-29T19:02:05Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-15T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "85ec1a228475e6c3",
+      "slug": "avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-85ec1a",
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "organization": "Agence du Bassin Hydraulique de Bouregreg et de la Chaouia",
+      "positions": 2,
+      "grade": "Administrateur 2ème grade",
+      "scale": 11,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-15T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
           "type": "first_seen",
           "old": null,
           "new": "2027-01-15T16:30:00"
@@ -4800,6 +5000,166 @@
           "type": "first_seen",
           "old": null,
           "new": "2027-01-18T15:00:00"
+        }
+      ]
+    },
+    {
+      "id": "18eddef3fd9ed29f",
+      "slug": "avis-de-concours-de-recrutement-de-architecte-18edde",
+      "title": "Avis de concours de recrutement de Architecte",
+      "organization": "Agence urbaine de Ouarzazate-Zagora",
+      "positions": 1,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-18T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-18T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "58efd872d090f926",
+      "slug": "avis-de-concours-de-recrutement-de-cadre-superieur-urbaniste",
+      "title": "Avis de concours de recrutement de Cadre Supérieur Urbaniste",
+      "organization": "Agence urbaine de Ouarzazate-Zagora",
+      "positions": 1,
+      "grade": "Cadre S",
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-18T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-18T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "b924696ace00b415",
+      "slug": "avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe",
+      "title": "Avis de concours de recrutement de Ingénieur Géomètre Topographe",
+      "organization": "Agence urbaine de Ouarzazate-Zagora",
+      "positions": 1,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-18T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-18T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "08e7d9b464cf255a",
+      "slug": "avis-de-concours-de-recrutement-de-agent-charge-des-appels-d-offres-et",
+      "title": "Avis de concours de recrutement de Agent chargé des appels d'offres et marchés",
+      "organization": "Tanger Région Sport",
+      "positions": 1,
+      "grade": null,
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-20T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T13:07:12Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
+      "history": [
+        {
+          "at": "2026-12-30T13:07:12Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-20T16:30:00"
         }
       ]
     },
@@ -5512,8 +5872,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-30T06:58:11Z",
-      "last_verified_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T13:07:12Z",
+      "last_verified_at": "2026-12-30T13:07:12Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",

@@ -337,6 +337,7 @@ document.getElementById('ics').addEventListener('click',function(){{
 }});
 }})();
 </script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "4e5f01bc3ddd4e7a96da1f060bf96a5f"}}'></script>
 </body>
 </html>
 """
@@ -431,6 +432,7 @@ main{{max-width:860px;margin:auto;padding:24px 5%;line-height:1.9}}li{{margin-bo
 <nav aria-label="أقسام أخرى"><h2>أقسام المباريات</h2><p>{other}</p></nav>
 <p><small>منصة مستقلة غير تابعة لأي جهة حكومية؛ تحقق دائماً من الإعلان الرسمي قبل الترشيح.</small></p>
 </main>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "4e5f01bc3ddd4e7a96da1f060bf96a5f"}}'></script>
 </body>
 </html>
 """

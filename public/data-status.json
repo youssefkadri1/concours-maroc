@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:36:00Z",
+  "updated_at": "2026-12-30T18:26:44Z",
   "sources": {
     "emploi-public": {
       "enabled": false,
@@ -11,8 +11,8 @@
     },
     "justice-drh": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:00Z",
-      "last_success_at": "2026-12-30T15:36:05Z",
+      "last_attempt_at": "2026-12-30T18:26:44Z",
+      "last_success_at": "2026-12-30T18:26:48Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -26,8 +26,8 @@
     },
     "anef": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:05Z",
-      "last_success_at": "2026-12-30T15:36:07Z",
+      "last_attempt_at": "2026-12-30T18:26:48Z",
+      "last_success_at": "2026-12-30T18:26:51Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -40,22 +40,22 @@
     },
     "ofppt": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:07Z",
-      "last_success_at": "2026-12-30T15:36:16Z",
+      "last_attempt_at": "2026-12-30T18:26:51Z",
+      "last_success_at": "2026-12-30T18:27:00Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 3,
       "items_found": 15,
       "partial_errors": [],
-      "new": 0,
-      "updated": 15,
+      "new": 4,
+      "updated": 11,
       "cancelled": 0,
       "review": 0
     },
     "abhshod": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:16Z",
-      "last_success_at": "2026-12-30T15:36:19Z",
+      "last_attempt_at": "2026-12-30T18:27:00Z",
+      "last_success_at": "2026-12-30T18:27:03Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -69,8 +69,8 @@
     },
     "aukh": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:19Z",
-      "last_success_at": "2026-12-30T15:36:21Z",
+      "last_attempt_at": "2026-12-30T18:27:03Z",
+      "last_success_at": "2026-12-30T18:27:05Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -83,8 +83,8 @@
     },
     "anp": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:21Z",
-      "last_success_at": "2026-12-30T15:36:24Z",
+      "last_attempt_at": "2026-12-30T18:27:05Z",
+      "last_success_at": "2026-12-30T18:27:08Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -97,8 +97,8 @@
     },
     "adm": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:24Z",
-      "last_success_at": "2026-12-30T15:36:26Z",
+      "last_attempt_at": "2026-12-30T18:27:08Z",
+      "last_success_at": "2026-12-30T18:27:10Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -111,8 +111,8 @@
     },
     "abht": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:26Z",
-      "last_success_at": "2026-12-30T15:36:29Z",
+      "last_attempt_at": "2026-12-30T18:27:10Z",
+      "last_success_at": "2026-12-30T18:27:13Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -125,8 +125,8 @@
     },
     "auc": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:29Z",
-      "last_success_at": "2026-12-30T15:36:32Z",
+      "last_attempt_at": "2026-12-30T18:27:13Z",
+      "last_success_at": "2026-12-30T18:27:16Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -139,8 +139,8 @@
     },
     "ormva-haouz": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:32Z",
-      "last_success_at": "2026-12-30T15:36:35Z",
+      "last_attempt_at": "2026-12-30T18:27:16Z",
+      "last_success_at": "2026-12-30T18:27:19Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -153,8 +153,8 @@
     },
     "alomrane": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:35Z",
-      "last_success_at": "2026-12-30T15:36:40Z",
+      "last_attempt_at": "2026-12-30T18:27:19Z",
+      "last_success_at": "2026-12-30T18:27:23Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 2,
@@ -168,8 +168,8 @@
     },
     "ammc": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:40Z",
-      "last_success_at": "2026-12-30T15:36:53Z",
+      "last_attempt_at": "2026-12-30T18:27:23Z",
+      "last_success_at": "2026-12-30T18:27:36Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 6,
@@ -183,8 +183,8 @@
     },
     "bam": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:36:53Z",
-      "last_success_at": "2026-12-30T15:37:53Z",
+      "last_attempt_at": "2026-12-30T18:27:36Z",
+      "last_success_at": "2026-12-30T18:28:37Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 6,
@@ -197,8 +197,8 @@
     },
     "gst-fm": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:37:53Z",
-      "last_success_at": "2026-12-30T15:37:57Z",
+      "last_attempt_at": "2026-12-30T18:28:37Z",
+      "last_success_at": "2026-12-30T18:28:42Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -212,9 +212,9 @@
     },
     "mcinet": {
       "enabled": true,
-      "last_attempt_at": "2026-12-30T15:37:57Z",
-      "last_success_at": "2026-12-30T13:24:06Z",
-      "last_error": "emplois p1: RemoteDisconnected: Remote end closed connection without response",
+      "last_attempt_at": "2026-12-30T18:28:42Z",
+      "last_success_at": "2026-12-30T18:28:46Z",
+      "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
       "items_found": 2,
@@ -242,6 +242,6 @@
       "duplicates": 63
     }
   },
-  "total_jobs": 252,
-  "active_jobs": 146
+  "total_jobs": 256,
+  "active_jobs": 150
 }

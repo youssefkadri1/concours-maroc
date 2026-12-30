@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:45:19Z",
+  "updated_at": "2026-12-30T06:58:25Z",
   "jobs": [
     {
       "id": "d22d810584b15927",
@@ -162,6 +162,46 @@
       ]
     },
     {
+      "id": "d7a38de38e26e73d",
+      "slug": "avis-de-concours-de-recrutement-de-maitre-de-conferences-grade-a-echel",
+      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
+      "organization": "Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville",
+      "positions": 1,
+      "grade": null,
+      "scale": 11,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "مصالح الدولة",
+      "published_at": null,
+      "deadline": "2026-12-31T16:00:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
+      "history": [
+        {
+          "at": "2026-12-30T06:58:11Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2026-12-31T16:00:00"
+        }
+      ]
+    },
+    {
       "id": "ae78a0ee3d4de22d",
       "slug": "avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-ae78a0",
       "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
@@ -190,14 +230,134 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
           "type": "first_seen",
           "old": null,
           "new": "2026-12-31T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "c06e3a7cf9b4d7a2",
+      "slug": "avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11-c06e3a",
+      "title": "Avis de concours de recrutement de Architecte 1er grade - Echelle 11",
+      "organization": "Ministère de l’intérieur -Province de Fquih Ben Salah-",
+      "positions": 1,
+      "grade": null,
+      "scale": 11,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "مصالح الدولة",
+      "published_at": null,
+      "deadline": "2027-01-03T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
+      "history": [
+        {
+          "at": "2026-12-30T06:58:11Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-03T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "861f6e2019b04aef",
+      "slug": "avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-861f6e",
+      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
+      "organization": "Ministère de l’intérieur -Province de Fquih Ben Salah-",
+      "positions": 1,
+      "grade": "Ingénieur d'Etat 1er grade",
+      "scale": 11,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "مصالح الدولة",
+      "published_at": null,
+      "deadline": "2027-01-03T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
+      "history": [
+        {
+          "at": "2026-12-30T06:58:11Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-03T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "c7f44e1435fc7e08",
+      "slug": "avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c7f44e",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "organization": "Ministère de l’intérieur -Province de Fquih Ben Salah-",
+      "positions": 2,
+      "grade": "Technicien d",
+      "scale": 9,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "مصالح الدولة",
+      "published_at": null,
+      "deadline": "2027-01-03T16:30:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=service_etat",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2026-12-30T06:58:11Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
+      "history": [
+        {
+          "at": "2026-12-30T06:58:11Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-03T16:30:00"
         }
       ]
     },
@@ -1030,8 +1190,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -1070,8 +1230,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -2512,8 +2672,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -2552,8 +2712,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -2592,8 +2752,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -2712,8 +2872,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -2752,8 +2912,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",
@@ -3912,8 +4072,8 @@
       "source_note": null,
       "status": "active",
       "first_seen_at": "2026-12-29T13:27:11Z",
-      "last_seen_at": "2026-12-29T19:02:05Z",
-      "last_verified_at": "2026-12-29T19:02:05Z",
+      "last_seen_at": "2026-12-30T06:58:11Z",
+      "last_verified_at": "2026-12-30T06:58:11Z",
       "history": [
         {
           "at": "2026-12-29T13:27:11Z",

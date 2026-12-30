@@ -51,6 +51,18 @@
 
 ---
 
+## Avis de concours de recrutement de Maître de conférences grade A - Echelle 11
+
+🏛️ Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2026-12-31 — 16:00
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-grade-a-echel/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
 
 🏛️ Ministère de l’Equipement, de l’Eau et des Forêts
@@ -58,6 +70,42 @@
 ⏳ آخر أجل للترشيح: 2026-12-31 — 16:30
 🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-ae78a0/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/b2d19a89-ea88-44da-94ae-2ed2ef90a6b9
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Architecte 1er grade - Echelle 11
+
+🏛️ Ministère de l’intérieur -Province de Fquih Ben Salah-
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-03 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11-c06e3a/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Ministère de l’intérieur -Province de Fquih Ben Salah-
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-03 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-861f6e/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
+
+🏛️ Ministère de l’intérieur -Province de Fquih Ben Salah-
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-03 — 16:30
+🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c7f44e/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 

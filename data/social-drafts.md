@@ -4,51 +4,6 @@
 > لا تُنشر تلقائياً في أي منصة. راجع كل مسودة وتحقق من المصدر الرسمي قبل النشر.
 
 
-## AVIS DE RECRUTEMENT (01) TOPOGRAPHE (H/F) À LA SOCIETE AL OMRANE RABAT SALE KENITRA
-
-🏛️ مجموعة العمران (Al Omrane)
-📌 عدد المناصب: 1
-⏳ آخر أجل للترشيح: 2026-12-29
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-recrutement-01-topographe-h-f-a-la-societe-al-omrane-rabat-sal/
-📄 المصدر الرسمي: https://alomrane.gov.ma/Carrieres/Avis-de-recrutement-01-topographe-h-f-a-la-societe-al-omrane-rabat-sale-kenitra
-
-#مباريات_التوظيف #المغرب #ConcoursMaroc
-
----
-
-## CHARGE ANIMATION RSE (H/F)
-
-🏛️ بنك المغرب (Bank Al-Maghrib)
-⏳ آخر أجل للترشيح: 2026-12-29
-🔗 التفاصيل: https://wadifa.pages.dev/concours/charge-animation-rse-h-f/
-📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1599&site=11
-
-#مباريات_التوظيف #المغرب #ConcoursMaroc
-
----
-
-## CHARGÉS ETUDES ET ANALYSES INCLUSION FINANCIERE (H/F)
-
-🏛️ بنك المغرب (Bank Al-Maghrib)
-⏳ آخر أجل للترشيح: 2026-12-29
-🔗 التفاصيل: https://wadifa.pages.dev/concours/charges-etudes-et-analyses-inclusion-financiere-h-f/
-📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1600&site=11
-
-#مباريات_التوظيف #المغرب #ConcoursMaroc
-
----
-
-## CHARGÉS POLITIQUE INCLUSION FINANCIERE (H/F)
-
-🏛️ بنك المغرب (Bank Al-Maghrib)
-⏳ آخر أجل للترشيح: 2026-12-29
-🔗 التفاصيل: https://wadifa.pages.dev/concours/charges-politique-inclusion-financiere-h-f/
-📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1601&site=11
-
-#مباريات_التوظيف #المغرب #ConcoursMaroc
-
----
-
 ## Avis de concours de recrutement de Chirurgien dentiste premier grade - Echelle 11
 
 🏛️ Ministère de la Santé et de la Protection sociale

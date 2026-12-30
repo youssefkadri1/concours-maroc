@@ -40,7 +40,7 @@ export default {
       resp = await fetch(upstream, {
         headers: {
           "user-agent":
-            "ConcoursMaroc/1.0 (+https://wadifa.pages.dev; contact via site)",
+            "ConcoursMaroc/1.0 (+https://wadifati.cv; contact via site)",
           "accept": "text/html,application/xhtml+xml",
           "accept-language": "fr,ar;q=0.8",
         },

@@ -25,7 +25,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE_URL = "https://wadifa.pages.dev"
+BASE_URL = "https://wadifati.cv"
 STATIC_PATHS = ["/", "/about/", "/privacy/", "/terms/", "/contact/",
                 "/academy/", "/academy/sante/", "/academy/mef/",
                 "/academy/interieur/", "/academy/justice/", "/tools/", "/calendar/", "/guides/",

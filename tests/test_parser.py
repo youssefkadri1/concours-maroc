@@ -191,7 +191,7 @@ class TestGeneratePages(unittest.TestCase):
             self.assertIn("/concours/active-job/", sitemap)
             self.assertIn("/academy/", sitemap)
             robots = (out / "robots.txt").read_text(encoding="utf-8")
-            self.assertIn("Sitemap: https://wadifa.pages.dev/sitemap.xml",
+            self.assertIn("Sitemap: https://wadifati.cv/sitemap.xml",
                           robots)
 
             # Stale slug cleanup, confined to concours/.

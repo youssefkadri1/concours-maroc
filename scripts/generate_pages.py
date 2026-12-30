@@ -41,6 +41,52 @@ STATUS_LABELS = {
     "cancelled": "أُلغيت هذه المباراة",
 }
 
+OG_IMAGE = BASE_URL + "/assets/img/og-cover.svg"
+
+# Keyword landing pages: real active listings only, generated from jobs.json.
+# match = lowercase substrings searched in title+organization+category.
+LANDINGS = [
+    {"slug": "concours-maroc-2027", "h1": "مباريات التوظيف بالمغرب 2027 — Concours Maroc",
+     "title": "مباريات التوظيف بالمغرب 2027 | Concours Maroc",
+     "intro": "جميع مباريات التوظيف المفتوحة حالياً بالمغرب من المصادر الرسمية، مرتبة بآخر أجل للترشيح. تحقق دائماً من الإعلان الرسمي قبل الترشيح.",
+     "match": None, "guide": "/calendar/", "guide_label": "رزنامة المباريات التقريبية"},
+    {"slug": "concours-sante", "h1": "مباراة وزارة الصحة والحماية الاجتماعية",
+     "title": "مباراة وزارة الصحة 2027 — المناصب والآجال | Concours Maroc",
+     "intro": "مباريات وزارة الصحة والمجموعات الصحية الترابية المفتوحة: أطباء، ممرضون، تقنيون ومتصرفون، مع آخر أجل ورابط الإعلان الرسمي.",
+     "match": ["santé", "sante", "الصحة", "infirmier", "médecin", "pharmacien", "chirurgien"],
+     "guide": "/guides/sante/", "guide_label": "دليل التحضير لمباراة الصحة"},
+    {"slug": "concours-education", "h1": "مباراة التعليم والتكوين المهني بالمغرب",
+     "title": "مباراة التعليم 2027 — الأساتذة والأطر | Concours Maroc",
+     "intro": "مباريات التعليم العالي والجامعات والتكوين المهني (OFPPT) المفتوحة حالياً مع المناصب والآجال الرسمية.",
+     "match": ["université", "universite", "الجامعة", "enseignement", "ofppt", "formation professionnelle", "maitre de conférences", "maître de conférences"],
+     "guide": "/guides/education/", "guide_label": "دليل مباريات التعليم"},
+    {"slug": "concours-justice", "h1": "مباراة وزارة العدل وكتابة الضبط",
+     "title": "مباراة وزارة العدل 2027 | Concours Maroc",
+     "intro": "مباريات وزارة العدل: منتدبون قضائيون، محررون وتقنيون، مع شروط وآجال الترشيح من المصدر الرسمي.",
+     "match": ["justice", "العدل", "قضائي", "judiciaire"],
+     "guide": "/guides/justice/", "guide_label": "دليل مباراة العدل"},
+    {"slug": "concours-finances", "h1": "مباراة وزارة الاقتصاد والمالية والجمارك",
+     "title": "مباراة الاقتصاد والمالية 2027 | Concours Maroc",
+     "intro": "مباريات الاقتصاد والمالية والخزينة والجمارك وبنك المغرب المفتوحة، مرتبة بآخر أجل.",
+     "match": ["finances", "المالية", "douane", "الجمارك", "trésorerie", "bank al-maghrib", "بنك المغرب"],
+     "guide": "/guides/finances-douane/", "guide_label": "دليل المالية والجمارك"},
+    {"slug": "concours-collectivites", "h1": "مباريات الجماعات الترابية والجهات",
+     "title": "مباريات الجماعات الترابية 2027 | Concours Maroc",
+     "intro": "مباريات الجماعات والعمالات والأقاليم والجهات المفتوحة حالياً: تقنيون، ممرضون، مهندسون ومتصرفون.",
+     "match": ["الجماعات الترابية", "province", "préfecture", "commune", "région"],
+     "guide": "/guides/collectivites/", "guide_label": "دليل الجماعات الترابية"},
+    {"slug": "concours-techniciens", "h1": "مباريات التقنيين بالمغرب",
+     "title": "مباريات التقنيين 2027 — الدرجة الثالثة والرابعة | Concours Maroc",
+     "intro": "كل مباريات التقنيين المفتوحة (الدرجة الثالثة سلم 9 والرابعة سلم 8) من جميع القطاعات، مع الآجال والمناصب.",
+     "match": ["technicien", "تقني"],
+     "guide": "/guides/techniciens/", "guide_label": "دليل مباريات التقنيين"},
+    {"slug": "concours-administrateurs", "h1": "مباريات المتصرفين بالمغرب",
+     "title": "مباريات المتصرفين 2027 — الدرجة الثانية والثالثة | Concours Maroc",
+     "intro": "مباريات المتصرفين من الدرجتين الثانية والثالثة المفتوحة في الوزارات والمؤسسات العمومية والجماعات.",
+     "match": ["administrateur", "متصرف"],
+     "guide": "/guides/administrateurs/", "guide_label": "دليل مباريات المتصرفين"},
+]
+
 
 def esc(value):
     return html.escape(str(value), quote=True)
@@ -143,6 +189,23 @@ def render_page(job, all_jobs, today=None):
     if job.get("deadline"):
         desc_bits.append(f"آخر أجل: {_fmt_date(job['deadline'])}")
     description = " — ".join(str(b) for b in desc_bits)
+    if len(description) > 160:
+        description = description[:157].rsplit(" ", 1)[0] + "…"
+    # Unique, bounded SEO title: grade/title + organization + deadline year,
+    # so the many same-grade concours do not share one <title>.
+    org_short = (job.get("organization") or "").split("(")[0].strip()
+    year = (job.get("deadline") or "")[:4]
+    seo_title = title if len(title) <= 55 else title[:54].rsplit(" ", 1)[0] + "…"
+    if org_short and org_short.lower() not in title.lower():
+        seo_title = f"{title} — {org_short}"
+    if job.get("positions"):
+        seo_title = f"{seo_title} — {job['positions']} منصب"
+    if job.get("deadline"):
+        seo_title = f"{seo_title} (آخر أجل {_fmt_date(job['deadline'])[:10]})"
+    elif year:
+        seo_title = f"{seo_title} ({year})"
+    if len(seo_title) > 115:
+        seo_title = seo_title[:114].rsplit(" ", 1)[0] + "…"
 
     share_text = urllib.parse.quote(f"{title}\n{canonical}")
     share_url = urllib.parse.quote(canonical, safe="")
@@ -187,14 +250,18 @@ def render_page(job, all_jobs, today=None):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)} | Concours Maroc</title>
+<title>{esc(seo_title)} | Concours Maroc</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="article">
-<meta property="og:title" content="{esc(title)}">
+<meta property="og:title" content="{esc(seo_title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(canonical)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Concours Maroc">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
 <link rel="stylesheet" href="/assets/css/app.css">
 <style>
 body{{font-family:system-ui,Arial,sans-serif;margin:0;background:#f4f7f6;color:#172d29}}
@@ -226,6 +293,13 @@ th{{width:34%;background:#eef4f1}}
 <a href="https://www.facebook.com/sharer/sharer.php?u={share_url}" rel="noopener" target="_blank">Facebook</a>
 </p>
 {similar_html}
+<nav aria-label="أقسام المباريات"><h2>تصفح المباريات حسب القطاع</h2><p>
+<a href="/concours-maroc-2027/">كل المباريات المفتوحة</a> ·
+<a href="/concours-sante/">الصحة</a> · <a href="/concours-education/">التعليم</a> ·
+<a href="/concours-justice/">العدل</a> · <a href="/concours-finances/">المالية</a> ·
+<a href="/concours-collectivites/">الجماعات الترابية</a> ·
+<a href="/concours-techniciens/">التقنيون</a> · <a href="/concours-administrateurs/">المتصرفون</a> ·
+<a href="/academy/">أكاديمية التحضير</a> · <a href="/guides/">أدلة القطاعات</a></p></nav>
 <p><small>معلومات مجمعة من المصدر الرسمي أعلاه؛ تحقق دائماً من الإعلان الرسمي قبل الترشيح. آخر تحقق: {esc(_fmt_date((job.get('last_verified_at') or '')[:10] or None) or '—')}</small></p>
 </main>
 <script>
@@ -268,8 +342,104 @@ document.getElementById('ics').addEventListener('click',function(){{
 """
 
 
+def _landing_jobs(landing, jobs, today):
+    active = [j for j in jobs if j.get("status") == "active"
+              and (j.get("deadline") or "")[:10] >= today]
+    if landing["match"]:
+        def hit(j):
+            hay = " ".join(str(j.get(k) or "") for k in
+                           ("title", "organization", "category")).lower()
+            return any(m in hay for m in landing["match"])
+        active = [j for j in active if hit(j)]
+    return sorted(active, key=lambda j: j.get("deadline") or "9999")
+
+
+def render_landing(landing, jobs, today=None):
+    today = today or date.today().isoformat()
+    canonical = f"{BASE_URL}/{landing['slug']}/"
+    items = _landing_jobs(landing, jobs, today)
+    total_posts = sum(j.get("positions") or 0 for j in items)
+    desc = (f"{landing['intro']} {len(items)} مباراة مفتوحة"
+            + (f" بمجموع {total_posts} منصباً" if total_posts else "")
+            + "، محدثة من المصادر الرسمية.")
+    rows = "\n".join(
+        f'<li><a href="/concours/{esc(j["slug"])}/">{esc(j.get("title") or j["slug"])}</a>'
+        f' — {esc(j.get("organization") or "")}'
+        + (f' · {esc(j["positions"])} منصب' if j.get("positions") else "")
+        + f' · آخر أجل: {esc(_fmt_date(j.get("deadline")) or "—")}</li>'
+        for j in items)
+    empty = "" if items else "<p>لا مباراة مفتوحة في هذا القسم حالياً؛ تابع الصفحة الرئيسية لآخر الإعلانات.</p>"
+    faq = [
+        ("كيف أترشح لهذه المباريات؟",
+         "افتح صفحة المباراة ثم رابط الإعلان الرسمي، واتبع طريقة الترشيح والوثائق كما هي في الإعلان قبل آخر أجل."),
+        ("هل المعلومات محدثة؟",
+         "تُجلب المباريات دورياً من المصادر الرسمية وتُتحقق آجالها؛ المصدر الرسمي يبقى المرجع النهائي."),
+        ("كيف أستعد للمباراة؟",
+         "راجع دليل القطاع وأكاديمية التحضير في الموقع: اختبارات QCM أصلية مع الشرح والمراجع."),
+    ]
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
+              "mainEntity": [{"@type": "Question", "name": q,
+                              "acceptedAnswer": {"@type": "Answer", "text": a}}
+                             for q, a in faq]}
+    list_ld = {"@context": "https://schema.org", "@type": "ItemList",
+               "name": landing["h1"],
+               "itemListElement": [
+                   {"@type": "ListItem", "position": i + 1,
+                    "url": f"{BASE_URL}/concours/{j['slug']}/",
+                    "name": j.get("title") or j["slug"]}
+                   for i, j in enumerate(items[:30])]}
+    faq_html = "\n".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)
+    other = " · ".join(
+        f'<a href="/{l["slug"]}/">{esc(l["h1"])}</a>'
+        for l in LANDINGS if l["slug"] != landing["slug"])
+    return f"""<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(landing['title'])}</title>
+<meta name="description" content="{esc(desc[:160])}">
+<link rel="canonical" href="{esc(canonical)}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(landing['title'])}">
+<meta property="og:description" content="{esc(desc[:160])}">
+<meta property="og:url" content="{esc(canonical)}">
+<meta property="og:site_name" content="Concours Maroc">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="/assets/css/app.css">
+<style>body{{font-family:system-ui,Arial,sans-serif;margin:0;background:#f4f7f6;color:#172d29}}
+main{{max-width:860px;margin:auto;padding:24px 5%;line-height:1.9}}li{{margin-bottom:10px}}</style>
+{_json_ld(list_ld)}
+{_json_ld(faq_ld)}
+</head>
+<body>
+<main>
+<nav aria-label="breadcrumb"><a href="/">الرئيسية</a> / {esc(landing['h1'])}</nav>
+<h1>{esc(landing['h1'])}</h1>
+<p>{esc(landing['intro'])}</p>
+<p><strong>{len(items)} مباراة مفتوحة</strong>{f' · مجموع المناصب المعلنة: {total_posts}' if total_posts else ''} · آخر تحديث: {esc(today)}</p>
+{empty}
+<ul>
+{rows}
+</ul>
+<p><a href="{esc(landing['guide'])}">{esc(landing['guide_label'])}</a> · <a href="/academy/">أكاديمية التحضير والاختبارات</a> · <a href="/#eligibility">شنو نقدر ندوز بالشهادة ديالي؟</a></p>
+<h2>أسئلة شائعة</h2>
+{faq_html}
+<nav aria-label="أقسام أخرى"><h2>أقسام المباريات</h2><p>{other}</p></nav>
+<p><small>منصة مستقلة غير تابعة لأي جهة حكومية؛ تحقق دائماً من الإعلان الرسمي قبل الترشيح.</small></p>
+</main>
+</body>
+</html>
+"""
+
+
 def write_sitemap(jobs, out_dir):
     urls = [(BASE_URL + p, None) for p in STATIC_PATHS]
+    urls += [(f"{BASE_URL}/{l['slug']}/", date.today().isoformat())
+             for l in LANDINGS]
     for job in jobs:
         lastmod = (job.get("last_verified_at") or job.get("first_seen_at") or "")[:10] or None
         urls.append((f"{BASE_URL}/concours/{job['slug']}/", lastmod))
@@ -320,6 +490,11 @@ def generate(jobs_path, out_dir, today=None):
                     and child.resolve().parent == base:
                 shutil.rmtree(child)
                 removed.append(child.name)
+    for landing in LANDINGS:
+        page_dir = out_dir / landing["slug"]
+        page_dir.mkdir(parents=True, exist_ok=True)
+        (page_dir / "index.html").write_text(
+            render_landing(landing, jobs, today=today), encoding="utf-8")
     write_sitemap(jobs, out_dir)
     write_robots(out_dir)
     return {"pages": len(jobs), "removed_stale": removed}

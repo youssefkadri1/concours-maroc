@@ -1,11 +1,11 @@
 # PROJECT_STATUS — Concours Maroc
 
-آخر تحديث لهذا الملف: 2026-12-29 (إضافة مصادر مباريات نشطة + رابط جديد).
-التكلفة حتى الآن: **0 درهم**. لا خدمات مدفوعة، لا بطاقة بنكية، لا دومين، لا VPS.
-الرابط الأساسي للموقع: **https://wadifa.pages.dev** (Cloudflare Pages، أعطاه
-المالك في 2026-12-29)؛ الرابط السابق
-https://concours-maroc.kadri-y657.workers.dev يبقى مرآة/رابطاً سابقاً فقط،
-وكل canonical وOG وsitemap وrobots تشير إلى الرابط الجديد.
+آخر تحديث لهذا الملف: 2026-12-30 (دومين رسمي جديد wadifati.cv).
+اشترى المالك دومين **wadifati.cv** من ola.cv في 2026-12-30 وربطه
+بمشروع Cloudflare Pages، فأصبح الرابط الأساسي للموقع:
+**https://wadifati.cv**، وكل canonical وOG وJSON-LD وsitemap وrobots
+تشير إليه. https://wadifa.pages.dev يبقى مرآة، وكذلك الرابط السابق
+https://concours-maroc.kadri-y657.workers.dev.
 
 ## الحالة باختصار
 
@@ -118,7 +118,7 @@ emploi-public.ma انتهت مهلته (timeout) في الفئات الثلاث 
 | دفع/اشتراكات/ملفات مدفوعة | مزوّد دفع وموافقة صريحة | لن يُفعَّل دون موافقة |
 | دمج/ضغط PDF محلياً | مكتبة JS مفتوحة المصدر تُراجع رخصتها | مؤجل |
 | Search Console / Analytics | حساب المالك (من الهاتف) | خطوات في README |
-| دومين خاص | شراء دومين (مدفوع، اختياري) | الموقع يعمل على wadifa.pages.dev (Pages) وworkers.dev مرآة |
+| دومين خاص | شراء دومين (مدفوع، اختياري) | الموقع يعمل على wadifati.cv (Pages) وworkers.dev مرآة |
 
 ## قرارات معمارية
 
@@ -148,7 +148,7 @@ emploi-public.ma انتهت مهلته (timeout) في الفئات الثلاث 
 - رُبطت الأقسام من الأكاديمية والرئيسية وأدلة قطاعاتها، وأُضيفت إلى
   `STATIC_PATHS` وsitemap وservice worker (cm-v5).
 
-## إضافة 2026-12-29: مصادر مباريات نشطة جديدة + رابط wadifa.pages.dev
+## إضافة 2026-12-29: مصادر مباريات نشطة جديدة + رابط wadifati.cv
 
 فحص فعلي من بيئة التطوير (IP أجنبي، User-Agent معرّف، مهلة 12–20 ثانية)
 لأكثر من 40 جهة رسمية، مع احترام robots.txt وعدم تجاوز أي حماية/CAPTCHA.
@@ -198,7 +198,7 @@ emploi-public.ma انتهت مهلته (timeout) في الفئات الثلاث 
 يُعاد تفعيله بعد التحقق من وصوله من بيئة الجلب. المصادر الأربعة
 المفعّلة تغطي مباريات نشطة حقيقية (15 نشطة عند التعطيل).
 
-الرابط: حُدّث الرابط الأساسي إلى https://wadifa.pages.dev في canonical
+الرابط: حُدّث الرابط الأساسي إلى https://wadifati.cv في canonical
 وOG وJSON-LD و`config.js` و`BASE_URL` في `generate_pages.py` و
 `social_preview.py` وsitemap.xml وrobots.txt وREADME وdocs والاختبارات
 (28 ملفاً)، وأُضيف canonical لصفحتي الأكاديمية والأدوات اللتين كانتا

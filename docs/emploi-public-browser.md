@@ -67,7 +67,7 @@ emploi-public.ma محجوب شبكياً من GitHub Actions ومن مخرج Clo
    قبل الدفع: مزامنة النسخة المحلية مع `origin/main` حتى لا تُكتب
    فوق بيانات بوت أحدث (jobs.json المحلي قد يكون أقدم من المنشور).
 7. **تحقق من الموقع**: بعد نشر Cloudflare Pages، افحص
-   `https://wadifa.pages.dev/data-status.json` (مدخل
+   `https://wadifati.cv/data-status.json` (مدخل
    emploi-public-browser، آخر نجاح، نشط) وصفحة تفاصيل مباراة جديدة
    واحدة على الأقل، والعدد الكلي النشط في الرئيسية.
 8. **تقرير** للمالك: عناصر مستخرجة، جديد، مكرر حُذف، مراجعة،

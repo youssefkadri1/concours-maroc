@@ -9,7 +9,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 6
 ⏳ آخر أجل للترشيح: 2026-12-30 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-chirurgien-dentiste-premier-grade-e-d22d81/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-chirurgien-dentiste-premier-grade-e-d22d81/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -21,7 +21,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 10
 ⏳ آخر أجل للترشيح: 2026-12-30 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-pharmacien-premier-grade-echelle-11-69b172/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-pharmacien-premier-grade-echelle-11-69b172/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -32,7 +32,7 @@
 
 🏛️ بنك المغرب (Bank Al-Maghrib)
 ⏳ آخر أجل للترشيح: 2026-12-31
-🔗 التفاصيل: https://wadifa.pages.dev/concours/charge-du-suivi-des-risques-informatiques-et-de-cybercriminalite-audit/
+🔗 التفاصيل: https://wadifati.cv/concours/charge-du-suivi-des-risques-informatiques-et-de-cybercriminalite-audit/
 📄 المصدر الرسمي: https://bkam.csod.com/ats/careersite/JobDetails.aspx?id=1511&site=11
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -44,7 +44,7 @@
 🏛️ الوكالة الوطنية للموانئ (ANP)
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2026-12-31 — 00:00
-🔗 التفاصيل: https://wadifa.pages.dev/concours/cadre-financier-et-comptable/
+🔗 التفاصيل: https://wadifati.cv/concours/cadre-financier-et-comptable/
 📄 المصدر الرسمي: https://www.anp.org.ma/Fra/Pages/OffresEmplois.aspx
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -56,7 +56,7 @@
 🏛️ Ministère de l’Aménagement du Territoire national, de l’Urbanisme, de l’Habitat et de la Politique de la Ville
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2026-12-31 — 16:00
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-grade-a-echel/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-grade-a-echel/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -68,7 +68,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 100
 ⏳ آخر أجل للترشيح: 2026-12-31 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-e31771/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-e31771/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -80,7 +80,7 @@
 🏛️ Ministère de l’Equipement, de l’Eau et des Forêts
 📌 عدد المناصب: 10
 ⏳ آخر أجل للترشيح: 2026-12-31 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-ae78a0/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-ae78a0/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/b2d19a89-ea88-44da-94ae-2ed2ef90a6b9
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -92,7 +92,7 @@
 🏛️ Province de Boulemane - SKOURA M'DAZ
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2026-12-31 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-0bf798/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-0bf798/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -104,7 +104,7 @@
 🏛️ Province Zagora - ERROUHA
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2026-12-31 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-4659e1/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-4659e1/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -116,7 +116,7 @@
 🏛️ Ministère de l’intérieur -Province de Fquih Ben Salah-
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-03 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11-c06e3a/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11-c06e3a/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -128,7 +128,7 @@
 🏛️ Ministère de l’intérieur -Province de Fquih Ben Salah-
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-03 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-861f6e/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-861f6e/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -140,7 +140,7 @@
 🏛️ Ministère de l’intérieur -Province de Fquih Ben Salah-
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-03 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c7f44e/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c7f44e/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -152,7 +152,7 @@
 🏛️ الوكالة الحضرية للخميسات (AUKH)
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-04
-🔗 التفاصيل: https://wadifa.pages.dev/concours/poste-dun-chauffeur/
+🔗 التفاصيل: https://wadifati.cv/concours/poste-dun-chauffeur/
 📄 المصدر الرسمي: https://aukh.gov.ma/offres-d-emploi/
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -164,7 +164,7 @@
 🏛️ الوكالة الحضرية للخميسات (AUKH)
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-04
-🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-102f27/
+🔗 التفاصيل: https://wadifati.cv/concours/concours-102f27/
 📄 المصدر الرسمي: https://aukh.gov.ma/offres-d-emploi/
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -176,7 +176,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 6
 ⏳ آخر أجل للترشيح: 2027-01-04 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-chirurgien-dentiste-premier-grade-e/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-chirurgien-dentiste-premier-grade-e/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -188,7 +188,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 8
 ⏳ آخر أجل للترشيح: 2027-01-04 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-medecins-premier-grade-echelle-11/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-medecins-premier-grade-echelle-11/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -200,7 +200,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-04 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-pharmacien-premier-grade-echelle-11/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-pharmacien-premier-grade-echelle-11/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -212,7 +212,7 @@
 🏛️ Province d'Al Haouz - TALAT N'YAAQOUB
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-04 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-6ab1bb/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-6ab1bb/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -224,7 +224,7 @@
 🏛️ Province de Mèknes - CHARQAOUA
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-04 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-b97840/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-b97840/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -236,7 +236,7 @@
 🏛️ الوكالة الوطنية للمياه والغابات (ANEF)
 📌 عدد المناصب: 15
 ⏳ آخر أجل للترشيح: 2027-01-05
-🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-ingenieur-d-etat-1er-grade-echelle-11-eaux-et/
+🔗 التفاصيل: https://wadifati.cv/concours/concours-de-recrutement-ingenieur-d-etat-1er-grade-echelle-11-eaux-et/
 📄 المصدر الرسمي: https://anef.gov.ma/concours
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -248,7 +248,7 @@
 🏛️ الوكالة الوطنية للمياه والغابات (ANEF)
 📌 عدد المناصب: 30
 ⏳ آخر أجل للترشيح: 2027-01-05
-🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-technicien-de-3eme-grade-echelle-9-eaux-et-for/
+🔗 التفاصيل: https://wadifati.cv/concours/concours-de-recrutement-technicien-de-3eme-grade-echelle-9-eaux-et-for/
 📄 المصدر الرسمي: https://anef.gov.ma/concours
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -259,7 +259,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-06
-🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-bijouterie/
+🔗 التفاصيل: https://wadifati.cv/concours/formateur-en-bijouterie/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3897
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -270,7 +270,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-06
-🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-logistique-aeroportuaire/
+🔗 التفاصيل: https://wadifati.cv/concours/formateur-en-logistique-aeroportuaire/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3900
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -281,7 +281,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-06
-🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-tapis/
+🔗 التفاصيل: https://wadifati.cv/concours/formateur-en-tapis/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3896
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -292,7 +292,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-06
-🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-sculpture-sur-bois/
+🔗 التفاصيل: https://wadifati.cv/concours/formateur-en-sculpture-sur-bois/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3898
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -303,7 +303,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-06
-🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-electronique-automatisme-et-robotique/
+🔗 التفاصيل: https://wadifati.cv/concours/formateur-en-electronique-automatisme-et-robotique/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3899
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -315,7 +315,7 @@
 🏛️ Province de Boulemane - EL MERS
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-06 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle-7b397b/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle-7b397b/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -327,7 +327,7 @@
 🏛️ Province de Boulemane - EL MERS
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-06 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-a271cd/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-a271cd/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -339,7 +339,7 @@
 🏛️ Atlas Multiservices
 📌 عدد المناصب: 10
 ⏳ آخر أجل للترشيح: 2027-01-06 — 23:55
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-agent-financier/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-agent-financier/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -351,7 +351,7 @@
 🏛️ Atlas Multiservices
 📌 عدد المناصب: 8
 ⏳ آخر أجل للترشيح: 2027-01-06 — 23:55
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-agent-technique/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-agent-technique/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -363,7 +363,7 @@
 🏛️ Province de Mèknes - AIT-OUALLAL
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-07 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-5a0653/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-5a0653/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -375,7 +375,7 @@
 🏛️ Province de Moulay Yacoub - LOUADAINE
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-07 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-7c307f/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-7c307f/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -387,7 +387,7 @@
 🏛️ Province de Mèknes - AIT-OUALLAL
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-07 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-9e6bcb/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-9e6bcb/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -399,7 +399,7 @@
 🏛️ Province de Moulay Yacoub - LOUADAINE
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-07 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-138107/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-138107/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -411,7 +411,7 @@
 🏛️ Province de Tata - TIZAGHTE
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-07 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-718dd6/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-718dd6/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -423,7 +423,7 @@
 🏛️ Société de développement local Grand Agadir pour la Mobilité et les Déplacement Urbains
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-agent-polyvalent/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-agent-polyvalent/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -434,7 +434,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-08
-🔗 التفاصيل: https://wadifa.pages.dev/concours/directeur-regional-direction-regionale-de-fes-meknes/
+🔗 التفاصيل: https://wadifati.cv/concours/directeur-regional-direction-regionale-de-fes-meknes/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3901
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -445,7 +445,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-08
-🔗 التفاصيل: https://wadifa.pages.dev/concours/directeur-de-lapprovisionnement-et-la-logistique-directeur-central/
+🔗 التفاصيل: https://wadifati.cv/concours/directeur-de-lapprovisionnement-et-la-logistique-directeur-central/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3902
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -457,7 +457,7 @@
 🏛️ Province Tiznit - TIZNIT
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -469,7 +469,7 @@
 🏛️ Conseil national des droits de l'Homme
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-cadre-de-gestion-et-d-encadrement-a/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-cadre-de-gestion-et-d-encadrement-a/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/860fc5fe-4280-4adf-bbaf-0f98d749051d
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -481,7 +481,7 @@
 🏛️ Conseil national des droits de l'Homme
 📌 عدد المناصب: 5
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-cadre-de-gestion-et-d-encadrement-b/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-cadre-de-gestion-et-d-encadrement-b/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/ddb32705-eb23-438d-bedf-7b1fdaf3e1d9
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -493,7 +493,7 @@
 🏛️ Province Berrechid - SIDI RAHAL CHATAI
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle-2637ea/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle-2637ea/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -505,7 +505,7 @@
 🏛️ Province Tiznit - TIZNIT
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-medecins-premier-grade-echelle-11-c5e375/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-medecins-premier-grade-echelle-11-c5e375/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -517,7 +517,7 @@
 🏛️ Province Tiznit - TIZNIT
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-medecins-veterinaires-premier-grade/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-medecins-veterinaires-premier-grade/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -529,7 +529,7 @@
 🏛️ Province Tiznit - TIZNIT
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-464863/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-464863/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -541,7 +541,7 @@
 🏛️ Province Chtouka ait baha - TANALT
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-bc3a8e/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-bc3a8e/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -553,7 +553,7 @@
 🏛️ Province de Youssoufia - EL GANTOUR
 📌 عدد المناصب: 6
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c2c775/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c2c775/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -565,7 +565,7 @@
 🏛️ Province Berrechid - SIDI RAHAL CHATAI
 📌 عدد المناصب: 10
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-fe12f7/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-fe12f7/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -577,7 +577,7 @@
 🏛️ Province de Boulemane - ALMIS MARMOUCHA
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-ce1fa6/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-ce1fa6/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -589,7 +589,7 @@
 🏛️ Province Tiznit - TIZNIT
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-cf548e/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-cf548e/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -601,7 +601,7 @@
 🏛️ Province Chtouka ait baha - TANALT
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-3ce2aa/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-3ce2aa/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -613,7 +613,7 @@
 🏛️ Province de Youssoufia - EL GANTOUR
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-b3ac91/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-b3ac91/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -625,7 +625,7 @@
 🏛️ Province Tiznit - TIZNIT
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-sante-de-premier-grad/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-sante-de-premier-grad/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -637,7 +637,7 @@
 🏛️ Province Berrechid - SIDI RAHAL CHATAI
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-08 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-sante-de-premier-grad-890005/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-sante-de-premier-grad-890005/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -649,7 +649,7 @@
 🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-09
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-formateur-en-tapisserie-fes-rh-213/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-formateur-en-tapisserie-fes-rh-213/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -660,7 +660,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-09
-🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-tapisserie/
+🔗 التفاصيل: https://wadifati.cv/concours/formateur-en-tapisserie/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3903
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -672,7 +672,7 @@
 🏛️ Nador West Med
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-10
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-cadre-marketing-et-commercial/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-cadre-marketing-et-commercial/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -684,7 +684,7 @@
 🏛️ Nador West Med
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-10
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-batiment-et-vrd/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-batiment-et-vrd/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -696,7 +696,7 @@
 🏛️ Centre Hospitalier HASSAN II
 📌 عدد المناصب: 69
 ⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-medecins-1er-grade-ingenieurs-1er-g/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-medecins-1er-grade-ingenieurs-1er-g/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -708,7 +708,7 @@
 🏛️ Province Tiznit - TASSRIRT
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-ffce50/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-ffce50/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -720,7 +720,7 @@
 🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
 ⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
 📝 تاريخ المباراة: 2027-01-24
-🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-administrateur-2eme-grad/
+🔗 التفاصيل: https://wadifati.cv/concours/concours-de-recrutement-session-du-24-01-2027-administrateur-2eme-grad/
 📄 المصدر الرسمي: https://gst-fm.ma/annonces/
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -732,7 +732,7 @@
 🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
 ⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
 📝 تاريخ المباراة: 2027-01-24
-🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-ingenieur-d-etat-1er-gra/
+🔗 التفاصيل: https://wadifati.cv/concours/concours-de-recrutement-session-du-24-01-2027-ingenieur-d-etat-1er-gra/
 📄 المصدر الرسمي: https://gst-fm.ma/annonces/
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -744,7 +744,7 @@
 🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
 ⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
 📝 تاريخ المباراة: 2027-01-24
-🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-medecin-1er-grade/
+🔗 التفاصيل: https://wadifati.cv/concours/concours-de-recrutement-session-du-24-01-2027-medecin-1er-grade/
 📄 المصدر الرسمي: https://gst-fm.ma/annonces/
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -756,7 +756,7 @@
 🏛️ المجموعة الصحية الترابية فاس-مكناس (GST)
 ⏳ آخر أجل للترشيح: 2027-01-11 — 16:30
 📝 تاريخ المباراة: 2027-01-24
-🔗 التفاصيل: https://wadifa.pages.dev/concours/concours-de-recrutement-session-du-24-01-2027-technicien-3eme-grade/
+🔗 التفاصيل: https://wadifati.cv/concours/concours-de-recrutement-session-du-24-01-2027-technicien-3eme-grade/
 📄 المصدر الرسمي: https://gst-fm.ma/annonces/
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -768,7 +768,7 @@
 🏛️ Université Ibn Tofail - Kénitra
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-12
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-fd7f36/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-fd7f36/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -780,7 +780,7 @@
 🏛️ Université Mohammed V
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-12
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitres-de-conferences-a-um5-busine/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitres-de-conferences-a-um5-busine/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -792,7 +792,7 @@
 🏛️ Université Ibn Tofail - Kénitra
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-12
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-grade-a-echel-3c6a51/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-grade-a-echel-3c6a51/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -804,7 +804,7 @@
 🏛️ Université Ibn Tofail - Kénitra
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-12
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-f6b342/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-f6b342/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -816,7 +816,7 @@
 🏛️ Université Mohammed V
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-12
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateurs-2-et-ingenieur-1-a/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateurs-2-et-ingenieur-1-a/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -828,7 +828,7 @@
 🏛️ Société de développement local Grand Agadir pour la Mobilité et les Déplacement Urbains
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-12
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-comptable/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-comptable/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -839,7 +839,7 @@
 
 🏛️ الشركة الوطنية للطرق السيارة بالمغرب (ADM)
 ⏳ آخر أجل للترشيح: 2027-01-12
-🔗 التفاصيل: https://wadifa.pages.dev/concours/cadre-charge-du-developpement-durable-et-rse/
+🔗 التفاصيل: https://wadifati.cv/concours/cadre-charge-du-developpement-durable-et-rse/
 📄 المصدر الرسمي: https://adm.etalent.ma/offre/85
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -851,7 +851,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -863,7 +863,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au-c88d99/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au-c88d99/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -875,7 +875,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au-e52c6a/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au-e52c6a/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -887,7 +887,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au-4d688e/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-de-deuxieme-grade-au-4d688e/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -899,7 +899,7 @@
 🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
 📌 عدد المناصب: 5
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-cadre-juriste-rh-218-2026/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-cadre-juriste-rh-218-2026/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -911,7 +911,7 @@
 🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
 📌 عدد المناصب: 28
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-formateur-en-gestion-comptabilite-e/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-formateur-en-gestion-comptabilite-e/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -923,7 +923,7 @@
 🏛️ Université Ibn Zohr - Agadir
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-la-enta-laay/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-la-enta-laay/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -935,7 +935,7 @@
 🏛️ Université Ibn Zohr - Agadir
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-lencg-dakhla/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-lencg-dakhla/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -947,7 +947,7 @@
 🏛️ Université Ibn Zohr - Agadir
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-lest-laayoun/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conference-a-lest-laayoun/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -959,7 +959,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-9bec25/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-9bec25/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -971,7 +971,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-63a3e2/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-63a3e2/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -983,7 +983,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-929db0/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de-929db0/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -995,7 +995,7 @@
 🏛️ Université Mohammed Premier - Oujda
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-au-profit-de/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1007,7 +1007,7 @@
 🏛️ Université Ibn Zohr - Agadir
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-a-la-fst-guel/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-maitre-de-conferences-a-la-fst-guel/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1019,7 +1019,7 @@
 🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
 📌 عدد المناصب: 6
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-secretaire-de-direction-rh-215-2026/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-secretaire-de-direction-rh-215-2026/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1030,7 +1030,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/cadre-juriste/
+🔗 التفاصيل: https://wadifati.cv/concours/cadre-juriste/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3908
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1041,7 +1041,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/chef-du-service-communication-interne/
+🔗 التفاصيل: https://wadifati.cv/concours/chef-du-service-communication-interne/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3907
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1052,7 +1052,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/chef-du-service-logement-et-estivage/
+🔗 التفاصيل: https://wadifati.cv/concours/chef-du-service-logement-et-estivage/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3906
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1063,7 +1063,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/formateur-en-gestion-comptabilite-et-finances/
+🔗 التفاصيل: https://wadifati.cv/concours/formateur-en-gestion-comptabilite-et-finances/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3904
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1074,7 +1074,7 @@
 
 🏛️ مكتب التكوين المهني وإنعاش الشغل (OFPPT)
 ⏳ آخر أجل للترشيح: 2027-01-13
-🔗 التفاصيل: https://wadifa.pages.dev/concours/secretaire-de-direction/
+🔗 التفاصيل: https://wadifati.cv/concours/secretaire-de-direction/
 📄 المصدر الرسمي: https://recrutement.ofppt.ma/offre/3905
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1085,7 +1085,7 @@
 
 🏛️ وزارة الصناعة والتجارة
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/annonce-de-5-concours-de-recrutement-au-titre-de-lannee-2026/
+🔗 التفاصيل: https://wadifati.cv/concours/annonce-de-5-concours-de-recrutement-au-titre-de-lannee-2026/
 📄 المصدر الرسمي: https://www.mcinet.gov.ma/fr/emplois-et-candidatures-aux-postes-de-responsabilite
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1097,7 +1097,7 @@
 🏛️ Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/1dcfab5b-564e-4ba6-8287-727fcb94d329
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1109,7 +1109,7 @@
 🏛️ Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique
 📌 عدد المناصب: 13
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/78c447e1-a454-4f78-acc2-4c008079948b
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1121,7 +1121,7 @@
 🏛️ Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/7616593d-3c5c-4fbb-89ae-8e4f4d862223
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1133,7 +1133,7 @@
 🏛️ Office du Développement de la Coopération
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-aa8320/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-aa8320/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1145,7 +1145,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 70
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-7c2cbc/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-7c2cbc/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1157,7 +1157,7 @@
 🏛️ Agence Urbaine de Berrechid Benslimane
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-architecte/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-architecte/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1169,7 +1169,7 @@
 🏛️ Agence urbaine d'El Kalaa des Sraghna
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11-5e999b/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-architecte-1er-grade-echelle-11-5e999b/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1181,7 +1181,7 @@
 🏛️ Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique
 📌 عدد المناصب: 13
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/e89fe865-5b15-4ed3-81b6-aa7abfc87841
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1193,7 +1193,7 @@
 🏛️ Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique
 📌 عدد المناصب: 5
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/65883f6a-4cb8-41bb-ab9a-81ce7863a7d0
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1205,7 +1205,7 @@
 🏛️ Province de Moulay Yacoub - MIKKES
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-6da2a8/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-6da2a8/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1217,7 +1217,7 @@
 🏛️ Université Sidi Mohamed Ben Abdellah -Fès-
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-842f1c/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-842f1c/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1229,7 +1229,7 @@
 🏛️ Province de Moulay Yacoub - MIKKES
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-5b1604/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-5b1604/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1241,7 +1241,7 @@
 🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-ee0e95/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-ee0e95/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1253,7 +1253,7 @@
 🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-32fb5a/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-32fb5a/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1265,7 +1265,7 @@
 🏛️ Préfecture m'diq fnideq - MARTIL
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1277,7 +1277,7 @@
 🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-eb9995/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-eb9995/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1289,7 +1289,7 @@
 🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-7128ea/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-7128ea/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1301,7 +1301,7 @@
 🏛️ Préfecture m'diq fnideq - MARTIL
 📌 عدد المناصب: 5
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-a61f8d/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-a61f8d/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1313,7 +1313,7 @@
 🏛️ Préfecture m'diq fnideq - FNIDQ
 📌 عدد المناصب: 15
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-d24410/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-d24410/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1325,7 +1325,7 @@
 🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-472841/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-472841/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1337,7 +1337,7 @@
 🏛️ Agence Marocaine des Médicaments et des Produits de Santé
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-14 — 18:00
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-charge-e-d-archivage/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-charge-e-d-archivage/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1349,7 +1349,7 @@
 🏛️ Agence urbaine de Meknès
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-15
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-specialise-en-gestion-de/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-specialise-en-gestion-de/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1361,7 +1361,7 @@
 🏛️ Agence Urbaine d'Al Hoceima
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe-ou-in/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe-ou-in/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1373,7 +1373,7 @@
 🏛️ Province d'El Hajeb - RAS IJERRI
 📌 عدد المناصب: 3
 ⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-cc3ed2/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-cc3ed2/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1385,7 +1385,7 @@
 🏛️ Province Tiznit - TARSOUAT
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-be2c06/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-be2c06/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1397,7 +1397,7 @@
 🏛️ Province d'El Hajeb - RAS IJERRI
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-4380c9/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-4380c9/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1409,7 +1409,7 @@
 🏛️ Institut Royal de la Culture Amazighe (IRCAM)
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-18 — 15:00
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-294fec/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-294fec/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1421,7 +1421,7 @@
 🏛️ Agence du Bassin Hydraulique de Souss Massa
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-46a76b/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-46a76b/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1433,7 +1433,7 @@
 🏛️ Agence du Bassin Hydraulique de Souss Massa
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-a2884d/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-a2884d/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1445,7 +1445,7 @@
 🏛️ Agence urbaine de Laâyoune
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-cadre-en-developpement-informatique/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-cadre-en-developpement-informatique/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1457,7 +1457,7 @@
 🏛️ Fondation Mohammed VI de Promotion des Œuvres Sociales de l'Éducation-Formation
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-charge-des-achats-junior/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-charge-des-achats-junior/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1469,7 +1469,7 @@
 🏛️ Fondation Mohammed VI de Promotion des Œuvres Sociales de l'Éducation-Formation
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-charge-des-achats-senior/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-charge-des-achats-senior/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1481,7 +1481,7 @@
 🏛️ Fondation Mohammed VI de Promotion des Œuvres Sociales de l´Éducation-Formation
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-chef-de-projets-fluides/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-chef-de-projets-fluides/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1493,7 +1493,7 @@
 🏛️ Fondation Mohammed VI de Promotion des Œuvres Sociales de l´Éducation-Formation
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-chef-de-projets-travaux/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-chef-de-projets-travaux/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1505,7 +1505,7 @@
 🏛️ Province d'El Jadida - OULAD HAMDANE
 📌 عدد المناصب: 4
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c21422/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-c21422/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1517,7 +1517,7 @@
 🏛️ Province Ouarzazate - OUISSELSATE
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-bfde64/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-bfde64/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1529,7 +1529,7 @@
 🏛️ Province de Chichaoua - IROHALEN
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-95524c/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-95524c/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1541,7 +1541,7 @@
 🏛️ Agence du Bassin Hydraulique de Souss Massa
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-4ce380/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-4ce380/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1553,7 +1553,7 @@
 🏛️ Province Ouarzazate - OUISSELSATE
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-3d7b42/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-3d7b42/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1565,7 +1565,7 @@
 🏛️ Autorité de Contrôle des Assurances et de la Prévoyance Sociale
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-23
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-controleur-de-gestion-confirme-h-f/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-controleur-de-gestion-confirme-h-f/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1577,7 +1577,7 @@
 🏛️ Autorité de Contrôle des Assurances et de la Prévoyance Sociale
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-28
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-controleur-senior-du-reseau-de-dist/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-controleur-senior-du-reseau-de-dist/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1589,7 +1589,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 160
 ⏳ آخر أجل للترشيح: 2027-01-28 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-8e91f3/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-8e91f3/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1601,7 +1601,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 120
 ⏳ آخر أجل للترشيح: 2027-01-28 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-37d550/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-37d550/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1613,7 +1613,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 120
 ⏳ آخر أجل للترشيح: 2027-02-19 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-d6f569/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-d6f569/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1625,7 +1625,7 @@
 🏛️ Ministère de la Santé et de la Protection sociale
 📌 عدد المناصب: 70
 ⏳ آخر أجل للترشيح: 2027-03-12 — 16:30
-🔗 التفاصيل: https://wadifa.pages.dev/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8/
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours/details/b174cced-d777-4d29-9597-fd23a4714360
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc

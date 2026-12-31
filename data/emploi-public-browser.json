@@ -1,10 +1,20 @@
 {
-  "fetched_at": "2026-12-31T07:06:31Z",
+  "fetched_at": "2026-12-31T12:57:30Z",
   "pages_per_category": 3,
   "source": "https://www.emploi-public.ma/fr/concours-liste",
   "rejected_pages": [],
   "detail_url_policy": "Only verified_detail_url items publish their detail link; others publish the official category list URL with a source note.",
   "items": [
+    {
+      "category": "service_etat",
+      "title": "Avis de concours de recrutement de Adjoint administratif 2ème grade",
+      "institution": "Ministère de l’Economie, des Finances et de la Performance publique",
+      "posts": 100,
+      "deadline_text": "14 Janvier 2027 - 16:30",
+      "code": "45477/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/d2827348-1b0e-40f8-8434-9713cc26c82b",
+      "verified_detail_url": false
+    },
     {
       "category": "service_etat",
       "title": "Avis de concours de recrutement de Médecins premier grade - Echelle 11",
@@ -263,16 +273,6 @@
       "deadline_text": "28 Décembre 2026 - 16:00",
       "code": "45273/26",
       "url": "https://www.emploi-public.ma/fr/concours/details/02708edf-6fe7-44c6-b172-f767b9e11e88",
-      "verified_detail_url": false
-    },
-    {
-      "category": "service_etat",
-      "title": "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un Médecins premier grade - Echelle 11",
-      "institution": "Ministère de la Santé et de la Protection sociale",
-      "posts": 8,
-      "deadline_text": "24 Décembre 2026 - 16:30",
-      "code": "45252/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/54503bff-579b-45fe-84d0-08d834f28c23",
       "verified_detail_url": false
     },
     {
@@ -547,6 +547,246 @@
     },
     {
       "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Université Ibn Tofail - Kénitra",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45499/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/a310805a-5918-4c2b-9fcf-37208f58a2f4",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Ingénieur d’Etat 1er grade à la Présidence de l’Université Ibnou Zohr spécialité Génie civil",
+      "institution": "Université Ibn Zohr - Agadir",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45498/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c1b7bcba-f0a1-4376-aa4a-543e9fc55f76",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur 3ème grade - Echelle 10",
+      "institution": "Université Ibn Tofail - Kénitra",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45497/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/d01bda62-5528-453c-98bc-bf0cbc689211",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
+      "institution": "Université Ibn Tofail - Kénitra",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45496/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/45f04b87-efc8-468f-975c-ba92bf8b4686",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférence a la FSJP Alhoceima Session 22 Janvier 2027",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45495/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/77397817-2e43-4393-9688-6b2d4c3fb737",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférence a la FSJP Alhoceima Session 22 Janvier 2027",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45494/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/bf5398f3-216a-441e-911a-29780ba0a366",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de conférence a EST Alhoceima Spécialité Physique Informatique Session 22 Janvier 2027",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45493/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4f4e3332-6fc1-4334-a19d-7d77c319f2b5",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de Conférence à FSJP Ksar Kebir Session 22 Janvier 2027",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45492/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/36784eec-3917-4f7d-806a-606fd8081f9b",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maitre de Conférence à ENS Tétouan Session 22 Janvier 2024",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45491/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/963064ba-495d-412d-b4bf-2decacde30a1",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Chef de la Divison achat et Moyen Généraux",
+      "institution": "Office National des Hydrocarbures et des Mines",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45490/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c0f4a52a-b916-4b43-987d-ada64861ad39",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien 3éme Grade",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 2,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45489/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/33051143-3eb4-4ac8-8715-b556ae47ce88",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur 3éme grade",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45488/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/28976bb1-7af3-43d7-b14f-c2924e706706",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Administrateur 2éme grade",
+      "institution": "Université Abdelmalek Essaâdi - Tétouan",
+      "posts": 2,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45487/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/bb5360db-bba9-4a75-a6e1-fb171c2eed11",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Agence du Bassin Hydraulique de Tanssift à Marrakech",
+      "posts": 1,
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "code": "45486/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/24feccb6-c456-40b5-850b-f56f77ae59fb",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Juriste",
+      "institution": "Office National des Hydrocarbures et des Mines",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45485/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4685e32b-ae09-4685-be68-e05ce1ae400c",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Expert en évaluation et en développement de projet miniers ( rang directeur)",
+      "institution": "Office National des Hydrocarbures et des Mines",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45484/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/4cca5716-c2e0-48ae-abbd-94be0d47efd6",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Agence du Bassin Hydraulique de Tanssift à Marrakech",
+      "posts": 1,
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "code": "45483/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/81a13790-e906-4eb4-b1af-974621615b5f",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
+      "institution": "Agence du Bassin Hydraulique de Tanssift à Marrakech",
+      "posts": 1,
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "code": "45482/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/b0d48759-7a64-4514-b1c1-00f005f71cea",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Université Cadi Ayyad",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45481/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/13ac9a9f-5ea6-423c-91fa-f7a03728ee1a",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Maître de conférences grade A - Echelle 11",
+      "institution": "Université Cadi Ayyad",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45480/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/a6293438-61d3-4111-b846-af3278026c61",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de maitres de conférences",
+      "institution": "Université Mohammed V",
+      "posts": 2,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45479/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/72c020fc-24bb-430e-a959-e328c6133b21",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de administrateurs et techniciens",
+      "institution": "Université Mohammed V",
+      "posts": 4,
+      "deadline_text": "15 Janvier 2027",
+      "code": "45478/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/f133420f-11cb-4eb5-b34b-09b4492f023b",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Project Management Officer",
+      "institution": "Autorité de Contrôle des Assurances et de la Prévoyance Sociale",
+      "posts": 1,
+      "deadline_text": "31 Janvier 2027",
+      "code": "45476/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/ac731591-4d77-4af5-8709-47ad7008d929",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Ingénieur Infra et Sécurité SI",
+      "institution": "Autorité de Contrôle des Assurances et de la Prévoyance Sociale",
+      "posts": 1,
+      "deadline_text": "31 Janvier 2027",
+      "code": "45475/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/58c2a6d7-f4ff-4039-bf28-07ba7ab94ee5",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
       "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
       "institution": "Agence du Bassin Hydraulique du Loukkos",
       "posts": 3,
@@ -573,246 +813,6 @@
       "deadline_text": "15 Janvier 2027",
       "code": "45472/26",
       "url": "https://www.emploi-public.ma/fr/concours/details/01ecd8ea-d641-43f6-bc1f-c6d79aea3c29",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Formateur en tissage traditionnel - Errachidia (RH 221/2026)",
-      "institution": "Office de la Formation Professionnelle et de la Promotion du Travail",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45471/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/62b6d668-d93a-4b1d-9ed7-ff84dfd557fb",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Formateur Ambulancier Brancardier - Fès (RH 220/2026)",
-      "institution": "Office de la Formation Professionnelle et de la Promotion du Travail",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45470/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/f3edef78-3375-4b95-8fe9-4e3cbdd3f6eb",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Cadre Supérieur en Informatique",
-      "institution": "Société Nationales des Transports et de Logistique (SNTL)",
-      "posts": 3,
-      "deadline_text": "13 Janvier 2027 - 16:30",
-      "code": "45465/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/1933216d-3b30-4350-9857-9d91cf0d9cac",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien 3ème grade à la FSJP Tiznit spécialité Gestion des entreprises",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45463/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/66832101-d428-43b5-b187-9ede47d622e8",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien 3ème grade à la FMPL spécialité réseaux informatiques",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45461/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/c7ad3b6e-be12-459e-8220-c84712845cfe",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Cadre Supérieur Urbaniste",
-      "institution": "Agence urbaine de Ouarzazate-Zagora",
-      "posts": 1,
-      "deadline_text": "18 Janvier 2027 - 16:30",
-      "code": "45459/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/1890fd84-d3a6-476f-afa2-6cc42ab97ea0",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Ingénieur Géomètre Topographe",
-      "institution": "Agence urbaine de Ouarzazate-Zagora",
-      "posts": 1,
-      "deadline_text": "18 Janvier 2027 - 16:30",
-      "code": "45458/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b8c044ca-20f8-4441-86a1-779c2bee98b5",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Architecte",
-      "institution": "Agence urbaine de Ouarzazate-Zagora",
-      "posts": 1,
-      "deadline_text": "18 Janvier 2027 - 16:30",
-      "code": "45457/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/71298140-d8e9-4864-8b96-fc1940d85e04",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Agents de maîtrise",
-      "institution": "Atlas Multiservices",
-      "posts": 30,
-      "deadline_text": "13 Janvier 2027 - 23:55",
-      "code": "45456/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/04b2b48d-aa2f-4515-a7f4-609db1cf7c9b",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
-      "institution": "Agence du Bassin Hydraulique de Bouregreg et de la Chaouia",
-      "posts": 2,
-      "deadline_text": "15 Janvier 2027 - 16:30",
-      "code": "45455/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/271fd01a-1ca0-40c1-9fc6-0a59c4e4ed04",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Agent chargé des appels d'offres et marchés",
-      "institution": "Tanger Région Sport",
-      "posts": 1,
-      "deadline_text": "20 Janvier 2027 - 16:30",
-      "code": "45453/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/85e0a187-93ab-49a5-8204-4513d4084222",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Gestionnaire ALM",
-      "institution": "Caisse de Dépôt et de Gestion",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45451/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b1b56cae-c9bd-48c0-b410-8795c8f219a1",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Chef de pôle gestion et commerce - Errachidia (RH 219/2026)",
-      "institution": "Office de la Formation Professionnelle et de la Promotion du Travail",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45449/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/be20c568-286c-4b89-b519-f9f519b6379f",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Cadre en développement Informatique",
-      "institution": "Agence urbaine de Laâyoune",
-      "posts": 1,
-      "deadline_text": "22 Janvier 2027 - 16:30",
-      "code": "45448/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/b7d0b745-9a40-43ef-a5ee-512cff821c11",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45447/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/8a76e2e0-45fb-44ee-80d5-ce318f49b51d",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45446/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/1c568798-c6bb-4047-b35e-0c506607e6a7",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45445/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/ec65da8c-01d0-452c-85f1-17d406db6d3b",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 1,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45444/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/dccbf900-d9d2-4faa-b984-9644fd6ddd91",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 2,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45443/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/c5c414a1-8780-48c8-8cf0-2139bb378054",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Adjoint technique 2ème grade",
-      "institution": "Agence du Bassin Hydraulique de l'Oum Er-Rbia",
-      "posts": 2,
-      "deadline_text": "14 Janvier 2027 - 16:30",
-      "code": "45442/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/70d985cc-9e39-47c2-bcd9-b51e57c31137",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien Spécialisé en Gestion des Entreprises",
-      "institution": "Agence urbaine de Meknès",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45441/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/25ccfca4-2e54-4091-a439-d173ff8b8580",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maître de conférences à la FST Guelmim spécialité CHIMIE PHYSIQUE",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45440/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/a171ec86-9427-4e14-a27f-4b5b654597b1",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférence à l’EST Laâyoune spécialité Informatique",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45439/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/887576ac-e327-49a9-b86c-19e757458678",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de conférence à la ENTA Laâyoune spécialité CHIMIE PHYSIQUE",
-      "institution": "Université Ibn Zohr - Agadir",
-      "posts": 1,
-      "deadline_text": "13 Janvier 2027",
-      "code": "45438/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/f90860e2-6a42-4f1b-9ae6-c2f788fb772a",
       "verified_detail_url": false
     }
   ]

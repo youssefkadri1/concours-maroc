@@ -1272,6 +1272,18 @@
 
 ---
 
+## Avis de concours de recrutement de Professeur de l'enseignement secondaire qualifié 1er grade - Echelle 11
+
+🏛️ Ministère de l’Education Nationale, du Préscolaire, de la Formation professionnelle et de la Qualification - Département de l’Education nationale
+📌 عدد المناصب: 6000
+⏳ آخر أجل للترشيح: 2027-01-14
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-professeur-de-l-enseignement-second/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Adjoint administratif 2ème grade
 
 🏛️ Ministère de l’Economie, des Finances et de la Performance publique
@@ -1332,6 +1344,18 @@
 
 ---
 
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Ministère de l’intérieur
+📌 عدد المناصب: 40
+⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-452f01/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
 
 🏛️ Agence du Bassin Hydraulique de l'Oum Er-Rbia
@@ -1339,6 +1363,18 @@
 ⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-7128ea/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
+
+🏛️ Ministère de l’intérieur
+📌 عدد المناصب: 120
+⏳ آخر أجل للترشيح: 2027-01-14 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-652259/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 
@@ -1434,6 +1470,18 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-15
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-echelle-1-e1c40d/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Administrateur 3ème grade à la Présidence de l’Université Ibnou Zohr spécialité Sciences économiques et gestion
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-3eme-grade-a-la-pres/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1596,6 +1644,18 @@
 
 ---
 
+## Avis de concours de recrutement de Technicien 3ème grade à FSHS Es-smara spécialité Gestion des entreprises
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-3eme-grade-a-fshs-es-sma/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Technicien 3ème grade à la FMPL spécialité réseaux informatique
 
 🏛️ Université Ibn Zohr - Agadir
@@ -1626,6 +1686,18 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-15
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-3eme-grade-a-la-fsjp-tiz/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien 3ème grade à la Présidence de l’Université Ibnou Zohr spécialité Gestion des entreprises
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-3eme-grade-a-la-presiden/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1832,6 +1904,18 @@
 
 ---
 
+## Avis de concours de recrutement de Adjoint technique 2ème grade
+
+🏛️ Agence du Bassin Hydraulique du Guir-Ziz-Rhéris Errachidia
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-18 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-adjoint-technique-2eme-grade-2cf997/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Architecte
 
 🏛️ Agence urbaine de Ouarzazate-Zagora
@@ -1862,6 +1946,18 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-18 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique du Guir-Ziz-Rhéris Errachidia
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-18 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-e5ec6f/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1922,6 +2018,18 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-46a76b/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique de Sakia El Hamra et Oued Eddahab
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-f1a4d0/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -2012,6 +2120,18 @@
 
 ---
 
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique de Sakia El Hamra et Oued Eddahab
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-3d8625/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
 
 🏛️ Province d'El Jadida - OULAD HAMDANE
@@ -2066,6 +2186,18 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-111307/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
+
+🏛️ Agence du Bassin Hydraulique de Sakia El Hamra et Oued Eddahab
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-22 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-958c44/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -2132,6 +2264,42 @@
 
 ---
 
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique du Sebou
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-29 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-332bb8/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
+
+🏛️ Agence du Bassin Hydraulique du Sebou
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-29 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-9bf1fa/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8
+
+🏛️ Agence du Bassin Hydraulique du Sebou
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-29 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-4eme-grade-echelle-8-f52a3b/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Ingénieur Infra et Sécurité SI
 
 🏛️ Autorité de Contrôle des Assurances et de la Prévoyance Sociale
@@ -2150,6 +2318,90 @@
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-31
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-project-management-officer/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Administrateur Systèmes et Réseaux (H/F)
+
+🏛️ Tanger Région Sport
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-02-01
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-systemes-et-reseaux/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Administrateur 2ème Grade - Management et Gestion des Projets
+
+🏛️ Agence Marocaine des Médicaments et des Produits de Santé
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-02-03 — 18:00
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-managemen/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Pharmacien 1er Grade
+
+🏛️ Agence Marocaine des Médicaments et des Produits de Santé
+📌 عدد المناصب: 5
+⏳ آخر أجل للترشيح: 2027-02-03 — 18:00
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-pharmacien-1er-grade/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de Santé 1er Grade
+
+🏛️ Agence Marocaine des Médicaments et des Produits de Santé
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-02-03 — 18:00
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-sante-1er-grade/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Administrateur 2ème grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique de la Moulouya
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-02-08 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-c72ba1/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique de la Moulouya
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-02-08 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-da9acf/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
+
+🏛️ Agence du Bassin Hydraulique de la Moulouya
+📌 عدد المناصب: 3
+⏳ آخر أجل للترشيح: 2027-02-08 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-df20a7/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc

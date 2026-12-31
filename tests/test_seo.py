@@ -44,3 +44,23 @@ class SeoTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PreparationTest(unittest.TestCase):
+    def test_preparation_section_sector_links(self):
+        arch = [{"sector": "sante", "year": 2024, "title": "مباراة صحة سابقة",
+                 "source_url": "https://example.ma/past"}]
+        html = gp.render_page(JOB, [JOB], today="2026-12-30", archive_entries=arch)
+        self.assertIn("التحضير لهذه المباراة", html)
+        self.assertIn("/academy/sante/", html)
+        self.assertIn("/guides/sante/", html)
+        self.assertIn("مباراة صحة سابقة", html)
+        self.assertIn("/preparation/", html)
+
+    def test_preparation_honest_fallback_without_sector_qcm(self):
+        job = dict(JOB, slug="prof-univ", title="Maître de conférences",
+                   organization="Université Ibn Zohr")
+        html = gp.render_page(job, [job], today="2026-12-30", archive_entries=[])
+        self.assertIn("لا يوجد بعد قسم QCM خاص", html)
+        self.assertIn("/academy/", html)
+        self.assertIn("/guides/education/", html)

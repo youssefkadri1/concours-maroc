@@ -32,7 +32,7 @@ STATIC_PATHS = ["/", "/about/", "/privacy/", "/terms/", "/contact/",
                 "/guides/education/", "/guides/sante/", "/guides/justice/",
                 "/guides/securite-defense/", "/guides/finances-douane/",
                 "/guides/collectivites/", "/guides/administrateurs/",
-                "/guides/techniciens/", "/archive/"]
+                "/guides/techniciens/", "/archive/", "/preparation/"]
 FAVORITES_KEY = "cm_favorites"  # localStorage key, shared with front-end
 
 STATUS_LABELS = {
@@ -86,6 +86,97 @@ LANDINGS = [
      "match": ["administrateur", "متصرف"],
      "guide": "/guides/administrateurs/", "guide_label": "دليل مباريات المتصرفين"},
 ]
+
+# --- Per-concours preparation mapping -------------------------------------
+# Each sector: keywords matched (lowercase) in title+organization+category,
+# the sector guide, the sector QCM section when one exists (None = honest
+# fallback to the general academy), the archive sector key in
+# public/data-archive.json, and the real QCM count of that section.
+SECTORS = [
+    {"key": "sante", "label": "الصحة", "guide": "/guides/sante/",
+     "academy": "/academy/sante/", "academy_label": "اختبارات QCM الصحة (200 سؤال بإجابات مستدلة)",
+     "archive": "sante",
+     "match": ["santé", "sante", "الصحة", "infirmier", "médecin", "medecin",
+               "pharmacien", "chirurgien", "hospitalier", "ممرض", "طبيب"]},
+    {"key": "justice", "label": "العدل", "guide": "/guides/justice/",
+     "academy": "/academy/justice/", "academy_label": "اختبارات QCM العدل (64 سؤالاً بإجابات مستدلة)",
+     "archive": "justice",
+     "match": ["justice", "العدل", "قضائي", "judiciaire", "greffe", "كتابة الضبط", "pénitentiaire", "السجون"]},
+    {"key": "finances", "label": "الاقتصاد والمالية والجمارك", "guide": "/guides/finances-douane/",
+     "academy": "/academy/mef/", "academy_label": "اختبارات QCM المالية والجمارك (64 سؤالاً بإجابات مستدلة)",
+     "archive": "finances",
+     "match": ["finances", "المالية", "douane", "الجمارك", "trésorerie",
+               "bank al-maghrib", "بنك المغرب", "impôts", "الضرائب", "inspecteur des finances"]},
+    {"key": "education", "label": "التعليم والتكوين", "guide": "/guides/education/",
+     "academy": None, "academy_label": None, "archive": "education",
+     "match": ["université", "universite", "الجامعة", "enseignement", "ofppt",
+               "formation professionnelle", "maître de conférences",
+               "maitre de conferences", "أستاذ", "التعليم", "formateur"]},
+    {"key": "securite", "label": "الأمن والدفاع", "guide": "/guides/securite-defense/",
+     "academy": None, "academy_label": None, "archive": "securite",
+     "match": ["police", "gendarmerie", "sûreté", "الأمن الوطني", "الدرك",
+               "protection civile", "الوقاية المدنية", "forces armées", "القوات المسلحة"]},
+    {"key": "collectivites", "label": "الداخلية والجماعات الترابية", "guide": "/guides/collectivites/",
+     "academy": "/academy/interieur/", "academy_label": "اختبارات QCM الداخلية والجماعات (64 سؤالاً بإجابات مستدلة)",
+     "archive": "collectivites",
+     "match": ["الجماعات الترابية", "province", "préfecture", "prefecture",
+               "commune", "région", "region", "الداخلية", "intérieur", "interieur"]},
+    {"key": "techniciens", "label": "التقنيون", "guide": "/guides/techniciens/",
+     "academy": None, "academy_label": None, "archive": "technique",
+     "match": ["technicien", "تقني", "adjoint technique", "ingénieur", "ingenieur", "architecte", "مهندس"]},
+    {"key": "administrateurs", "label": "المتصرفون", "guide": "/guides/administrateurs/",
+     "academy": None, "academy_label": None, "archive": "administration",
+     "match": ["administrateur", "متصرف", "cadre", "إطار"]},
+]
+GENERAL_SECTOR = {"key": "general", "label": "عام", "guide": "/guides/",
+                  "academy": None, "academy_label": None, "archive": None, "match": []}
+
+
+def detect_sector(job):
+    hay = " ".join(str(job.get(k) or "") for k in
+                   ("title", "organization", "category", "sector")).lower()
+    for sector in SECTORS:
+        if any(m in hay for m in sector["match"]):
+            return sector
+    return GENERAL_SECTOR
+
+
+def _prep_html(job, archive_entries):
+    """«التحضير لهذه المباراة»: honest links to what really exists."""
+    sector = detect_sector(job)
+    items = []
+    if sector["key"] != "general":
+        items.append(f'<li><a href="{sector["guide"]}">دليل التحضير لقطاع {esc(sector["label"])}</a>'
+                     " — نظام المباراة، طبيعة الأسئلة، مواضيع سابقة وخطة مراجعة</li>")
+    if sector["academy"]:
+        items.append(f'<li><a href="{sector["academy"]}">{esc(sector["academy_label"])}</a>'
+                     " + أسئلة شفوية ومواضيع إنشائية مقترحة</li>")
+    else:
+        if sector["key"] != "general":
+            items.append(f"<li>لا يوجد بعد قسم QCM خاص بقطاع {esc(sector['label'])}؛ "
+                         "الأقرب المتاح هو الأكاديمية العامة أسفله مع دليل القطاع أعلاه.</li>")
+        items.append('<li><a href="/academy/">الأكاديمية العامة</a> — 50 سؤال QCM أصلياً '
+                     "مع التصحيح والشرح (منطق، فرنسية، ثقافة عامة، معلوميات، ثقافة إدارية)</li>")
+    past = [e for e in (archive_entries or [])
+            if sector["archive"] and e.get("sector") == sector["archive"]][:3]
+    if past:
+        lis = "".join(
+            f'<li>{esc(e.get("year") or "")} — {esc(e.get("title") or "")} '
+            f'(<a href="{esc(e.get("source_url") or "/archive/")}" rel="noopener" '
+            f'target="_blank">المصدر</a>)</li>' for e in past)
+        items.append(f"<li>مباريات سابقة موثقة في نفس القطاع من "
+                     f'<a href="/archive/">الأرشيف</a>:<ul>{lis}</ul></li>')
+    elif sector["key"] != "general":
+        items.append('<li>لا مباراة سابقة موثقة لهذا القطاع في <a href="/archive/">الأرشيف</a> بعد.</li>')
+    items.append('<li><a href="/preparation/">صفحة التحضير المجمعة</a> — كل القطاعات ومسار مراجعة 30 يوماً · '
+                 '<a href="/calendar/">رزنامة المباريات التقريبية</a></li>')
+    items.append('<li>أدوات الترشيح: <a href="/tools/#cvCard">منشئ السيرة الذاتية</a> · '
+                 '<a href="/tools/#letterCard">رسالة التحفيز وطلب الترشيح</a> · '
+                 '<a href="/tools/#docsCard">لائحة الوثائق</a></li>')
+    return ('<section><h2>🎓 التحضير لهذه المباراة</h2><ul>'
+            + "\n".join(items) + "</ul>"
+            "<p><small>أسئلة QCM تدريبية أصلية وليست أسئلة رسمية من المباراة؛ "
+            "المرجع النهائي هو إعلان المباراة الرسمي.</small></p></section>")
 
 
 def esc(value):
@@ -174,7 +265,7 @@ def _jobposting_ld(job, canonical, today):
     return data
 
 
-def render_page(job, all_jobs, today=None):
+def render_page(job, all_jobs, today=None, archive_entries=None):
     today = today or date.today().isoformat()
     slug = job["slug"]
     canonical = f"{BASE_URL}/concours/{slug}/"
@@ -293,6 +384,7 @@ th{{width:34%;background:#eef4f1}}
 <a href="https://www.facebook.com/sharer/sharer.php?u={share_url}" rel="noopener" target="_blank">Facebook</a>
 </p>
 {similar_html}
+{_prep_html(job, archive_entries)}
 <nav aria-label="أقسام المباريات"><h2>تصفح المباريات حسب القطاع</h2><p>
 <a href="/concours-maroc-2027/">كل المباريات المفتوحة</a> ·
 <a href="/concours-sante/">الصحة</a> · <a href="/concours-education/">التعليم</a> ·
@@ -473,6 +565,13 @@ def generate(jobs_path, out_dir, today=None):
     except (OSError, ValueError):
         doc = {"jobs": []}
     jobs = [j for j in doc.get("jobs", []) if j.get("slug") and _SLUG_RE.match(j["slug"])]
+    archive_entries = []
+    try:
+        archive_doc = json.loads(
+            (out_dir / "data-archive.json").read_text(encoding="utf-8"))
+        archive_entries = archive_doc.get("entries", [])
+    except (OSError, ValueError):
+        archive_entries = []
     out_dir.mkdir(parents=True, exist_ok=True)
     concours_dir = out_dir / "concours"
     wanted = {j["slug"] for j in jobs}
@@ -481,7 +580,7 @@ def generate(jobs_path, out_dir, today=None):
         page_dir = concours_dir / job["slug"]
         page_dir.mkdir(parents=True, exist_ok=True)
         (page_dir / "index.html").write_text(
-            render_page(job, jobs, today=today), encoding="utf-8")
+            render_page(job, jobs, today=today, archive_entries=archive_entries), encoding="utf-8")
 
     # Remove stale slug dirs — strictly inside <out>/concours/.
     removed = []

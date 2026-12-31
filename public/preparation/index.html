@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التحضير للمباريات — مراجعة وQCM واختبارات سابقة | Concours Maroc</title>
+<meta name="description" content="حضّر لمباراة التوظيف ديالك: أدلة قطاعية، اختبارات QCM أصلية بإجابات مستدلة (الصحة 200، المالية والداخلية والعدل 64 لكل قسم)، أرشيف المباريات السابقة ومسار مراجعة 30 يوماً.">
+<link rel="canonical" href="https://wadifati.cv/preparation/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="التحضير للمباريات — مراجعة وQCM واختبارات سابقة">
+<meta property="og:description" content="أدلة قطاعية واختبارات QCM أصلية وأرشيف مباريات سابقة ومسار مراجعة 30 يوماً، لكل قطاع.">
+<meta property="og:url" content="https://wadifati.cv/preparation/">
+<meta property="og:site_name" content="Concours Maroc">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:image" content="https://wadifati.cv/assets/img/og-cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/academy-tools.css">
+<script>
+try{var t=localStorage.getItem("cm_theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}
+</script>
+<style>
+.prep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:20px 0}
+.prep-card{border:1px solid var(--border,#e0e8e3);border-radius:14px;padding:18px;background:var(--card,#fff)}
+.prep-card h3{margin:0 0 8px}.prep-card p{margin:6px 0;line-height:1.8}
+.prep-card .links a{margin-inline-end:12px;font-weight:700}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.filters input,.filters select{padding:10px 12px;border-radius:10px;border:1px solid #c9d6cf;font:inherit}
+.plan li{margin-bottom:10px;line-height:1.9}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img id="brandLogo" src="/assets/img/logo.svg" alt="" width="38" height="38">
+      <span>Concours Maroc<small>مباريات التوظيف بالمغرب</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="/">الرئيسية</a>
+      <a href="/#jobs">المباريات</a>
+      <a href="/preparation/" aria-current="page">التحضير</a>
+      <a href="/academy/">الأكاديمية</a>
+      <a href="/guides/">الأدلة</a>
+      <a href="/tools/">الأدوات</a>
+    </nav>
+    <button type="button" class="theme-btn" id="themeToggle" aria-label="تبديل الوضع الليلي">🌙 الوضع الليلي</button>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero">
+    <h1>🎓 التحضير للمباريات</h1>
+    <p>كل مباراة في الموقع عندها قسم تحضير خاص بها في صفحتها. هنا تلقى كل القطاعات مجمعة: دليل القطاع، اختبارات QCM أصلية بإجابات مستدلة ومراجع، المباريات السابقة الموثقة، ومسار مراجعة 30 يوماً تقدر تكيّفو مع تاريخ مباراتك.</p>
+  </section>
+
+  <div class="note warn" role="note">
+    <strong>تنبيه صادق:</strong> أسئلة QCM تدريبية أصلية وليست أسئلة رسمية، ولا نعدك بالنجاح. نظام كل مباراة وشروطها يُؤخذ من إعلانها الرسمي. القطاعات بلا قسم QCM خاص مكتوب عليها ذلك صراحة.
+  </div>
+
+  <div class="filters" role="search">
+    <input id="q" type="search" placeholder="قلّب على قطاع أو درجة… مثال: صحة، تقني، متصرف" aria-label="بحث في أقسام التحضير" style="flex:1;min-width:220px">
+    <select id="grade" aria-label="التصفية حسب الدرجة">
+      <option value="">كل الدرجات</option>
+      <option value="administrateur">متصرفون</option>
+      <option value="technicien">تقنيون</option>
+      <option value="ingenieur">مهندسون وأطر عليا</option>
+      <option value="enseignant">أساتذة ومكونون</option>
+      <option value="sante">أطر الصحة</option>
+    </select>
+  </div>
+  <p id="count" aria-live="polite"></p>
+
+  <div class="prep-grid" id="grid">
+    <article class="prep-card" data-search="صحة طبيب ممرض تقني صحة متصرف sante" data-grades="sante administrateur technicien">
+      <h3>🏥 الصحة</h3>
+      <p><strong>200 سؤال QCM</strong> بإجابات مستدلة ومراجع قانونية + 32 سؤالاً شفوياً + مواضيع إنشائية ونظام المباراة الموثق.</p>
+      <p class="links"><a href="/academy/sante/">اختبارات الصحة</a><a href="/guides/sante/">الدليل</a><a href="/archive/">مباريات سابقة</a></p>
+    </article>
+    <article class="prep-card" data-search="مالية جمارك خزينة ضرائب متصرف مفتش finances douane" data-grades="administrateur technicien">
+      <h3>💰 الاقتصاد والمالية والجمارك</h3>
+      <p><strong>64 سؤال QCM</strong> بإجابات مستدلة + 20 سؤالاً شفوياً + مواضيع ونظام موثق.</p>
+      <p class="links"><a href="/academy/mef/">اختبارات المالية</a><a href="/guides/finances-douane/">الدليل</a><a href="/archive/">مباريات سابقة</a></p>
+    </article>
+    <article class="prep-card" data-search="داخلية جماعات ترابية جهات عمالات متصرف تقني محرر interieur collectivites" data-grades="administrateur technicien">
+      <h3>🏛️ الداخلية والجماعات الترابية</h3>
+      <p><strong>64 سؤال QCM</strong> بإجابات مستدلة + 20 سؤالاً شفوياً + مواضيع ونظام موثق.</p>
+      <p class="links"><a href="/academy/interieur/">اختبارات الداخلية</a><a href="/guides/collectivites/">الدليل</a><a href="/archive/">مباريات سابقة</a></p>
+    </article>
+    <article class="prep-card" data-search="عدل قضاء كتابة الضبط منتدب قضائي محرر justice" data-grades="administrateur technicien">
+      <h3>⚖️ العدل وكتابة الضبط</h3>
+      <p><strong>64 سؤال QCM</strong> بإجابات مستدلة + 20 سؤالاً شفوياً + مواضيع ونظام موثق.</p>
+      <p class="links"><a href="/academy/justice/">اختبارات العدل</a><a href="/guides/justice/">الدليل</a><a href="/archive/">مباريات سابقة</a></p>
+    </article>
+    <article class="prep-card" data-search="تعليم أستاذ جامعة تكوين مهني ofppt education enseignant" data-grades="enseignant administrateur">
+      <h3>🎒 التعليم والتكوين المهني</h3>
+      <p>دليل قطاعي وأرشيف مباريات سابقة. <strong>لا قسم QCM خاص بعد</strong> — استعمل الأكاديمية العامة مع الدليل.</p>
+      <p class="links"><a href="/guides/education/">الدليل</a><a href="/archive/">مباريات سابقة</a><a href="/academy/">الأكاديمية العامة</a></p>
+    </article>
+    <article class="prep-card" data-search="أمن شرطة درك وقاية مدنية قوات مسلحة securite police" data-grades="technicien">
+      <h3>🛡️ الأمن والدفاع</h3>
+      <p>دليل قطاعي وأرشيف مباريات سابقة. <strong>لا قسم QCM خاص بعد</strong> — استعمل الأكاديمية العامة مع الدليل.</p>
+      <p class="links"><a href="/guides/securite-defense/">الدليل</a><a href="/archive/">مباريات سابقة</a><a href="/academy/">الأكاديمية العامة</a></p>
+    </article>
+    <article class="prep-card" data-search="تقني درجة ثالثة رابعة سلم 9 8 technicien" data-grades="technicien">
+      <h3>🔧 التقنيون</h3>
+      <p>دليل مباريات التقنيين (الدرجتان الثالثة والرابعة) وأرشيف سابق. التخصص يُراجع من مراجع شهادتك؛ QCM العامة للثقافة والمنطق والفرنسية.</p>
+      <p class="links"><a href="/guides/techniciens/">الدليل</a><a href="/archive/">مباريات سابقة</a><a href="/academy/">الأكاديمية العامة</a></p>
+    </article>
+    <article class="prep-card" data-search="متصرف درجة ثانية ثالثة سلم 11 10 administrateur cadre" data-grades="administrateur ingenieur">
+      <h3>🗂️ المتصرفون والأطر</h3>
+      <p>دليل مباريات المتصرفين وأرشيف سابق، مع أقسام QCM القطاعية أعلاه حسب الوزارة أو المؤسسة المنظمة.</p>
+      <p class="links"><a href="/guides/administrateurs/">الدليل</a><a href="/archive/">مباريات سابقة</a><a href="/academy/">الأكاديمية العامة</a></p>
+    </article>
+    <article class="prep-card" data-search="عام منطق فرنسية ثقافة عامة معلوميات qcm" data-grades="administrateur technicien ingenieur enseignant sante">
+      <h3>📚 الأكاديمية العامة</h3>
+      <p><strong>50 سؤال QCM</strong> أصلياً: منطق ورياضيات، فرنسية، ثقافة عامة مغربية، معلوميات وثقافة إدارية — بتصحيح وشرح وتتبع تقدم.</p>
+      <p class="links"><a href="/academy/">ابدأ التدريب</a><a href="/calendar/">الرزنامة التقريبية</a><a href="/tools/">أدوات الترشيح</a></p>
+    </article>
+  </div>
+
+  <section>
+    <h2>🗓️ مسار مراجعة 30 يوماً (قابل للتكييف)</h2>
+    <p>عدّل الإيقاع حسب الأيام المتبقية لمباراتك: إن بقي أقل، ادمج الأسابيع؛ وإن بقي أكثر، كرر أسبوع التدريب المكثف.</p>
+    <ol class="plan">
+      <li><strong>الأيام 1–3 — فهم المباراة:</strong> اقرأ الإعلان الرسمي ودليل قطاعك: نظام الاختبارات، المعاملات، طبيعة الأسئلة ومواضيع الدورات السابقة من الأرشيف.</li>
+      <li><strong>الأيام 4–10 — الأساسيات:</strong> راجع محاور التخصص والثقافة العامة/القانونية للقطاع، مع 20 سؤال QCM يومياً وتصحيح الأخطاء في دفتر خاص.</li>
+      <li><strong>الأيام 11–20 — تدريب مكثف:</strong> اختبارات موقوتة بنفس مدة المباراة، مواضيع إنشائية بخطة مكتوبة، وإعادة أسئلة أخطائك حتى تثبت.</li>
+      <li><strong>الأيام 21–26 — محاكاة:</strong> امتحان تجريبي كامل كل يومين في ظروف حقيقية، وتحضير الشفوي: تقديم النفس، المؤسسة، ومستجدات القطاع.</li>
+      <li><strong>الأيام 27–29 — تثبيت خفيف:</strong> مراجعة الملخصات ودفتر الأخطاء فقط، تجهيز الوثائق والاستدعاء، وضبط النوم.</li>
+      <li><strong>اليوم 30 — يوم المباراة:</strong> وصول مبكر، وثائق الهوية والاستدعاء، وقراءة التعليمات بهدوء قبل البدء.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>أدوات تكمل التحضير</h2>
+    <p><a href="/tools/#cvCard">منشئ السيرة الذاتية</a> · <a href="/tools/#letterCard">رسالة التحفيز وطلب الترشيح</a> · <a href="/tools/#docsCard">لائحة الوثائق</a> · <a href="/#eligibility">شنو نقدر ندوز بالشهادة ديالي؟</a></p>
+    <p><small>منصة مستقلة غير تابعة لأي جهة حكومية؛ تحقق دائماً من الإعلان الرسمي قبل الترشيح.</small></p>
+  </section>
+</main>
+
+<script>
+(function(){
+var q=document.getElementById('q'), grade=document.getElementById('grade'),
+    cards=[].slice.call(document.querySelectorAll('.prep-card')),
+    count=document.getElementById('count');
+function norm(s){return (s||'').toLowerCase()
+  .replace(/[ً-ٰٟ]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');}
+function apply(){
+  var needle=norm(q.value.trim()), g=grade.value, shown=0;
+  cards.forEach(function(c){
+    var ok=(!needle||norm(c.dataset.search+' '+c.textContent).indexOf(needle)>=0)
+        &&(!g||(' '+c.dataset.grades+' ').indexOf(' '+g+' ')>=0);
+    c.style.display=ok?'':'none'; if(ok)shown++;
+  });
+  count.textContent=shown+' قسم تحضير';
+}
+q.addEventListener('input',apply); grade.addEventListener('change',apply); apply();
+var btn=document.getElementById('themeToggle');
+if(btn)btn.addEventListener('click',function(){
+  var next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;
+  try{localStorage.setItem('cm_theme',next);}catch(e){}
+});
+})();
+</script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e5f01bc3ddd4e7a96da1f060bf96a5f"}'></script>
+</body>
+</html>

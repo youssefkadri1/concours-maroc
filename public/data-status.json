@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:42:33Z",
+  "updated_at": "2026-12-31T09:39:04Z",
   "sources": {
     "emploi-public": {
       "enabled": false,
@@ -11,9 +11,9 @@
     },
     "justice-drh": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:42:33Z",
-      "last_success_at": "2026-12-30T18:26:48Z",
-      "last_error": "annonces p1: URLError: timed out",
+      "last_attempt_at": "2026-12-31T09:39:04Z",
+      "last_success_at": "2026-12-31T09:39:13Z",
+      "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
       "items_found": 19,
@@ -26,8 +26,8 @@
     },
     "anef": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:44:47Z",
-      "last_success_at": "2026-12-31T06:44:49Z",
+      "last_attempt_at": "2026-12-31T09:39:13Z",
+      "last_success_at": "2026-12-31T09:39:16Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -40,8 +40,8 @@
     },
     "ofppt": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:44:49Z",
-      "last_success_at": "2026-12-31T06:44:55Z",
+      "last_attempt_at": "2026-12-31T09:39:16Z",
+      "last_success_at": "2026-12-31T09:39:22Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 3,
@@ -54,8 +54,8 @@
     },
     "abhshod": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:44:55Z",
-      "last_success_at": "2026-12-31T06:44:58Z",
+      "last_attempt_at": "2026-12-31T09:39:22Z",
+      "last_success_at": "2026-12-31T09:39:26Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -69,8 +69,8 @@
     },
     "aukh": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:44:58Z",
-      "last_success_at": "2026-12-31T06:45:01Z",
+      "last_attempt_at": "2026-12-31T09:39:26Z",
+      "last_success_at": "2026-12-31T09:39:28Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -83,8 +83,8 @@
     },
     "anp": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:01Z",
-      "last_success_at": "2026-12-31T06:45:16Z",
+      "last_attempt_at": "2026-12-31T09:39:28Z",
+      "last_success_at": "2026-12-31T09:39:31Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -97,8 +97,8 @@
     },
     "adm": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:16Z",
-      "last_success_at": "2026-12-31T06:45:18Z",
+      "last_attempt_at": "2026-12-31T09:39:31Z",
+      "last_success_at": "2026-12-31T09:39:33Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -111,8 +111,8 @@
     },
     "abht": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:18Z",
-      "last_success_at": "2026-12-31T06:45:21Z",
+      "last_attempt_at": "2026-12-31T09:39:33Z",
+      "last_success_at": "2026-12-31T09:39:36Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -125,8 +125,8 @@
     },
     "auc": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:21Z",
-      "last_success_at": "2026-12-31T06:45:24Z",
+      "last_attempt_at": "2026-12-31T09:39:36Z",
+      "last_success_at": "2026-12-31T09:39:39Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -139,8 +139,8 @@
     },
     "ormva-haouz": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:24Z",
-      "last_success_at": "2026-12-31T06:45:27Z",
+      "last_attempt_at": "2026-12-31T09:39:39Z",
+      "last_success_at": "2026-12-31T09:39:42Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -153,8 +153,8 @@
     },
     "alomrane": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:27Z",
-      "last_success_at": "2026-12-31T06:45:29Z",
+      "last_attempt_at": "2026-12-31T09:39:42Z",
+      "last_success_at": "2026-12-31T09:39:44Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -168,8 +168,8 @@
     },
     "ammc": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:29Z",
-      "last_success_at": "2026-12-31T06:45:42Z",
+      "last_attempt_at": "2026-12-31T09:39:44Z",
+      "last_success_at": "2026-12-31T09:39:58Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 6,
@@ -183,8 +183,8 @@
     },
     "bam": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:45:42Z",
-      "last_success_at": "2026-12-31T06:46:13Z",
+      "last_attempt_at": "2026-12-31T09:39:58Z",
+      "last_success_at": "2026-12-31T09:40:29Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 3,
@@ -197,8 +197,8 @@
     },
     "gst-fm": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:46:13Z",
-      "last_success_at": "2026-12-31T06:46:18Z",
+      "last_attempt_at": "2026-12-31T09:40:29Z",
+      "last_success_at": "2026-12-31T09:40:33Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -212,8 +212,8 @@
     },
     "mcinet": {
       "enabled": true,
-      "last_attempt_at": "2026-12-31T06:46:18Z",
-      "last_success_at": "2026-12-31T06:46:23Z",
+      "last_attempt_at": "2026-12-31T09:40:33Z",
+      "last_success_at": "2026-12-31T09:40:38Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,

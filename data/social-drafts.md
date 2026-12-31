@@ -1164,6 +1164,18 @@
 
 ---
 
+## Avis de concours de recrutement de Cadre Supérieur en Informatique
+
+🏛️ Société Nationales des Transports et de Logistique (SNTL)
+📌 عدد المناصب: 3
+⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-cadre-superieur-en-informatique/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
 
 🏛️ Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion économique
@@ -1183,6 +1195,18 @@
 ⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-inspecteur-des-finances-echelle-11/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de TELECONSEILLER
+
+🏛️ Atlas On Line /groupe RAM
+📌 عدد المناصب: 30
+⏳ آخر أجل للترشيح: 2027-01-13 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-teleconseiller/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 
@@ -1356,12 +1380,72 @@
 
 ---
 
+## Avis de concours de recrutement de (Formateur en Tapis - Errachidia (RH 222/2026
+
+🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-formateur-en-tapis-errachidia-rh-22/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Chef de pôle gestion et commerce - Errachidia (RH 219/2026)
 
 🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
 📌 عدد المناصب: 1
 ⏳ آخر أجل للترشيح: 2027-01-15
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-chef-de-pole-gestion-et-commerce-er/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Formateur Ambulancier Brancardier - Fès (RH 220/2026)
+
+🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-formateur-ambulancier-brancardier-f/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Formateur en tissage traditionnel - Errachidia (RH 221/2026)
+
+🏛️ Office de la Formation Professionnelle et de la Promotion du Travail
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-formateur-en-tissage-traditionnel-e/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien 3ème grade à la FMPL spécialité réseaux informatique
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-3eme-grade-a-la-fmpl-spe/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien 3ème grade à la FSJP Tiznit spécialité Gestion des entreprises
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-3eme-grade-a-la-fsjp-tiz/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1442,6 +1526,18 @@
 📌 عدد المناصب: 2
 ⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-administrateur-2eme-grade-echelle-1-85ec1a/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11
+
+🏛️ Agence du Bassin Hydraulique du Loukkos
+📌 عدد المناصب: 3
+⏳ آخر أجل للترشيح: 2027-01-15 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-d-etat-1er-grade-echelle-a46281/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
@@ -1539,6 +1635,18 @@
 ⏳ آخر أجل للترشيح: 2027-01-20 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-agent-charge-des-appels-d-offres-et/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Médecins premier grade - Echelle 11
+
+🏛️ Ministère de la Santé et de la Protection sociale
+📌 عدد المناصب: 25
+⏳ آخر أجل للترشيح: 2027-01-21 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-medecins-premier-grade-echelle-11-bcdc66/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 

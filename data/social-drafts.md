@@ -1440,6 +1440,18 @@
 
 ---
 
+## Avis de concours de recrutement de Technicien 3ème grade à la FMPL spécialité réseaux informatiques
+
+🏛️ Université Ibn Zohr - Agadir
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-15
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-3eme-grade-a-la-fmpl-spe-92394b/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Technicien 3ème grade à la FSJP Tiznit spécialité Gestion des entreprises
 
 🏛️ Université Ibn Zohr - Agadir
@@ -1623,6 +1635,30 @@
 ⏳ آخر أجل للترشيح: 2027-01-18 — 16:30
 🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-ingenieur-geometre-topographe/
 📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Infirmier de premier grade - Echelle 10
+
+🏛️ Province de Mèknes - MOULAY DRISS ZERHOUN
+📌 عدد المناصب: 1
+⏳ آخر أجل للترشيح: 2027-01-19 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-infirmier-de-premier-grade-echelle-909b88/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
+## Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9
+
+🏛️ Province de Mèknes - MOULAY DRISS ZERHOUN
+📌 عدد المناصب: 2
+⏳ آخر أجل للترشيح: 2027-01-19 — 16:30
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-de-3eme-grade-echelle-9-835035/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=collec
 
 #مباريات_التوظيف #المغرب #ConcoursMaroc
 

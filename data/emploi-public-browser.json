@@ -1,14 +1,8 @@
 {
-  "fetched_at": "2026-12-31T01:01:10Z",
+  "fetched_at": "2026-12-31T07:06:31Z",
   "pages_per_category": 3,
   "source": "https://www.emploi-public.ma/fr/concours-liste",
-  "rejected_pages": [
-    {
-      "category": "collec",
-      "page": 1,
-      "reason": "invented-pattern UUIDs (sequential hex) in multiple cards; page rejected entirely"
-    }
-  ],
+  "rejected_pages": [],
   "detail_url_policy": "Only verified_detail_url items publish their detail link; others publish the official category list URL with a source note.",
   "items": [
     {
@@ -283,6 +277,96 @@
     },
     {
       "category": "collec",
+      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
+      "institution": "Province de Mèknes - MOULAY DRISS ZERHOUN",
+      "posts": 1,
+      "deadline_text": "19 Janvier 2027 - 16:30",
+      "code": "45454/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/24c931c1-42d7-428e-a970-9841cd49d39c",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province de Mèknes - MOULAY DRISS ZERHOUN",
+      "posts": 2,
+      "deadline_text": "19 Janvier 2027 - 16:30",
+      "code": "45452/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/c8c792f9-27f1-499b-b989-d600d5ead406",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Préfecture m'diq fnideq - MARTIL",
+      "posts": 5,
+      "deadline_text": "14 Janvier 2027 - 16:30",
+      "code": "45412/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/ba38737b-d79b-43f7-b907-2d5d9a9a2ea0",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Infirmier de premier grade - Echelle 10",
+      "institution": "Préfecture m'diq fnideq - MARTIL",
+      "posts": 3,
+      "deadline_text": "14 Janvier 2027 - 16:30",
+      "code": "45411/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/542ee212-5a4b-4bc3-b5cb-b1f94d122b81",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Préfecture m'diq fnideq - FNIDQ",
+      "posts": 15,
+      "deadline_text": "14 Janvier 2027 - 16:30",
+      "code": "45409/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e461533f-9a06-40ad-9c00-440169991811",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province d'El Hajeb - RAS IJERRI",
+      "posts": 1,
+      "deadline_text": "15 Janvier 2027 - 16:30",
+      "code": "45385/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/00828913-cd40-4116-ab0f-f6bfb4cde306",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province d'El Hajeb - RAS IJERRI",
+      "posts": 3,
+      "deadline_text": "15 Janvier 2027 - 16:30",
+      "code": "45384/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/e68d9a70-c422-425f-99ff-4ce9b672cc73",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
+      "institution": "Province d'El Jadida - OULAD HAMDANE",
+      "posts": 4,
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "code": "45381/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/5356bc15-b703-4ede-b616-dadeac8d69f8",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
+      "title": "Avis de concours de recrutement de Technicien de 4ème grade - Echelle 8",
+      "institution": "Province Ouarzazate - OUISSELSATE",
+      "posts": 2,
+      "deadline_text": "22 Janvier 2027 - 16:30",
+      "code": "45358/26",
+      "url": "https://www.emploi-public.ma/fr/concours/details/84b73401-ea39-49d8-950b-379cb599140d",
+      "verified_detail_url": false
+    },
+    {
+      "category": "collec",
       "title": "Avis de concours de recrutement de Technicien de 3ème grade - Echelle 9",
       "institution": "Province Ouarzazate - OUISSELSATE",
       "posts": 2,
@@ -533,7 +617,7 @@
     },
     {
       "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Technicien 3ème grade à la FMPL spécialité réseaux informatique",
+      "title": "Avis de concours de recrutement de Technicien 3ème grade à la FMPL spécialité réseaux informatiques",
       "institution": "Université Ibn Zohr - Agadir",
       "posts": 1,
       "deadline_text": "15 Janvier 2027",

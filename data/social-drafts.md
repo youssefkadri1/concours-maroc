@@ -4,30 +4,6 @@
 > لا تُنشر تلقائياً في أي منصة. راجع كل مسودة وتحقق من المصدر الرسمي قبل النشر.
 
 
-## Avis de concours de recrutement de Chirurgien dentiste premier grade - Echelle 11
-
-🏛️ Ministère de la Santé et de la Protection sociale
-📌 عدد المناصب: 6
-⏳ آخر أجل للترشيح: 2026-12-30 — 16:30
-🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-chirurgien-dentiste-premier-grade-e-d22d81/
-📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
-
-#مباريات_التوظيف #المغرب #ConcoursMaroc
-
----
-
-## Avis de concours de recrutement de Pharmacien premier grade - Echelle 11
-
-🏛️ Ministère de la Santé et de la Protection sociale
-📌 عدد المناصب: 10
-⏳ آخر أجل للترشيح: 2026-12-30 — 16:30
-🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-pharmacien-premier-grade-echelle-11-69b172/
-📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=service_etat
-
-#مباريات_التوظيف #المغرب #ConcoursMaroc
-
----
-
 ## CHARGÉ DU SUIVI DES RISQUES INFORMATIQUES ET DE CYBERCRIMINALITE (Auditeur IT) (H/F)
 
 🏛️ بنك المغرب (Bank Al-Maghrib)

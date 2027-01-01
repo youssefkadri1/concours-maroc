@@ -1,0 +1,16 @@
+# Cloudflare Pages headers: caching + basic security (SEO/Core Web Vitals)
+/assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/jobs.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+/data-status.json
+  Cache-Control: public, max-age=300
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+/robots.txt
+  Cache-Control: public, max-age=3600
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:31:45Z",
+  "updated_at": "2027-01-01T12:57:49Z",
   "sources": {
     "emploi-public": {
       "enabled": false,
@@ -228,8 +228,8 @@
     "emploi-public-browser": {
       "enabled": true,
       "method": "browser extraction (emploi-public unreachable from GitHub Actions / Cloudflare egress)",
-      "last_attempt_at": "2027-01-01T06:56:24Z",
-      "last_success_at": "2027-01-01T06:56:24Z",
+      "last_attempt_at": "2027-01-01T12:57:42Z",
+      "last_success_at": "2027-01-01T12:57:42Z",
       "last_error": null,
       "pages_per_category": 3,
       "items_found": 81,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:24:18Z",
+  "updated_at": "2027-01-01T21:45:25Z",
   "sources": {
     "emploi-public": {
       "enabled": false,
@@ -11,7 +11,7 @@
     },
     "justice-drh": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:24:18Z",
+      "last_attempt_at": "2027-01-01T21:45:25Z",
       "last_success_at": "2027-01-01T18:22:46Z",
       "last_error": "annonces p1: URLError: timed out",
       "robots": "fetched_and_respected",
@@ -22,12 +22,12 @@
       "updated": 5,
       "cancelled": 0,
       "review": 13,
-      "last_error_at": "2027-01-01T21:26:30Z"
+      "last_error_at": "2027-01-01T21:47:38Z"
     },
     "anef": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:26:30Z",
-      "last_success_at": "2027-01-01T21:26:32Z",
+      "last_attempt_at": "2027-01-01T21:47:38Z",
+      "last_success_at": "2027-01-01T21:47:40Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -40,8 +40,8 @@
     },
     "ofppt": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:26:32Z",
-      "last_success_at": "2027-01-01T21:26:39Z",
+      "last_attempt_at": "2027-01-01T21:47:40Z",
+      "last_success_at": "2027-01-01T21:47:47Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 3,
@@ -54,8 +54,8 @@
     },
     "abhshod": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:26:39Z",
-      "last_success_at": "2027-01-01T21:26:43Z",
+      "last_attempt_at": "2027-01-01T21:47:47Z",
+      "last_success_at": "2027-01-01T21:47:51Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -69,8 +69,8 @@
     },
     "aukh": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:26:43Z",
-      "last_success_at": "2027-01-01T21:26:46Z",
+      "last_attempt_at": "2027-01-01T21:47:51Z",
+      "last_success_at": "2027-01-01T21:47:53Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -83,8 +83,8 @@
     },
     "anp": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:26:46Z",
-      "last_success_at": "2027-01-01T21:26:58Z",
+      "last_attempt_at": "2027-01-01T21:47:53Z",
+      "last_success_at": "2027-01-01T21:48:02Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -97,8 +97,8 @@
     },
     "adm": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:26:58Z",
-      "last_success_at": "2027-01-01T21:27:00Z",
+      "last_attempt_at": "2027-01-01T21:48:02Z",
+      "last_success_at": "2027-01-01T21:48:04Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -111,8 +111,8 @@
     },
     "abht": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:00Z",
-      "last_success_at": "2027-01-01T21:27:03Z",
+      "last_attempt_at": "2027-01-01T21:48:04Z",
+      "last_success_at": "2027-01-01T21:48:07Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -125,22 +125,22 @@
     },
     "auc": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:03Z",
-      "last_success_at": "2027-01-01T21:27:05Z",
+      "last_attempt_at": "2027-01-01T21:48:07Z",
+      "last_success_at": "2027-01-01T21:48:10Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
-      "items_found": 0,
+      "items_found": 8,
       "partial_errors": [],
       "new": 0,
-      "updated": 0,
+      "updated": 8,
       "cancelled": 0,
       "review": 0
     },
     "ormva-haouz": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:05Z",
-      "last_success_at": "2027-01-01T21:27:09Z",
+      "last_attempt_at": "2027-01-01T21:48:10Z",
+      "last_success_at": "2027-01-01T21:48:13Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
@@ -153,9 +153,9 @@
     },
     "alomrane": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:09Z",
-      "last_success_at": "2027-01-01T18:23:27Z",
-      "last_error": "offres p1: HTTP 403 (blocked/rate-limited; stopping source)",
+      "last_attempt_at": "2027-01-01T21:48:13Z",
+      "last_success_at": "2027-01-01T21:48:15Z",
+      "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,
       "items_found": 0,
@@ -168,8 +168,8 @@
     },
     "ammc": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:11Z",
-      "last_success_at": "2027-01-01T21:27:24Z",
+      "last_attempt_at": "2027-01-01T21:48:15Z",
+      "last_success_at": "2027-01-01T21:48:28Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 6,
@@ -183,8 +183,8 @@
     },
     "bam": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:24Z",
-      "last_success_at": "2027-01-01T21:27:55Z",
+      "last_attempt_at": "2027-01-01T21:48:28Z",
+      "last_success_at": "2027-01-01T21:48:59Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 3,
@@ -197,8 +197,8 @@
     },
     "gst-fm": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:55Z",
-      "last_success_at": "2027-01-01T21:27:57Z",
+      "last_attempt_at": "2027-01-01T21:48:59Z",
+      "last_success_at": "2027-01-01T21:49:05Z",
       "last_error": null,
       "robots": "absent_404_no_restrictions",
       "pages_fetched": 1,
@@ -212,8 +212,8 @@
     },
     "mcinet": {
       "enabled": true,
-      "last_attempt_at": "2027-01-01T21:27:57Z",
-      "last_success_at": "2027-01-01T21:28:01Z",
+      "last_attempt_at": "2027-01-01T21:49:05Z",
+      "last_success_at": "2027-01-01T21:49:09Z",
       "last_error": null,
       "robots": "fetched_and_respected",
       "pages_fetched": 1,

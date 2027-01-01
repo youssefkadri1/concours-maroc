@@ -28,7 +28,8 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://wadifati.cv"
 STATIC_PATHS = ["/", "/about/", "/privacy/", "/terms/", "/contact/",
                 "/academy/", "/academy/sante/", "/academy/mef/",
-                "/academy/interieur/", "/academy/justice/", "/tools/", "/calendar/", "/guides/",
+                "/academy/interieur/", "/academy/justice/",
+                "/academy/contentieux-administratif/", "/academy/sante-contentieux/", "/tools/", "/calendar/", "/guides/",
                 "/guides/education/", "/guides/sante/", "/guides/justice/",
                 "/guides/securite-defense/", "/guides/finances-douane/",
                 "/guides/collectivites/", "/guides/administrateurs/",
@@ -224,6 +225,12 @@ def _prep_html(job, archive_entries):
                      f'<a href="/archive/">الأرشيف</a>:<ul>{lis}</ul></li>')
     elif sector["key"] != "general":
         items.append('<li>لا مباراة سابقة موثقة لهذا القطاع في <a href="/archive/">الأرشيف</a> بعد.</li>')
+    if sector["key"] in ("justice", "administrateurs", "collectivites", "finances"):
+        items.append('<li><a href="/academy/contentieux-administratif/">QCM المنازعات الإدارية والقضاء الشامل</a>'
+                     " — 150 سؤالاً صعباً (إلغاء، تعويض، صفقات عمومية، ملك عام ونزع ملكية، وظيفة عمومية) بشرح مفصل</li>")
+    if sector["key"] == "sante":
+        items.append('<li><a href="/academy/sante-contentieux/">QCM القوانين والمنازعات الصحية</a>'
+                     " — 60 سؤالاً صعباً (مسؤولية طبية، حقوق المرضى، منظومة صحية) بشرح مفصل</li>")
     items.append('<li><a href="/preparation/">صفحة التحضير المجمعة</a> — كل القطاعات ومسار مراجعة 30 يوماً · '
                  '<a href="/calendar/">رزنامة المباريات التقريبية</a></li>')
     items.append('<li>أدوات الترشيح: <a href="/tools/#cvCard">منشئ السيرة الذاتية</a> · '

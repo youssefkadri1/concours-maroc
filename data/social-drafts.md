@@ -1809,6 +1809,18 @@
 
 ---
 
+## Avis de concours de recrutement de Technicien Topographe
+
+🏛️ Office National des chemins de fer
+📌 عدد المناصب: 3
+⏳ آخر أجل للترشيح: 2027-01-15 — 23:00
+🔗 التفاصيل: https://wadifati.cv/concours/avis-de-concours-de-recrutement-de-technicien-topographe/
+📄 المصدر الرسمي: https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics
+
+#مباريات_التوظيف #المغرب #ConcoursMaroc
+
+---
+
 ## Avis de concours de recrutement de Adjoint technique 2ème grade
 
 🏛️ Institut Royal de la Culture Amazighe (IRCAM)

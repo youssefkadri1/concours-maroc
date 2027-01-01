@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:24:25Z",
+  "updated_at": "2027-01-01T18:55:26Z",
   "jobs": [
     {
       "id": "c06e3a7cf9b4d7a2",
@@ -6120,6 +6120,46 @@
           "type": "first_seen",
           "old": null,
           "new": "2027-01-15T16:30:00"
+        }
+      ]
+    },
+    {
+      "id": "a7d8ea6a7cadcd16",
+      "slug": "avis-de-concours-de-recrutement-de-technicien-topographe",
+      "title": "Avis de concours de recrutement de Technicien Topographe",
+      "organization": "Office National des chemins de fer",
+      "positions": 3,
+      "grade": "Technicien T",
+      "scale": null,
+      "specialties": [],
+      "diplomas": [],
+      "conditions": null,
+      "age_min": null,
+      "age_max": null,
+      "city": null,
+      "region": null,
+      "sector": "القطاع العام",
+      "category": "المؤسسات والمقاولات العمومية",
+      "published_at": null,
+      "deadline": "2027-01-15T23:00:00",
+      "exam_date": null,
+      "documents": [],
+      "apply_method": null,
+      "official_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "pdf_url": null,
+      "source_url": "https://www.emploi-public.ma/fr/concours-liste?stat=etab_publics",
+      "source_name": "emploi-public.ma",
+      "source_note": "رابط المصدر هو قائمة الفئة في emploi-public.ma؛ رابط تفاصيل هذه المباراة غير متحقق منه بعد، ابحث عنها في القائمة الرسمية",
+      "status": "active",
+      "first_seen_at": "2027-01-01T18:55:23Z",
+      "last_seen_at": "2027-01-01T18:55:23Z",
+      "last_verified_at": "2027-01-01T18:55:23Z",
+      "history": [
+        {
+          "at": "2027-01-01T18:55:23Z",
+          "type": "first_seen",
+          "old": null,
+          "new": "2027-01-15T23:00:00"
         }
       ]
     },

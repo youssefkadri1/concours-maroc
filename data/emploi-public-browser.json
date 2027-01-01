@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T12:57:42Z",
+  "fetched_at": "2027-01-01T18:55:23Z",
   "pages_per_category": 3,
   "source": "https://www.emploi-public.ma/fr/concours-liste",
   "rejected_pages": [],
@@ -547,6 +547,16 @@
     },
     {
       "category": "etab_publics",
+      "title": "Avis de concours de recrutement de Technicien Topographe",
+      "institution": "Office National des chemins de fer",
+      "posts": 3,
+      "deadline_text": "15 Janvier 2027 - 23:00",
+      "code": "45532/27",
+      "url": "https://www.emploi-public.ma/fr/concours/details/ed3ea894-371b-4380-b2e9-04eab401a08e",
+      "verified_detail_url": false
+    },
+    {
+      "category": "etab_publics",
       "title": "Avis de concours de recrutement de Ingénieur d'Etat 1er grade - Echelle 11",
       "institution": "Agence du Bassin Hydraulique du Sebou",
       "posts": 2,
@@ -803,16 +813,6 @@
       "deadline_text": "15 Janvier 2027",
       "code": "45492/26",
       "url": "https://www.emploi-public.ma/fr/concours/details/36784eec-3917-4f7d-806a-606fd8081f9b",
-      "verified_detail_url": false
-    },
-    {
-      "category": "etab_publics",
-      "title": "Avis de concours de recrutement de Maitre de Conférence à ENS Tétouan Session 22 Janvier 2024",
-      "institution": "Université Abdelmalek Essaâdi - Tétouan",
-      "posts": 1,
-      "deadline_text": "15 Janvier 2027",
-      "code": "45491/26",
-      "url": "https://www.emploi-public.ma/fr/concours/details/963064ba-495d-412d-b4bf-2decacde30a1",
       "verified_detail_url": false
     }
   ]

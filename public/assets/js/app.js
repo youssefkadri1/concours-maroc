@@ -813,6 +813,9 @@ function init() {
     $("jobs").scrollIntoView({ behavior: "smooth" });
   });
   $("searchInput").addEventListener("input", renderJobs);
+  // Support ?q= deep links (SearchAction schema / shared searches).
+  const qParam = new URLSearchParams(location.search).get("q");
+  if (qParam) $("searchInput").value = qParam.slice(0, 120);
   document.querySelectorAll("[data-quick]").forEach((b) => {
     b.addEventListener("click", () => {
       $("searchInput").value = b.dataset.quick;

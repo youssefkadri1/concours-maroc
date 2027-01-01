@@ -85,6 +85,62 @@ LANDINGS = [
      "intro": "مباريات المتصرفين من الدرجتين الثانية والثالثة المفتوحة في الوزارات والمؤسسات العمومية والجماعات.",
      "match": ["administrateur", "متصرف"],
      "guide": "/guides/administrateurs/", "guide_label": "دليل مباريات المتصرفين"},
+    {"slug": "concours-bac", "h1": "مباريات التوظيف بالباكالوريا بالمغرب",
+     "title": "مباريات بالباك 2027 — مساعدون إداريون وتقنيون | Concours Maroc",
+     "intro": "مباريات الدرجات التي تُفتح عادة لحاملي الباكالوريا (مساعد إداري ومساعد تقني) المفتوحة حالياً؛ تحقق من الشهادة المطلوبة بالضبط في الإعلان الرسمي لكل مباراة.",
+     "match": ["adjoint administratif", "adjoint technique", "مساعد إداري", "مساعد تقني"],
+     "guide": "/preparation/", "guide_label": "صفحة التحضير والمراجعة"},
+    {"slug": "concours-licence", "h1": "مباريات التوظيف بالإجازة (Licence) بالمغرب",
+     "title": "مباريات بالإجازة 2027 — متصرفون درجة ثالثة | Concours Maroc",
+     "intro": "مباريات المتصرفين من الدرجة الثالثة (سلم 10) المفتوحة عادة لحاملي الإجازة، مع المناصب وآخر أجل؛ الشروط الدقيقة في الإعلان الرسمي.",
+     "match": ["administrateur 3", "administrateur de 3", "administrateur de troisième", "متصرف من الدرجة الثالثة"],
+     "guide": "/guides/administrateurs/", "guide_label": "دليل مباريات المتصرفين"},
+    {"slug": "concours-master", "h1": "مباريات التوظيف بالماستر بالمغرب",
+     "title": "مباريات بالماستر 2027 — متصرفون درجة ثانية ومهندسون | Concours Maroc",
+     "intro": "مباريات المتصرفين من الدرجة الثانية والمهندسين وأساتذة التعليم العالي المفتوحة عادة لحاملي الماستر أو ما يعادله، مرتبة بآخر أجل.",
+     "match": ["administrateur 2", "administrateur de 2", "administrateur de deuxième", "ingénieur d", "maître de conférences", "maitre de conférences"],
+     "guide": "/guides/administrateurs/", "guide_label": "دليل مباريات المتصرفين"},
+    {"slug": "concours-ingenieurs", "h1": "مباريات المهندسين بالمغرب",
+     "title": "مباراة مهندس دولة 2027 — المناصب والآجال | Concours Maroc",
+     "intro": "مباريات مهندسي الدولة من الدرجة الأولى المفتوحة في الوزارات ووكالات الأحواض المائية والمؤسسات العمومية.",
+     "match": ["ingénieur", "ingenieur", "مهندس"],
+     "guide": "/guides/techniciens/", "guide_label": "دليل المباريات التقنية والهندسية"},
+    {"slug": "concours-ofppt", "h1": "مباريات مكتب التكوين المهني OFPPT",
+     "title": "مباراة OFPPT 2027 — مكونون وأطر | Concours Maroc",
+     "intro": "مباريات مكتب التكوين المهني وإنعاش الشغل المفتوحة: مكونون وأطر إدارية وتقنية، مع الآجال الرسمية.",
+     "match": ["ofppt", "formation professionnelle", "التكوين المهني"],
+     "guide": "/guides/education/", "guide_label": "دليل مباريات التعليم والتكوين"},
+    {"slug": "concours-universites", "h1": "مباريات الجامعات المغربية",
+     "title": "مباريات الجامعات 2027 — أساتذة وتقنيون ومتصرفون | Concours Maroc",
+     "intro": "مباريات الجامعات المغربية المفتوحة: أساتذة محاضرون، تقنيون ومتصرفون في جميع الجامعات، مرتبة بآخر أجل.",
+     "match": ["université", "universite", "الجامعة"],
+     "guide": "/guides/education/", "guide_label": "دليل مباريات التعليم"},
+    {"slug": "concours-agadir-souss", "h1": "مباريات التوظيف بأكادير وسوس ماسة",
+     "title": "مباريات أكادير وسوس ماسة 2027 | Concours Maroc",
+     "intro": "المباريات المفتوحة المرتبطة بأكادير وجهة سوس ماسة: جامعة ابن زهر، وكالات ومؤسسات الجهة، مع آخر أجل لكل مباراة.",
+     "match": ["agadir", "ibn zohr", "souss", "سوس", "أكادير"],
+     "guide": "/preparation/", "guide_label": "صفحة التحضير والمراجعة"},
+    {"slug": "concours-fes-meknes", "h1": "مباريات التوظيف بفاس ومكناس",
+     "title": "مباريات فاس مكناس 2027 | Concours Maroc",
+     "intro": "المباريات المفتوحة المرتبطة بفاس ومكناس وجهتهما، منها المجموعة الصحية الترابية فاس-مكناس ومؤسسات الجهة.",
+     "match": ["fès", "fes", "meknès", "meknes", "فاس", "مكناس"],
+     "guide": "/preparation/", "guide_label": "صفحة التحضير والمراجعة"},
+    {"slug": "concours-oujda-oriental", "h1": "مباريات التوظيف بوجدة والجهة الشرقية",
+     "title": "مباريات وجدة والشرق 2027 | Concours Maroc",
+     "intro": "المباريات المفتوحة المرتبطة بوجدة والجهة الشرقية: جامعة محمد الأول ومؤسسات الجهة، مع المناصب والآجال.",
+     "match": ["oujda", "mohammed premier", "وجدة", "الشرقية"],
+     "guide": "/preparation/", "guide_label": "صفحة التحضير والمراجعة"},
+    {"slug": "concours-tanger-tetouan", "h1": "مباريات التوظيف بطنجة وتطوان",
+     "title": "مباريات طنجة تطوان الحسيمة 2027 | Concours Maroc",
+     "intro": "المباريات المفتوحة المرتبطة بطنجة وتطوان وجهة الشمال: جامعة عبد المالك السعدي ومؤسسات الجهة.",
+     "match": ["tanger", "tétouan", "tetouan", "abdelmalek essaâdi", "طنجة", "تطوان"],
+     "guide": "/preparation/", "guide_label": "صفحة التحضير والمراجعة"},
+    {"slug": "concours-rabat-kenitra", "h1": "مباريات التوظيف بالرباط والقنيطرة",
+     "title": "مباريات الرباط سلا القنيطرة 2027 | Concours Maroc",
+     "intro": "المباريات المفتوحة المرتبطة بالرباط وسلا والقنيطرة: جامعتا محمد الخامس وابن طفيل ومؤسسات الجهة.",
+     "match": ["rabat", "kénitra", "kenitra", "ibn tofail", "الرباط", "القنيطرة"],
+     "guide": "/preparation/", "guide_label": "صفحة التحضير والمراجعة"},
+
 ]
 
 # --- Per-concours preparation mapping -------------------------------------
@@ -285,18 +341,36 @@ def render_page(job, all_jobs, today=None, archive_entries=None):
     # Unique, bounded SEO title: grade/title + organization + deadline year,
     # so the many same-grade concours do not share one <title>.
     org_short = (job.get("organization") or "").split("(")[0].strip()
-    year = (job.get("deadline") or "")[:4]
-    seo_title = title if len(title) <= 55 else title[:54].rsplit(" ", 1)[0] + "…"
+    suffix = ""
     if org_short and org_short.lower() not in title.lower():
-        seo_title = f"{title} — {org_short}"
+        suffix += f" — {org_short}"
     if job.get("positions"):
-        seo_title = f"{seo_title} — {job['positions']} منصب"
+        suffix += f" — {job['positions']} منصب"
     if job.get("deadline"):
-        seo_title = f"{seo_title} (آخر أجل {_fmt_date(job['deadline'])[:10]})"
-    elif year:
-        seo_title = f"{seo_title} ({year})"
-    if len(seo_title) > 115:
-        seo_title = seo_title[:114].rsplit(" ", 1)[0] + "…"
+        suffix += f" (آخر أجل {_fmt_date(job['deadline'])[:10]})"
+    # Keep the distinguishing suffix (org/posts/deadline) whole; shorten the
+    # generic title part instead so same-grade pages keep unique titles.
+    # Drop generic prefixes so the distinguishing part (grade/specialty)
+    # survives truncation instead of "Avis de concours de recrutement de…".
+    head = title
+    for prefix in ("Avis de concours de recrutement de ",
+                   "Avis de concours de recrutement d'",
+                   "Avis de concours de recrutement d\u2019",
+                   "Concours de recrutement de ", "Concours de recrutement : ",
+                   "Concours de recrutement - ", "Avis de concours ",
+                   "Appel à candidature pour le recrutement d'un(e) ",
+                   "Appel à candidature pour le recrutement de ",
+                   "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'un ",
+                   "Publication de la liste des convoqués pour l'examen écrit du concours de recrutement d'une ",
+                   "Publication de la liste des résultats pour le concours de recrutement d'un "):
+        if head.lower().startswith(prefix.lower()):
+            head = head[len(prefix):].strip(" :-")
+            head = head[:1].upper() + head[1:]
+            break
+    budget = 125 - len(suffix)
+    if len(head) > budget:
+        head = head[:max(budget - 1, 10)].rsplit(" ", 1)[0] + "…"
+    seo_title = head + suffix
 
     share_text = urllib.parse.quote(f"{title}\n{canonical}")
     share_url = urllib.parse.quote(canonical, safe="")
@@ -391,6 +465,8 @@ th{{width:34%;background:#eef4f1}}
 <a href="/concours-justice/">العدل</a> · <a href="/concours-finances/">المالية</a> ·
 <a href="/concours-collectivites/">الجماعات الترابية</a> ·
 <a href="/concours-techniciens/">التقنيون</a> · <a href="/concours-administrateurs/">المتصرفون</a> ·
+<a href="/concours-bac/">مباريات بالباك</a> · <a href="/concours-licence/">بالإجازة</a> ·
+<a href="/concours-master/">بالماستر</a> · <a href="/concours-ingenieurs/">المهندسون</a> ·
 <a href="/academy/">أكاديمية التحضير</a> · <a href="/guides/">أدلة القطاعات</a></p></nav>
 <p><small>معلومات مجمعة من المصدر الرسمي أعلاه؛ تحقق دائماً من الإعلان الرسمي قبل الترشيح. آخر تحقق: {esc(_fmt_date((job.get('last_verified_at') or '')[:10] or None) or '—')}</small></p>
 </main>
@@ -507,6 +583,7 @@ def render_landing(landing, jobs, today=None):
 main{{max-width:860px;margin:auto;padding:24px 5%;line-height:1.9}}li{{margin-bottom:10px}}</style>
 {_json_ld(list_ld)}
 {_json_ld(faq_ld)}
+{_json_ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": BASE_URL + "/"}, {"@type": "ListItem", "position": 2, "name": landing["h1"], "item": canonical}]})}
 </head>
 <body>
 <main>

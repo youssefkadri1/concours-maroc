@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang='ar' dir='rtl'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>شرح المادة | Concours Maroc</title><meta name='description' content='شرح مادة بمادة: تبسيط وشرح موسع ومثال ومصطلحات.'><style>body{font-family:system-ui,'Segoe UI',Tahoma,sans-serif;margin:0;background:#f6f8fa;color:#14202b;line-height:1.9}header{background:#0b2a4a;color:#fff;padding:26px 16px}header h1{margin:0;font-size:1.6rem}main{max-width:920px;margin:auto;padding:16px}.card{background:#fff;border:1px solid #dde5ec;border-radius:14px;padding:18px;margin:14px 0}.card h2{color:#0b2a4a;margin:.2em 0}a.btn{display:inline-block;background:#0e7c86;color:#fff;padding:8px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:4px}.meta{color:#5a6b7a;font-size:.95em}.warn{background:#fff7e6;border:1px solid #f0d9a0;border-radius:12px;padding:12px 16px}.art{display:inline-block;margin:3px;padding:4px 10px;border:1px solid #c9d6e2;border-radius:8px;text-decoration:none;color:#0b2a4a;background:#fff}.art.done{background:#e6f4f1;border-color:#0e7c86;font-weight:700}.art.soon{opacity:.55}blockquote{background:#eef3f8;border-right:4px solid #0b2a4a;margin:10px 0;padding:12px 16px;border-radius:8px}table{width:100%;border-collapse:collapse;background:#fff}td,th{border:1px solid #dde5ec;padding:8px;text-align:right}th{background:#0b2a4a;color:#fff}details{background:#fff;border:1px solid #dde5ec;border-radius:10px;padding:10px 16px;margin:10px 0}footer{color:#5a6b7a;text-align:center;padding:24px;font-size:.9em}.flash{background:#0b2a4a;color:#fff;border-radius:14px;padding:22px;text-align:center;cursor:pointer;min-height:90px}</style></head><body><header><h1 id='t'>شرح المادة</h1><p><a href='/programs/' style='color:#9fd8dd'>قسم البرامج</a></p></header><main><div id='c'>جارٍ التحميل…</div></main>
+<script>
+const q=new URLSearchParams(location.search),law=q.get('law'),n=q.get('n');
+fetch('data/'+law+'.json').then(r=>r.json()).then(d=>{
+ const a=d.articles.find(x=>String(x.n)===String(n));
+ if(!a){document.getElementById('c').innerHTML="<div class='card'>شرح هذه المادة قيد الإعداد ضمن دفعات البرنامج. <a href='"+law+".html'>رجوع للبرنامج</a></div>";return;}
+ document.title='المادة '+a.n+' — '+a.title;
+ let h="<div class='card'><h2>المادة "+a.n+": "+a.title+"</h2><blockquote>"+a.text+"</blockquote></div>";
+ h+="<div class='card'><h2>💡 الشرح المبسط حتى تستوعب</h2><p>"+a.simple+"</p></div>";
+ h+="<div class='card'><h2>📖 الشرح الموسع</h2><p>"+a.expanded+"</p></div>";
+ h+="<div class='card'><h2>🧪 مثال عملي</h2><p>"+a.example+"</p></div>";
+ if(a.terms&&a.terms.length){h+="<div class='card'><h2>🔤 شرح المصطلحات</h2><table><tr><th>المصطلح</th><th>معناه</th></tr>"+a.terms.map(t=>"<tr><td><b>"+t.t+"</b></td><td>"+t.d+"</td></tr>").join('')+"</table></div>";}
+ h+="<div class='card'><h2>🎯 نقاط الحفظ</h2><ul>"+a.key.map(k=>"<li>"+k+"</li>").join('')+"</ul>";
+ if(a.traps&&a.traps.length)h+="<h2>⚠️ فخاخ المباريات</h2><ul>"+a.traps.map(k=>"<li>"+k+"</li>").join('')+"</ul>";
+ h+="</div>";
+ if(a.exam){h+="<div class='card'><h2>🎓 كيفاش تتعامل معاها في الامتحان</h2><p>"+a.exam+"</p></div>";}
+ if(a.writing){h+="<div class='card'><h2>✍️ كيفاش تكتب بيها</h2><p>"+a.writing+"</p></div>";}
+ if(a.qcm){h+="<div class='card'><h2>❓ اختبر نفسك</h2><p>"+a.qcm.q+"</p><ol>"+a.qcm.opts.map(o=>"<li>"+o+"</li>").join('')+"</ol><details><summary>الجواب والتعليل</summary><p><b>"+a.qcm.opts[a.qcm.answer]+"</b> — "+a.qcm.why+"</p></details></div>";}
+ if(a.flash){h+="<div class='card'><h2>🃏 بطاقة التثبيت (اضغط لقلبها)</h2><div class='flash' id='fl'>"+a.flash.front+"</div></div>";}
+ const nums=d.articles.map(x=>x.n),i=nums.indexOf(a.n);
+ h+="<p style='text-align:center'>";
+ if(i>0)h+="<a class='btn' href='article.html?law="+law+"&n="+nums[i-1]+"'>← المادة السابقة</a>";
+ h+="<a class='btn' href='"+law+".html'>البرنامج</a>";
+ if(i<nums.length-1)h+="<a class='btn' href='article.html?law="+law+"&n="+nums[i+1]+"'>المادة الموالية →</a>";
+ h+="</p>";
+ document.getElementById('t').textContent='المادة '+a.n+': '+a.title;
+ document.getElementById('c').innerHTML=h;
+ const fl=document.getElementById('fl');if(fl){let s=false;fl.onclick=()=>{s=!s;fl.textContent=s?a.flash.back:a.flash.front;};}
+});
+</script><footer>منصة مستقلة غير تابعة لأي جهة حكومية — تحقق دائماً من النص الرسمي. <a href='/programs/'>قسم البرامج</a></footer></body></html>

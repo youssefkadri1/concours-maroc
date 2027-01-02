@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang='ar' dir='rtl'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>برنامج المسطرة المدنية — القانون 58.25 | Concours Maroc</title><meta name='description' content='برنامج زمني المسطرة المدنية — القانون 58.25 مادة بمادة مع شرح مبسط وموسع وأمثلة.'><style>body{font-family:system-ui,'Segoe UI',Tahoma,sans-serif;margin:0;background:#f6f8fa;color:#14202b;line-height:1.9}header{background:#0b2a4a;color:#fff;padding:26px 16px}header h1{margin:0;font-size:1.6rem}main{max-width:920px;margin:auto;padding:16px}.card{background:#fff;border:1px solid #dde5ec;border-radius:14px;padding:18px;margin:14px 0}.card h2{color:#0b2a4a;margin:.2em 0}a.btn{display:inline-block;background:#0e7c86;color:#fff;padding:8px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:4px}.meta{color:#5a6b7a;font-size:.95em}.warn{background:#fff7e6;border:1px solid #f0d9a0;border-radius:12px;padding:12px 16px}.art{display:inline-block;margin:3px;padding:4px 10px;border:1px solid #c9d6e2;border-radius:8px;text-decoration:none;color:#0b2a4a;background:#fff}.art.done{background:#e6f4f1;border-color:#0e7c86;font-weight:700}.art.soon{opacity:.55}blockquote{background:#eef3f8;border-right:4px solid #0b2a4a;margin:10px 0;padding:12px 16px;border-radius:8px}table{width:100%;border-collapse:collapse;background:#fff}td,th{border:1px solid #dde5ec;padding:8px;text-align:right}th{background:#0b2a4a;color:#fff}details{background:#fff;border:1px solid #dde5ec;border-radius:10px;padding:10px 16px;margin:10px 0}footer{color:#5a6b7a;text-align:center;padding:24px;font-size:.9em}.flash{background:#0b2a4a;color:#fff;border-radius:14px;padding:22px;text-align:center;cursor:pointer;min-height:90px}</style></head><body><header><h1>المسطرة المدنية — القانون 58.25</h1><p>برنامج 60 يوماً · 644 المادة · حوالي 11 في اليوم · يدخل حيز التنفيذ 24 غشت 2026. المرجع: الدليل العملي 58.25 وشرح الشرقاوي.</p></header><main>
+<div class='warn'>المواد الخضراء شرحها جاهز. اضغط على أي مادة لفتح شرحها: النص، التبسيط، الشرح الموسع، مثال عملي، المصطلحات، نقاط الحفظ، فخاخ المباريات، سؤال وبطاقة تثبيت.</div>
+<div id='days'>جارٍ التحميل…</div></main>
+<script>
+const TOTAL=644,DAYS=60,PER=11,LAW='civil',UNIT='المادة';
+fetch('data/civil.json').then(r=>r.json()).then(d=>{
+ const done=new Set(d.articles.map(a=>String(a.n)));
+ let h='';
+ for(let day=1;day<=DAYS;day++){const s=(day-1)*PER+1,e=Math.min(TOTAL,day*PER);if(s>TOTAL)break;
+  h+="<div class='card'><h2>اليوم "+day+" — "+UNIT+" "+s+" إلى "+e+"</h2>";
+  for(let n=s;n<=e;n++){const is=done.has(String(n));
+   h+= is? "<a class='art done' href='article.html?law="+LAW+"&n="+n+"'>"+n+"</a>" : "<span class='art soon' title='الشرح قيد الإعداد'>"+n+"</span>";}
+  h+="</div>";}
+ document.getElementById('days').innerHTML=h;
+}).catch(()=>{document.getElementById('days').textContent='تعذر تحميل البيانات';});
+</script><footer>منصة مستقلة غير تابعة لأي جهة حكومية — تحقق دائماً من النص الرسمي. <a href='/programs/'>قسم البرامج</a></footer></body></html>

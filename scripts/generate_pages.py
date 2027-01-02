@@ -29,7 +29,7 @@ BASE_URL = "https://wadifati.cv"
 STATIC_PATHS = ["/", "/about/", "/privacy/", "/terms/", "/contact/",
                 "/academy/", "/academy/sante/", "/academy/mef/",
                 "/academy/interieur/", "/academy/justice/",
-                "/academy/contentieux-administratif/", "/academy/sante-contentieux/", "/tools/", "/calendar/", "/guides/",
+                "/academy/contentieux-administratif/", "/academy/sante-contentieux/", "/academy/sante-17-jours/", "/tools/", "/calendar/", "/guides/",
                 "/guides/education/", "/guides/sante/", "/guides/justice/",
                 "/guides/securite-defense/", "/guides/finances-douane/",
                 "/guides/collectivites/", "/guides/administrateurs/",
